@@ -867,5 +867,355 @@ export default [
         ""
       ]
     ]
+  },
+  {
+    "group": "Frenos delanteros · PR 1LL",
+    "source": "https://www.lllparts.co.uk/product/4g0615123b/brake-caliper-housing-4g0615123b",
+    "scope": "Variante PR 1LL; confirmar etiqueta PR antes de elegir estas referencias. Alternativas por fecha no se suman",
+    "rows": [
+      [
+        "1",
+        "4G0615123B",
+        "Pinza izquierda",
+        "1",
+        "Desde 05-07-2010"
+      ],
+      [
+        "1",
+        "4G0615124B",
+        "Pinza derecha",
+        "1",
+        "Desde 05-07-2010"
+      ],
+      [
+        "2",
+        "4H0615125",
+        "Portapinza",
+        "2",
+        ""
+      ],
+      [
+        "3",
+        "7E0615143",
+        "Perno guía",
+        "4",
+        ""
+      ],
+      [
+        "4",
+        "4H0615269",
+        "Resorte de retención",
+        "2",
+        ""
+      ],
+      [
+        "5",
+        "4H0698618",
+        "Cubierta",
+        "2",
+        ""
+      ],
+      [
+        "6",
+        "N91189601",
+        "Tornillo multipunta",
+        "2",
+        "M8 × 18"
+      ],
+      [
+        "7",
+        "1K0615273A",
+        "Purgador",
+        "2",
+        ""
+      ],
+      [
+        "8",
+        "4H0611483",
+        "Capuchón antipolvo",
+        "2",
+        ""
+      ],
+      [
+        "9",
+        "4H0615301K",
+        "Disco ventilado",
+        "2",
+        "356 × 34 mm; 5/112; hasta 02-09-2013"
+      ],
+      [
+        "9",
+        "4H0615301R",
+        "Disco ventilado",
+        "2",
+        "356 × 34 mm; 5/112; negro; desde 02-09-2013"
+      ],
+      [
+        "10",
+        "N10648301",
+        "Tornillo avellanado",
+        "2",
+        "M6 × 16"
+      ],
+      [
+        "11",
+        "4H0615311C",
+        "Protector izquierdo",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "4H0615312C",
+        "Protector derecho",
+        "1",
+        ""
+      ],
+      [
+        "12",
+        "N91073301",
+        "Tornillo de cabeza plana",
+        "8",
+        "M6 × 12"
+      ],
+      [
+        "13",
+        "N91147601",
+        "Tornillo con reborde",
+        "4",
+        "M14 × 1,5 × 48"
+      ],
+      [
+        "14",
+        "4H0698151G",
+        "Juego de pastillas",
+        "1",
+        "Desde 05-07-2010; sensores separados"
+      ],
+      [
+        "15",
+        "4H0615121J",
+        "Sensor de desgaste",
+        "2",
+        "Desde 05-07-2010"
+      ],
+      [
+        "16",
+        "7E0698647",
+        "Kit de bujes guía",
+        "2",
+        ""
+      ],
+      [
+        "17",
+        "4G0611778",
+        "Clip",
+        "2",
+        "Desde 05-07-2010"
+      ],
+      [
+        "18",
+        "4E0698471",
+        "Kit de juntas de pinza",
+        "2",
+        "Desde 05-07-2010"
+      ]
+    ]
+  },
+  {
+    "group": "Refrigeración · alimentación 3.0 TFSI",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/121/121040",
+    "scope": "A6 quattro 4G, V6 gasolina 3.0; fechas y referencia montada pendientes de verificar",
+    "rows": [
+      [
+        "1",
+        "4G0122101",
+        "Manguera con acople rápido",
+        "1",
+        "Superior izquierda"
+      ],
+      [
+        "2",
+        "4E0121666",
+        "Junta tórica",
+        "2",
+        "38 × 4"
+      ],
+      [
+        "3",
+        "4E0121142",
+        "Resorte del acople",
+        "2",
+        "38 mm"
+      ],
+      [
+        "4",
+        "06E121065Q",
+        "Tubo de refrigerante",
+        "1",
+        "Plástico"
+      ],
+      [
+        "5",
+        "N90316801",
+        "Junta tórica",
+        "1",
+        "19,6 × 3,65"
+      ],
+      [
+        "6",
+        "N91140701",
+        "Tornillo de cabeza ovalada",
+        "1",
+        "M6 × 18"
+      ],
+      [
+        "7",
+        "06E121058F",
+        "Manguera de refrigerante",
+        "1",
+        ""
+      ],
+      [
+        "8",
+        "06E121044M",
+        "Tubo de refrigerante",
+        "1",
+        "24-10-2011 a 12-06-2014; montaje mixto: respetar referencia original instalada"
+      ]
+    ]
+  },
+  {
+    "group": "Vacío · válvulas y tuberías",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/133/133052",
+    "scope": "V6 3.0 CGWB / CGWD; revisión y fecha de fabricación pendientes de confirmar",
+    "rows": [
+      [
+        "1",
+        "06E133773BE",
+        "Conjunto de mangueras de vacío",
+        "1",
+        ""
+      ],
+      [
+        "4",
+        "06E133773AH",
+        "Manguera de vacío",
+        "1",
+        "CGWB / CGWD; desde 13-02-2012"
+      ],
+      [
+        "5",
+        "079906283B",
+        "Electroválvula",
+        "1",
+        ""
+      ],
+      [
+        "6",
+        "037906283C",
+        "Electroválvula",
+        "3",
+        ""
+      ],
+      [
+        "7",
+        "06E133520F",
+        "Placa de sujeción",
+        "1",
+        ""
+      ],
+      [
+        "8",
+        "N10680801",
+        "Tornillo",
+        "2",
+        "M5 × 10"
+      ],
+      [
+        "9",
+        "N10622501",
+        "Tornillo",
+        "2",
+        "M5 × 12"
+      ],
+      [
+        "10",
+        "N10451404",
+        "Tornillo",
+        "3",
+        "M6 × 16-CH"
+      ],
+      [
+        "11",
+        "06E133773BR",
+        "Conjunto de mangueras de vacío",
+        "1",
+        "CGWB / CGWD; desde 13-02-2012"
+      ],
+      [
+        "13",
+        "06E133714G",
+        "Manguera de conexión",
+        "1",
+        ""
+      ],
+      [
+        "14",
+        "046905291A",
+        "Válvula antirretorno",
+        "1",
+        ""
+      ],
+      [
+        "15",
+        "06E133714H",
+        "Manguera",
+        "1",
+        ""
+      ],
+      [
+        "17",
+        "035133777A",
+        "Tapón",
+        "1",
+        "4 mm"
+      ],
+      [
+        "19",
+        "06E133773DD",
+        "Tubo de vacío",
+        "1",
+        "Desde 07-10-2011"
+      ],
+      [
+        "20",
+        "3D0971838N",
+        "Precinto",
+        "X",
+        "4,5 × 200; cantidad variable"
+      ],
+      [
+        "21",
+        "4A0820199",
+        "Precinto doble",
+        "X",
+        "7 × 213/140; cantidad variable"
+      ],
+      [
+        "22",
+        "06E133781K",
+        "Tubo de válvula EVAP",
+        "1",
+        "14,5 mm"
+      ],
+      [
+        "23",
+        "1T0805673A",
+        "Pasacables",
+        "1",
+        "14 mm; espesor 0,8–2"
+      ]
+    ]
   }
 ];
