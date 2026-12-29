@@ -38,3 +38,5 @@ for (const record of catalog) if (parts[record.modelPart]) {
   parts[record.modelPart].number = record.number;
   parts[record.modelPart].specs = [...(parts[record.modelPart].specs || []), ['Compatibilidad con esta unidad', record.fitment, 'check']];
 }
+
+export const photoLibrary = await import(`../${shown.at}data/photos.js`).then(m => m.default).catch(() => ({products:{}, assemblies:{}}));

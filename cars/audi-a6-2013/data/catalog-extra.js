@@ -1,0 +1,871 @@
+// Factual catalogue references; quantities belong to diagram positions, not a VIN-verified inventory.
+export default [
+  {
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/115/115005",
+    "group": "Lubricación y filtro de aceite",
+    "scope": "CGWB / CGXB / CGWD / CTUA",
+    "rows": [
+      [
+        "1",
+        "06E115105AQ",
+        "Bomba de aceite",
+        "1",
+        ""
+      ],
+      [
+        "2",
+        "N90951301",
+        "Junta tórica",
+        "1",
+        "21 × 2"
+      ],
+      [
+        "3",
+        "N90809102",
+        "Junta tórica",
+        "1",
+        "16 × 2"
+      ],
+      [
+        "4",
+        "N10612801",
+        "Tornillo Allen",
+        "3",
+        "M8 × 30"
+      ],
+      [
+        "7",
+        "06E115405C",
+        "Soporte de filtro de aceite",
+        "1",
+        "Hasta 25-11-2014"
+      ],
+      [
+        "8",
+        "06E115446",
+        "Junta del soporte de filtro",
+        "1",
+        ""
+      ],
+      [
+        "9",
+        "06E115562A",
+        "Filtro de aceite con junta",
+        "1",
+        "Hasta 25-11-2014"
+      ],
+      [
+        "10",
+        "06E115433",
+        "Tapa de filtro de aceite",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "N91199701",
+        "Tornillo Allen",
+        "2",
+        "M7 × 75; desde 16-01-2012"
+      ],
+      [
+        "11",
+        "WHT000403A",
+        "Espárrago con reborde",
+        "1",
+        "M7 × 93; usar también WHT000404A"
+      ],
+      [
+        "12",
+        "N10285602",
+        "Tornillo hexagonal combinado",
+        "1",
+        "M6 × 25"
+      ],
+      [
+        "13",
+        "06E117021G",
+        "Enfriador de aceite",
+        "1",
+        ""
+      ],
+      [
+        "14",
+        "06E117070D",
+        "Junta del enfriador de aceite",
+        "1",
+        "Hasta 11-10-2014"
+      ],
+      [
+        "15",
+        "N10745101",
+        "Tornillo de cabeza plana",
+        "4",
+        "M6 × 20"
+      ],
+      [
+        "16",
+        "06E115630B",
+        "Tubo de varilla de aceite",
+        "1",
+        ""
+      ],
+      [
+        "17",
+        "034115427B",
+        "Junta tórica",
+        "1",
+        "12 × 2"
+      ],
+      [
+        "18",
+        "06E115418",
+        "Tapón del tubo de aceite",
+        "1",
+        ""
+      ],
+      [
+        "21",
+        "06D115475",
+        "Anillo de sellado",
+        "1",
+        ""
+      ],
+      [
+        "22",
+        "N91046501",
+        "Junta tórica",
+        "1",
+        "73,5 × 2"
+      ],
+      [
+        "23",
+        "WHT000404A",
+        "Tuerca con collar",
+        "1",
+        "M7"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/109/109010",
+    "group": "Árboles de levas y válvulas",
+    "scope": "CGWB / CGXB / CGWD / CTUA",
+    "rows": [
+      [
+        "1",
+        "06E109101BG",
+        "Árbol de levas de admisión",
+        "1",
+        "Cilindros 1–3"
+      ],
+      [
+        "2",
+        "06E109101BH",
+        "Árbol de levas de admisión",
+        "1",
+        "Cilindros 4–6"
+      ],
+      [
+        "3",
+        "06E109102BG",
+        "Árbol de levas de escape",
+        "1",
+        "Cilindros 4–6"
+      ],
+      [
+        "4",
+        "06E109102BF",
+        "Árbol de levas de escape",
+        "1",
+        "Cilindros 1–3"
+      ],
+      [
+        "5",
+        "06E109257N",
+        "Válvula de control",
+        "2",
+        "Desde 15-08-2011; usar también N91211101"
+      ],
+      [
+        "6",
+        "07L109311",
+        "Taqué",
+        "1",
+        ""
+      ],
+      [
+        "7",
+        "06E109345B",
+        "Anillo de sellado",
+        "2",
+        ""
+      ],
+      [
+        "9",
+        "06E109417N",
+        "Balancín de rodillo",
+        "24",
+        "Desde 21-03-2011"
+      ],
+      [
+        "10",
+        "022109423D",
+        "Compensador hidráulico",
+        "24",
+        "Escape"
+      ],
+      [
+        "11",
+        "WHT002789",
+        "Junta tórica",
+        "2",
+        "14,8 × 1,9"
+      ],
+      [
+        "12",
+        "06E109601E",
+        "Válvula de admisión",
+        "12",
+        "104 mm"
+      ],
+      [
+        "13",
+        "06D109611H",
+        "Válvula de escape",
+        "12",
+        ""
+      ],
+      [
+        "14",
+        "06E109623L",
+        "Resorte de válvula",
+        "24",
+        ""
+      ],
+      [
+        "15",
+        "06E109641A",
+        "Platillo de resorte",
+        "24",
+        ""
+      ],
+      [
+        "16",
+        "036109651",
+        "Semicono de válvula",
+        "48",
+        ""
+      ],
+      [
+        "17",
+        "036109675A",
+        "Retén de vástago",
+        "24",
+        "6 mm; usar también 100109001B"
+      ],
+      [
+        "18 / 19",
+        "06E109285J",
+        "Tapa",
+        "1 / 1",
+        "Cantidad separada por posición"
+      ],
+      [
+        "20",
+        "N91211101",
+        "Tornillo Allen con collar",
+        "2",
+        "M5 × 12; desde 15-08-2011"
+      ],
+      [
+        "21",
+        "N10082912",
+        "Tornillo hexagonal autoblocante",
+        "16",
+        "M6 × 16"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/133/133054",
+    "group": "Inyección y alimentación de combustible",
+    "scope": "CGWB / CGWD / CGXB / CTUA",
+    "rows": [
+      [
+        "1",
+        "07L127026Q",
+        "Bomba de combustible de alta presión",
+        "1",
+        "Hasta 17-06-2013"
+      ],
+      [
+        "1",
+        "07L127026AB",
+        "Bomba de combustible de alta presión",
+        "1",
+        "Desde 17-06-2013; alternativa según fecha"
+      ],
+      [
+        "2",
+        "06E127248",
+        "Junta tórica de bomba",
+        "1",
+        "31,5 × 2"
+      ],
+      [
+        "3",
+        "N91026802",
+        "Tornillo multipunta",
+        "2",
+        "M8 × 20; hasta 09-09-2013"
+      ],
+      [
+        "3",
+        "N91048802",
+        "Tornillo de dentado interior",
+        "2",
+        "M8 × 20; desde 09-09-2013"
+      ],
+      [
+        "6",
+        "06E906051K",
+        "Sensor de baja presión",
+        "1",
+        ""
+      ],
+      [
+        "7",
+        "06E906149B",
+        "Junta tórica de sensor",
+        "1",
+        "8,2 × 1,5"
+      ],
+      [
+        "8",
+        "06E127501AA",
+        "Tubería de combustible",
+        "1",
+        ""
+      ],
+      [
+        "9",
+        "07L127065A",
+        "Adaptador",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "06E127233D",
+        "Retén de tubería de combustible",
+        "4",
+        "8 mm"
+      ],
+      [
+        "22",
+        "079129717B",
+        "Junta inferior de admisión",
+        "6",
+        ""
+      ],
+      [
+        "23",
+        "06E906036P",
+        "Inyector",
+        "6",
+        "Desde 13-06-2011; requiere elementos de montaje de catálogo"
+      ],
+      [
+        "24",
+        "06D133036K",
+        "Elemento de apoyo de inyector",
+        "6",
+        ""
+      ],
+      [
+        "24",
+        "06E906189F",
+        "Elemento de apoyo de inyector",
+        "6",
+        ""
+      ],
+      [
+        "25",
+        "06E998907E",
+        "Kit de reparación de inyector",
+        "1",
+        ""
+      ],
+      [
+        "26",
+        "06E133791G",
+        "Manguera de vacío izquierda",
+        "1",
+        ""
+      ],
+      [
+        "26",
+        "06E133792G",
+        "Manguera de vacío derecha",
+        "1",
+        ""
+      ],
+      [
+        "28",
+        "079129717D",
+        "Junta superior de admisión",
+        "6",
+        ""
+      ],
+      [
+        "30",
+        "06E127065F",
+        "Racor de combustible",
+        "1",
+        "Hasta 11-02-2013"
+      ],
+      [
+        "30",
+        "06E127065C",
+        "Racor de combustible",
+        "1",
+        "Desde 11-02-2013"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/103/103040",
+    "group": "Ventilación del cárter y cubiertas",
+    "scope": "CGWB / CGXB / CGWD / CTUA; selección por PR",
+    "rows": [
+      [
+        "1",
+        "06E103207M",
+        "Tubo de ventilación",
+        "1",
+        "PR 0GV / 7MA; lista de PR visible incompleta"
+      ],
+      [
+        "1",
+        "06E103207AC",
+        "Tubo de ventilación",
+        "1",
+        "PR 7GB; desde 30-04-2012"
+      ],
+      [
+        "—",
+        "06E103402",
+        "Codo de ventilación",
+        "1",
+        "Incluido en posición 1"
+      ],
+      [
+        "—",
+        "N10769401",
+        "Abrazadera de resorte",
+        "1",
+        "12,5 × 8,4; incluida en posición 1"
+      ],
+      [
+        "2",
+        "06E103213",
+        "Tubería de respiración",
+        "1",
+        ""
+      ],
+      [
+        "3",
+        "06E103213A",
+        "Tubería de respiración",
+        "1",
+        ""
+      ],
+      [
+        "3",
+        "06E103213B",
+        "Tubería de respiración",
+        "1",
+        "PR 7GB"
+      ],
+      [
+        "4",
+        "06E103217AC",
+        "Manguera de ventilación",
+        "1",
+        ""
+      ],
+      [
+        "4",
+        "06E103217AF",
+        "Manguera de ventilación",
+        "1",
+        "PR 7GB; desde 30-04-2012"
+      ],
+      [
+        "5",
+        "06E103226",
+        "Goma de anclaje",
+        "2",
+        ""
+      ],
+      [
+        "6",
+        "079103314",
+        "Grapa de sujeción",
+        "4",
+        ""
+      ],
+      [
+        "8",
+        "06E103926N",
+        "Cubierta decorativa Audi",
+        "1",
+        "Sólo compresor 06E145601G"
+      ],
+      [
+        "9",
+        "06E103927K",
+        "Cubierta decorativa V6 TFSI",
+        "1",
+        ""
+      ],
+      [
+        "14",
+        "N10203601",
+        "Abrazadera de oreja",
+        "1",
+        "12,3 × 7 × 0,6; PR 7GB"
+      ],
+      [
+        "18",
+        "N90962502",
+        "Arandela de sujeción",
+        "4",
+        "B-2.0 × 9.75"
+      ],
+      [
+        "25",
+        "WHT004793A",
+        "Junta tórica",
+        "2",
+        "23 × 3"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.lllparts.co.uk/catalogs/audi/USA/A6Q/717/1/145/145020",
+    "group": "Compresor y refrigeración de carga",
+    "scope": "Catálogo USA; CGWB / CGXB / CGWD / CTUA. Confirmar aplicación regional y referencia montada",
+    "rows": [
+      [
+        "1",
+        "06E145601AN",
+        "Compresor completo",
+        "1",
+        "Incluye posiciones 1A–38 según catálogo"
+      ],
+      [
+        "1",
+        "06E145603M",
+        "Compresor",
+        "1",
+        "Alternativa de la posición 1; no sumar"
+      ],
+      [
+        "2",
+        "06E145218",
+        "Tapón de compresor",
+        "1",
+        ""
+      ],
+      [
+        "3",
+        "06E127535A",
+        "Tapón de sellado",
+        "1",
+        ""
+      ],
+      [
+        "4",
+        "06E127535B",
+        "Tapón de sellado",
+        "2",
+        ""
+      ],
+      [
+        "5",
+        "057128063D",
+        "Unidad de control de mariposa",
+        "1",
+        ""
+      ],
+      [
+        "6",
+        "N90521604",
+        "Junta tórica",
+        "2",
+        "55 × 3; usar en pares"
+      ],
+      [
+        "7",
+        "06E145641B",
+        "Racor del compresor",
+        "1",
+        ""
+      ],
+      [
+        "8",
+        "06E145175A",
+        "Adaptador",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "06E198012A",
+        "Juego de juntas",
+        "1",
+        "Usar también dos N90521604"
+      ],
+      [
+        "12",
+        "06E133062G",
+        "Adaptador de mariposa",
+        "1",
+        ""
+      ],
+      [
+        "13",
+        "06E145175H",
+        "Adaptador",
+        "1",
+        ""
+      ],
+      [
+        "14",
+        "06E145272C",
+        "Junta tórica",
+        "2",
+        "Usar en pares"
+      ],
+      [
+        "16",
+        "038906051J",
+        "Sensor de presión",
+        "2",
+        "Izquierda y derecha"
+      ],
+      [
+        "17",
+        "03C906051F",
+        "Sensor de presión",
+        "1",
+        "Trasero"
+      ],
+      [
+        "18",
+        "036906149D",
+        "Junta tórica de sensor",
+        "3",
+        "7,59 × 2,62"
+      ],
+      [
+        "23",
+        "06E145621E",
+        "Intercambiador de aire de carga",
+        "2",
+        "Comprobar número montado; requiere juntas y tornillos asociados"
+      ],
+      [
+        "23",
+        "06E145621F",
+        "Intercambiador de aire de carga",
+        "2",
+        "Alternativa; comprobar número montado"
+      ],
+      [
+        "24",
+        "06E145723A",
+        "Junta de intercambiador",
+        "2",
+        "Usar en pares"
+      ],
+      [
+        "26",
+        "06E145723E",
+        "Junta de intercambiador",
+        "2",
+        "59,92 × 3,53; usar en pares"
+      ],
+      [
+        "34",
+        "06E145607A",
+        "Unidad de accionamiento",
+        "1",
+        "Usar 06E145635A si corresponde"
+      ],
+      [
+        "35",
+        "06E145635A",
+        "Resorte de accionamiento",
+        "1",
+        ""
+      ]
+    ]
+  },
+  {
+    "source": "https://www.lllparts.co.uk/product/4g0407693h/suspension-guide-4g0407693h",
+    "group": "Suspensión delantera: brazos y bujes",
+    "scope": "A6 2012–2014; desde 15-08-2011; selección por PR",
+    "rows": [
+      [
+        "1",
+        "8K0407151F",
+        "Brazo delantero izquierdo",
+        "1",
+        "PR FM0"
+      ],
+      [
+        "1",
+        "8K0407151G",
+        "Brazo delantero izquierdo",
+        "1",
+        "PR FN0"
+      ],
+      [
+        "1",
+        "8K0407152F",
+        "Brazo delantero derecho",
+        "1",
+        "PR FM0"
+      ],
+      [
+        "1",
+        "8K0407152G",
+        "Brazo delantero derecho",
+        "1",
+        "PR FN0"
+      ],
+      [
+        "2",
+        "8K0407182B",
+        "Buje interior delantero",
+        "2",
+        "PR FM0"
+      ],
+      [
+        "2",
+        "8K0407182C",
+        "Buje interior delantero",
+        "2",
+        "PR FN0"
+      ],
+      [
+        "3",
+        "4E0407181B",
+        "Buje de caucho-metal",
+        "2",
+        ""
+      ],
+      [
+        "4",
+        "WHT001949",
+        "Tornillo de cabeza redonda",
+        "2",
+        "M12 × 1,5 × 92"
+      ],
+      [
+        "5",
+        "WHT003684",
+        "Tuerca autoblocante con arandela",
+        "4",
+        "M12 × 1,5"
+      ],
+      [
+        "6",
+        "WHT006151",
+        "Tuerca con collar autoblocante",
+        "2",
+        "M14 × 1,5; desde 18-06-2012"
+      ],
+      [
+        "7",
+        "4G0407693J",
+        "Brazo guía izquierdo delantero",
+        "1",
+        "PR FM0; también desde 01-07-2013 según fila"
+      ],
+      [
+        "7",
+        "4G0407694J",
+        "Brazo guía derecho delantero",
+        "1",
+        "PR FM0; también desde 01-07-2013 según fila"
+      ],
+      [
+        "10",
+        "8K0407505M",
+        "Brazo superior delantero izquierdo",
+        "1",
+        ""
+      ],
+      [
+        "10",
+        "8K0407506M",
+        "Brazo superior delantero derecho",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "8K0407509M",
+        "Brazo superior posterior izquierdo",
+        "1",
+        "Pertenece al eje delantero"
+      ],
+      [
+        "11",
+        "8K0407510M",
+        "Brazo superior posterior derecho",
+        "1",
+        "Pertenece al eje delantero"
+      ],
+      [
+        "12",
+        "4H0407515B",
+        "Buje interior superior",
+        "4",
+        ""
+      ],
+      [
+        "20",
+        "4G0407689C",
+        "Rótula izquierda y derecha",
+        "2",
+        ""
+      ],
+      [
+        "22",
+        "8K0407613B",
+        "Cubo de rueda",
+        "2",
+        ""
+      ],
+      [
+        "26",
+        "8K0413037L",
+        "Horquilla de suspensión izquierda",
+        "1",
+        ""
+      ],
+      [
+        "26",
+        "8K0413038L",
+        "Horquilla de suspensión derecha",
+        "1",
+        ""
+      ]
+    ]
+  }
+];

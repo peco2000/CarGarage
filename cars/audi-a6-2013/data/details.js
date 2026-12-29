@@ -577,5 +577,17 @@ export default {
   },
   "link_rear_right_1": {
     "does": "Brazo de suspensión rear_right 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "air_filter": {
+    "does": "Elemento filtrante de aire · aproximación. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "thermostat": {
+    "does": "Termostato · aproximación por fotografía. Forma ilustrativa para identificar el conjunto, no su montaje ni sus fijaciones."
+  },
+  "charge_pressure_sensor_rear": {
+    "does": "Sensor de presión trasero · envolvente. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "breather_line": {
+    "does": "Tubería de respiración · esquema. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   }
 };

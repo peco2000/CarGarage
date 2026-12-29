@@ -3859,6 +3859,88 @@ const parts = {
       ]
     ],
     "area": "car"
+  },
+  "air_filter": {
+    "name": "Elemento filtrante de aire · aproximación",
+    "nodes": [
+      "air_filter"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
+  },
+  "thermostat": {
+    "name": "Termostato · aproximación por fotografía",
+    "nodes": [
+      "thermostat_housing",
+      "thermostat_neck",
+      "thermostat_spring"
+    ],
+    "file": "base",
+    "area": "bay",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximación visual; posición sin verificar sobre la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ]
+  },
+  "charge_pressure_sensor_rear": {
+    "name": "Sensor de presión trasero · envolvente",
+    "nodes": [
+      "charge_pressure_sensor_rear"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
+  },
+  "breather_line": {
+    "name": "Tubería de respiración · esquema",
+    "nodes": [
+      "breather_line"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
   }
 };
 for(const id in parts)Object.assign(parts[id],details[id]);

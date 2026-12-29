@@ -18,10 +18,10 @@ El servidor se limita a la computadora local. Envía `Cache-Control: no-store` p
 ## Contenido incorporado
 
 - Atlas en español con cuatro conjuntos: carrocería, grupo propulsor, interior y tren rodante.
-- 193 objetos visuales seleccionables; incluye detalles gráficos, no equivale a 193 piezas mecánicas documentadas.
+- 197 objetos visuales seleccionables; incluye detalles gráficos, no equivale a 197 piezas mecánicas documentadas.
 - Rotación, zoom, búsqueda, capas, aislamiento, ocultación y vista explotada. La explosión es una separación ilustrativa, no una dirección u orden de desarme real.
 - Once capítulos originales locales y una guía de siete pasos para retirar y volver a colocar las cubiertas decorativas de motor. El progreso se conserva localmente, sin VIN ni datos personales.
-- Perfil y 26 registros bibliográficos con alcance, estado de lectura y URL de procedencia.
+- Perfil y 33 registros bibliográficos con alcance, estado de lectura y URL de procedencia.
 
 El contenido tiene una única fuente de datos: `cars/audi-a6-2013/data/handbook.js`. No se reeditan manuales de terceros ni se redistribuyen sus dibujos. La guía de cubiertas se basa en hechos del manual 3.0 TFSI, redactados de nuevo: https://workshop-manuals.com/audi/a6_c7/6_cylinder_direct_injection_engine_with/engine_cover_panel/removing_and_installing_engine_cover_panel/ . Requiere confirmar que los anclajes de la unidad coinciden.
 
@@ -54,4 +54,11 @@ La ficha comercial de LLLParts bloqueó la consulta directa; se localizaron tabl
 
 ## Fotos y referencias OE
 
-La pestaña Piezas OE muestra referencias documentadas, antecedentes, posición y estado de compatibilidad. La búsqueda acepta números sin espacios. Una referencia asociada a una malla no acredita el montaje de esa referencia en el auto. Hay 31 referencias documentadas de pasarruedas, admisión, bomba de vacío, refrigeración y soportes del motor. Se conservan posición, cantidad y condiciones publicadas. Son candidatas: las variantes no equivalen a piezas instaladas. Sólo el pasarruedas tiene enlace a una malla esquemática; las nuevas fichas carecen de malla y fotografía individual. El capítulo local Fotos de tu auto y números de pieza explica la captura exterior, de interiores, vano motor y etiquetas accesibles sin desmontaje.
+La pestaña Piezas OE muestra referencias documentadas, antecedentes, posición y estado de compatibilidad. La búsqueda acepta números sin espacios. Una referencia asociada a una malla no acredita el montaje de esa referencia en el auto. Hay 149 referencias documentadas de pasarruedas, admisión, bomba de vacío, refrigeración y soportes del motor. Se conservan posición, cantidad y condiciones publicadas. Son candidatas: las variantes no equivalen a piezas instaladas. Hay mallas ilustrativas enlazadas al pasarruedas, caja de filtro, filtro de aire, termostato, sensor de presión trasero y tubo de respiración. Trece referencias tienen foto comercial desde el proveedor, con marca y procedencia. Las alternativas no se presentan como Genuine. El capítulo local Fotos de tu auto y números de pieza explica la captura exterior, de interiores, vano motor y etiquetas accesibles sin desmontaje.
+
+
+## Fotografías y revisión visual
+
+Las fotos se describen en [créditos y alcance](../../cars/audi-a6-2013/photos/README.md). Cada pieza permite agregar o quitar una foto propia en IndexedDB. Las fotos personales no salen del navegador. No hay sincronización entre dispositivos; borrar los datos del sitio elimina esas fotos. Las fotos comerciales requieren conexión y dependen del proveedor.
+
+La carrocería tiene normales suavizadas, curvatura de capó y laterales, paragolpes y retrovisores redondeados, pintura con capa transparente y luces ajustadas a la escala. Sigue siendo una aproximación; los nuevos componentes de servicio tienen posiciones sin verificar. No son un despiece CAD completo.

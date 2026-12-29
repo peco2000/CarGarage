@@ -5,13 +5,13 @@ Hidden components and hardware are not engineering reconstructions.
 import math
 import json
 from mesh import objects, parts, details, DEST, box, cylinder, loft, write_model, MATERIALS
-from forms import tube, torus, panel, surface
+from forms import tube, torus, panel, surface, ellipsoid
 
 FRONT,REAR,WB=9.12,-40.03,29.12
 MATERIALS += [('interior',[.065,.072,.08,1],.05,.85),('engine',[.32,.35,.38,1],.6,.5),('reservoir',[.72,.69,.64,1],0,.5),('led',[.85,.91,1,1],.1,.15)]
 SIDES=[('left',1,'izquierda'),('right',-1,'derecha')]
 def width(z):return 9.37-.95*(max(0,abs(z+15.45)-18)/7)**1.2
-def shoulder(z):return 8.7-.9*max(0,(z-1)/8)-.7*max(0,(-z-34)/6)
+def shoulder(z):return 9.0-1.05*max(0,(z-1)/8)-.7*max(0,(-z-34)/6)
 
 def flank(name,label,z0,z1,s):
     rows=[]
@@ -21,14 +21,33 @@ def flank(name,label,z0,z1,s):
             d=abs(z-axle)
             if d<3.65:y0=max(y0,3.36+math.sqrt(3.65**2-d*d))
         y1=shoulder(z)
-        rows.append([[s*(width(z)-.55*(1-k/8)+.12*math.sin(k/8*math.pi)),y0+(y1-y0)*k/8,z] for k in range(9)])
+        row=[]
+        for k in range(21):
+            t=k/20
+            # Sculpted door section and shoulder: visual estimates from the reference photos.
+            inset=.62*(1-t)+.9*max(0,(t-.78)/.22)**1.2
+            waist=.16*math.exp(-((t-.48)/.18)**2)
+            row.append([s*(width(z)-inset-waist),y0+(y1-y0)*t,z])
+        if name.startswith('fender'):
+            t=max(0,min(1,(7.8-z)/15.45)); inner=5.2+3.15*t
+            outside=row[-1]
+            for k in range(1,6):
+                q=k/5
+                row.append([outside[0]*(1-q)+s*inner*q,outside[1]*(1-q)+(7.25+1.65*t)*q+.08*math.sin(q*math.pi),z])
+        rows.append(row)
     surface(name,label,rows)
 
 def deck(name,label,z0,z1,y0,y1,w=8.7):
     rows=[]
     for j in range(28):
-        t=j/27;z=z0+(z1-z0)*t;half=w-.65*abs(t-.5)
-        rows.append([[half*(k/12-1),y0+(y1-y0)*t+.22*(1-(k/12-1)**2)+(.25*math.sin(t*math.pi) if name=='roof' else 0),z] for k in range(25)])
+        t=j/27;z=z0+(z1-z0)*t;half=(5.2+3.15*t if name=='hood' else w-.65*abs(t-.5))
+        row=[]
+        for k in range(41):
+            u=k/20-1
+            crown=(.25 if name=='roof' else .32)*(1-u*u)
+            hood_ridge=.09*math.exp(-((abs(u)-.65)/.07)**2) if name=='hood' else 0
+            row.append([half*u,y0+(y1-y0)*t+crown+hood_ridge+(.25*math.sin(t*math.pi) if name=='roof' else .08*math.sin(t*math.pi)),z])
+        rows.append(row)
     surface(name,label,rows)
 
 for suffix,s,side in SIDES:
@@ -55,9 +74,17 @@ for suffix,s,side in SIDES:
     for key,pts in [('a_pillar',[[s*8.4,8.95,-7.9],[s*7.3,14.1,-13.6]]),('c_pillar',[[s*7.3,14,-24.4],[s*8.3,9,-30.4]])]:tube(key+'_'+suffix,'Pilar '+key[0].upper()+' '+side,pts,.25)
     tube('b_pillar_'+suffix,'Pilar B '+side,[[s*8.45,8.8,-18.35],[s*7.25,14.2,-18.35]],.23,4)
     tube('window_trim_'+suffix,'Marco de ventanillas '+side,[f[0],f[1],f[2],r[2],r[3],f[3],f[0]],.065,3)
-    a,b=sorted([s*8.4,s*10.2]);box('mirror_'+suffix,'Retrovisor '+side,[a,9.4,-9.9],[b,10.25,-8.3])
+    ellipsoid('mirror_'+suffix,'Retrovisor '+side,[s*9.25,9.8,-9.1],[1.05,.52,.86])
     tube('mirror_indicator_'+suffix,'Intermitente de retrovisor '+side,[[s*9,9.6,-8.27],[s*10,9.6,-8.27]],.055,10)
-loft('front_bumper','Paragolpes delantero',[(7.85,2.4,6.3,8.75,8.55),(9.12,2.8,6.1,8.1,8.15)])
+# Rounded bumper skins; openings remain illustrative, not validated trim variants.
+front_rows=[]
+for j in range(21):
+    v=j/20; row=[]
+    for k in range(81):
+        u=k/40-1; x=u*(8.65+.3*math.sin(v*math.pi)); top=7.15-.85*min(1,abs(u)*1.7)
+        row.append([x,2.35+(top-2.35)*v,9.1-1.7*abs(u)**3-.24*(1-v)**2])
+    front_rows.append(row)
+surface('front_bumper','Paragolpes delantero',front_rows)
 grille=[[-4.7,2.9,9.24],[4.7,2.9,9.24],[5.25,6.8,9.24],[4.5,7.2,9.24],[-4.5,7.2,9.24],[-5.25,6.8,9.24]]
 panel('grille','Parrilla frontal',grille,4);tube('grille_surround','Marco cromado de parrilla',grille+[grille[0]],.085,3)
 for j in range(7):
@@ -69,7 +96,11 @@ for suffix,s,side in SIDES:
     panel('lower_intake_'+suffix,'Entrada inferior '+side,[[s*5.5,3.2,9.25],[s*7.8,3.25,9.25],[s*8.0,4.3,9.25],[s*5.5,4.35,9.25]],4)
     panel('taillight_'+suffix,'Óptica trasera '+side,[[s*4.6,7.3,-40.05],[s*8.45,7.2,-39.1],[s*8.35,8.4,-38.9],[s*4.6,8.45,-39.85]],6)
     torus('exhaust_tip_'+suffix,'Salida de escape '+side,[s*6.35,2.8,-40.2],.52,.09,3,'running','z')
-loft('rear_bumper','Paragolpes trasero',[(-38.6,2.3,6.7,8.8,8.9),(-40.03,2.8,6.9,8,8.4)])
+rear_rows=[]
+for j in range(21):
+    v=j/20
+    rear_rows.append([[(k/40-1)*(8.4+.55*math.sin(v*math.pi)),2.35+4.6*v,-40.03+1.3*abs(k/40-1)**3+.25*(1-v)**2] for k in range(81)])
+surface('rear_bumper','Paragolpes trasero',rear_rows)
 panel('rear_panel','Panel posterior',[[-8.4,6.4,-40],[8.4,6.4,-40],[8.2,8,-39.9],[-8.2,8,-39.9]])
 
 # Interior and trunk: visible assemblies only, no hidden restraint hardware.
@@ -117,6 +148,23 @@ for axle,z,x in [('front',0,8.135),('rear',-WB,8.09)]:
         tube('strut_'+key,'Amortiguador '+axle+' '+side,[[s*6.4,3.8,z],[s*6,7.8,z-.5]],.2,8,'running')
         tube('spring_'+key,'Resorte '+axle+' '+side,[[s*6+.55*math.sin(t),4.5+t/(math.tau*5)*2.5,z-.3+.55*math.cos(t)] for t in [i*math.tau*5/120 for i in range(121)]],.085,4,'running',8)
         for j,offset in enumerate([-1.4,1.4]):tube('link_'+key+'_'+str(j),'Brazo de suspensión '+key+' '+str(j+1),[[s*3.7,3,z+offset],[s*7.5,3.7,z]],.12,8,'running')
+
+# Catalogue-linked schematic service components. Coordinates are visual estimates.
+MATERIALS.append(('filter_paper',[.72,.59,.36,1],0,.88))
+cylinder('air_filter','Elemento filtrante de aire · aproximación',-7.25,-4.95,6.1,-1.25,.78,11,'base')
+# A single component owns several mesh nodes, preserving selectable assembly semantics.
+def collect_part(id,label,node_ids):
+    for child in node_ids:
+        parts.pop(child,None);details.pop(child,None)
+    parts[id]={'name':label,'nodes':node_ids,'file':'base','area':'bay',
+               'specs':[['Geometría','Aproximación visual; posición sin verificar sobre la unidad','check']]}
+    details[id]={'does':label+'. Forma ilustrativa para identificar el conjunto, no su montaje ni sus fijaciones.'}
+ellipsoid('thermostat_housing','Carcasa ilustrativa de termostato',[0,5.55,2.1],[1.3,.3,.85],4,'base')
+tube('thermostat_neck','Racor ilustrativo de termostato',[[.8,5.6,2.2],[1.5,5.7,2.4]],.28,4,'base')
+tube('thermostat_spring','Resorte ilustrativo de termostato',[[.4*math.cos(t),5.6+t/(math.tau*4)*1.1,2.1+.4*math.sin(t)] for t in [i*math.tau*4/96 for i in range(97)]],.05,3,'base')
+collect_part('thermostat','Termostato · aproximación por fotografía',['thermostat_housing','thermostat_neck','thermostat_spring'])
+box('charge_pressure_sensor_rear','Sensor de presión trasero · envolvente',[-.45,6.6,-3.75],[.45,7.05,-3.2],4,'base')
+tube('breather_line','Tubería de respiración · esquema',[[2.6,6.2,-3.8],[2.6,6.8,-4.7],[1.7,6.9,-5.1]],.18,4,'base')
 
 descriptions={'supercharger':'Comprime el aire de admisión. Esta familia utiliza compresor volumétrico; la malla no reproduce sus internos.',
  'engine_cover_front':'Cubierta decorativa a presión. La guía local permite revisar su retirada y colocación; confirmar que los anclajes coinciden.',

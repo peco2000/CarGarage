@@ -1,3 +1,5 @@
+import extra from './catalog-extra.js';
+import photos from './photos.js';
 // A catalogue record identifies a reference, not the part fitted to this specific car.
 const initial = [
   {
@@ -59,8 +61,23 @@ const researched = groups.flatMap(([path, group, application, rows]) => rows.map
  number, name, group, position, quantity,
  side: note || 'Sin indicación adicional en la fila consultada',
  fitment: application + '. Identificación de fábrica, PR y sustituciones de esta unidad pendientes de confirmar.',
- geometry: 'Sin malla individual ni fotografía real incorporadas',
+ geometry: 'Sin malla individual verificada',
  source: 'https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/' + path,
  checked: '2026-12-29',
 })));
-export default [...initial, ...researched];
+const extraRecords = extra.flatMap(({source, group, scope, rows}) => rows.map(([position, number, name, quantity, note]) => ({
+ number, name, group, position, quantity, side: note || 'Sin indicación adicional',
+ fitment: scope + '. Aplicación a la unidad pendiente de identificación de fábrica, PR y revisión montada.',
+ geometry: 'Sin malla individual verificada', source, checked: '2026-12-29',
+})));
+const unique = new Map();
+for (const row of [...initial, ...researched, ...extraRecords]) {
+ const key = row.number.replace(/[^a-z0-9]/gi, '').toUpperCase();
+ const application = { group:row.group || 'Carrocería', position:row.position, quantity:row.quantity, note:row.side, fitment:row.fitment, source:row.source };
+ if (unique.has(key)) unique.get(key).applications.push(application);
+ else unique.set(key, {...row, applications:[application], photos:photos.products[key] || []});
+}
+// A link to the existing schematic envelope is not a VIN fitment confirmation.
+const links = { '4G0133836R':'airbox', '06E103011BS':'engine_block', '4G0133843':'air_filter', '06E121111AL':'thermostat', '03C906051F':'charge_pressure_sensor_rear', '06E103213':'breather_line' };
+for (const [code, part] of Object.entries(links)) if (unique.has(code)) {unique.get(code).modelPart = part;unique.get(code).geometry='Malla ilustrativa; forma y posición aproximadas, sin validar sobre la unidad.';}
+export default [...unique.values()];

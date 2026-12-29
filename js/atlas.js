@@ -1,4 +1,5 @@
-import { car, parts, files, handbook, catalog } from './car.js';
+import { car, parts, files, handbook, catalog, photoLibrary, shown } from './car.js';
+import { partPhotos } from './part-photos.js';
 import { createAtlas } from './atlas-view.js?v=20261229';
 
 const $ = id => document.getElementById(id);
@@ -6,7 +7,7 @@ const el = (tag, text, cls) => { const e = document.createElement(tag); if (text
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const codeKey = s => normalize(s || '').replace(/[^a-z0-9]/g, '');
 const labels = car.assemblyLabels || {};
-let viewer, tab = 'parts', selected = null, activeGuide = null, stepIndex = 0, guideLayers = null;
+let viewer, tab = 'parts', selected = null, activeGuide = null, stepIndex = 0, guideLayers = null, catalogGroup = '', photoOnly = false;
 const content = handbook || { chapters: [], guides: [], photoReferences: [], limitation: 'Sin contenido técnico cargado.' };
 
 function button(text, action, cls) { const b = el('button', text, cls); b.addEventListener('click', action); return b; }
@@ -31,7 +32,7 @@ function resetGuide() {
 }
 function welcome() {
   const r = $('atlas-reader'); r.replaceChildren(el('div','TU BIBLIOTECA DE TALLER','atlas-eyebrow'),el('h2','Explorá el auto por conjuntos'),el('p','Seleccioná una pieza del modelo o de la lista. Abrí Manual para leer el contenido técnico sin salir de esta pantalla. Las Guías ofrecen operaciones paso a paso incorporadas.'),badge('Alcance parcial, visible y documentado'),el('p',content.limitation));
-  r.append(el('h3','Qué contiene esta versión'),facts([['Objetos visuales',String(Object.keys(parts).length)],['Conjuntos',String(Object.keys(files).length)],['Capítulos locales',String(content.chapters.length)],['Guías locales',String(content.guides.length)]]));
+  r.append(el('h3','Qué contiene esta versión'),facts([['Referencias OE',String(catalog.length)],['Referencias con foto comercial',String(catalog.filter(c=>c.photos?.length).length)],['Objetos visuales',String(Object.keys(parts).length)],['Conjuntos',String(Object.keys(files).length)],['Capítulos locales',String(content.chapters.length)],['Guías locales',String(content.guides.length)]]));
   const photos = el('details'); photos.append(el('summary','Cómo se construyó el modelo'));
   photos.append(el('p','Exterior paramétrico construido observando fotos reales de otra unidad y dimensiones Audi. Los componentes internos no fotografiados son esquemáticos. No es fotogrametría ni una réplica verificada de tu auto.'));
   for (const p of content.photoReferences) { photos.append(el('h4',p.name),el('p',p.used)); }
@@ -40,13 +41,15 @@ function welcome() {
 function selectPart(id) {
   if (!id || !parts[id]) return;
   selected = id; viewer?.select(id);
-  const p = parts[id], r = $('atlas-reader');
-  r.replaceChildren(el('div',labels[p.file] || p.file,'atlas-eyebrow'),el('h2',p.name),badge('Geometría aproximada'),el('p',p.does),facts(p.specs?.map(([a,b])=>[a,b])));
-  const record=catalog.find(c=>c.modelPart===id);
+  const p = parts[id], r = $('atlas-reader'), record=catalog.find(c=>c.modelPart===id);
+  r.replaceChildren(el('div',labels[p.file] || p.file,'atlas-eyebrow'),el('h2',p.name),badge('Geometría aproximada'));
+  r.append(partPhotos({key:record?'oe:'+codeKey(record.number):'part:'+id,name:p.name,photos:record?.photos?.length?record.photos:(photoLibrary.assemblies[p.file]||[]),base:new URL('../'+shown.at,import.meta.url)}));
+  r.append(el('p',p.does),facts(p.specs?.map(([a,b])=>[a,b])));
   r.append(el('h3','Número de pieza Audi / OE'));
   if(record)r.append(button(record.number,()=>openCatalog(record),'atlas-oe-number'),el('p','Referencia documentada en catálogo; no confirma que sea la pieza montada en tu auto.'));
   else if(p.number)r.append(el('p',p.number,'atlas-oe-number'));
   else r.append(el('p','Sin referencia verificada para esta unidad. No se asignó un número por semejanza de la malla.','atlas-small'));
+
   const actions = el('div',null,'atlas-actions');
   actions.append(button('Acercar',()=>viewer?.zoom(id)),button(viewer?.hidden(id)?'Mostrar':'Ocultar',()=>{viewer?.hide(id,!viewer.hidden(id));selectPart(id);}),button('Aislar',()=>viewer?.isolate(true)),button('Ver conjunto',()=>viewer?.isolate(false)));
   r.append(actions,el('h3','Lectura relacionada'));
@@ -56,9 +59,13 @@ function selectPart(id) {
 }
 function openCatalog(record) {
   resetGuide();selected=record.modelPart;
-  if(parts[selected]){viewer?.select(selected);viewer?.zoom(selected);}
+  viewer?.isolate(false);viewer?.select(parts[selected]?selected:null);
+  if(parts[selected])viewer?.zoom(selected);else viewer?.zoom();
   const r=$('atlas-reader');r.replaceChildren(el('div','CATÁLOGO AUDI / OE','atlas-eyebrow'),el('h2',record.name),el('p',record.number,'atlas-oe-number'),badge('Referencia documentada · compatibilidad de la unidad pendiente'));
+  r.append(partPhotos({key:'oe:'+codeKey(record.number),name:record.name,photos:record.photos||[],base:new URL('../'+shown.at,import.meta.url)}));
+  if(parts[selected]){const actions=el('div',null,'atlas-actions');actions.append(button('Aislar pieza en 3D',()=>{viewer?.select(selected);viewer?.isolate(true);viewer?.zoom(selected);}),button('Ver auto completo',()=>viewer?.isolate(false)));r.append(actions);}
   r.append(facts([['Número sin espacios',codeKey(record.number).toUpperCase()],['Referencias anteriores publicadas',(record.previous||[]).join(' · ')||'No documentadas'],['Conjunto',record.group || 'Carrocería'],['Posición en lámina',record.position || 'No registrada'],['Cantidad en posición de catálogo',record.quantity || 'No registrada'],['Notas de la fila',record.side],['Compatibilidad',record.fitment],['Representación 3D',record.geometry],['Consulta de la fuente',record.checked]]));
+  for (const application of (record.applications||[]).slice(1)) r.append(el('h3','También figura en '+application.group),facts([['Posición',application.position],['Cantidad de esa posición',application.quantity],['Notas',application.note],['Aplicación',application.fitment]]));
   r.append(el('p','La referencia identifica un producto de catálogo. Antes de usarla como repuesto de este auto deben coincidir la aplicación, los códigos PR y las sustituciones vigentes. La malla es una ilustración.'),provenance([{title:'Fuente de catálogo aportada',url:record.source},...(record.crosscheck ? [{title:'Contraste de posición y referencia',url:record.crosscheck}] : [])]));
 }
 function openChapter(c) {
@@ -99,8 +106,13 @@ function drawList() {
     }
   }else if(tab==='catalog'){
     list.append(el('p',`${catalog.length} referencias documentadas. Catálogo parcial; las variantes no equivalen a piezas instaladas.`,'atlas-small'));
-    const matches=catalog.filter(c=>normalize(c.name+' '+(c.group||'')+' '+c.fitment).includes(q)||codeKey(c.number).includes(codeKey(q))||(c.previous||[]).some(n=>codeKey(n).includes(codeKey(q))));
-    for(const record of matches){const b=button('',()=>openCatalog(record),'atlas-list-row');b.append(el('strong',record.number),el('small',record.name+(record.group ? ' · '+record.group : '')));list.append(b);}
+    const filters=el('div',null,'atlas-catalog-filters'),groupSelect=el('select');groupSelect.setAttribute('aria-label','Filtrar catálogo por conjunto');
+    for(const name of ['',...new Set(catalog.flatMap(c=>(c.applications||[{group:c.group}]).map(a=>a.group)).filter(Boolean))]){const option=el('option',name||'Todos los conjuntos');option.value=name;groupSelect.append(option);}groupSelect.value=catalogGroup;groupSelect.addEventListener('change',()=>{catalogGroup=groupSelect.value;drawList();});
+    const photoFilter=el('label'),check=el('input');check.type='checkbox';check.checked=photoOnly;check.addEventListener('change',()=>{photoOnly=check.checked;drawList();});photoFilter.append(check,document.createTextNode('Con foto comercial'));filters.append(groupSelect,photoFilter);list.append(filters);
+    const matches=catalog.filter(c=>(!catalogGroup||c.applications?.some(a=>a.group===catalogGroup))&&(!photoOnly||c.photos?.length)).filter(c=>normalize([c.name,c.group||'',c.side||'',c.fitment,...(c.applications||[]).map(a=>a.group+' '+a.note+' '+a.fitment)].join(' ')).includes(q)||codeKey(c.number).includes(codeKey(q))||(c.previous||[]).some(n=>codeKey(n).includes(codeKey(q))));
+    for(const record of matches){const b=button('',()=>openCatalog(record),'atlas-list-row');
+      if(record.photos?.length){const image=el('img');image.src=record.photos[0].url;image.alt='Foto comercial de '+record.name;image.loading='lazy';image.referrerPolicy='no-referrer';image.className='atlas-catalog-thumb';image.addEventListener('error',()=>image.hidden=true);b.append(image);}
+      b.append(el('strong',record.number),el('small',record.name+(record.group ? ' · '+record.group : '')+(record.photos?.length?' · Foto':'')));list.append(b);}
     if(!matches.length)list.append(el('p','No hay una referencia documentada para esa búsqueda.'));
   }else{
     const data=tab==='chapters'?content.chapters:content.guides;
@@ -121,5 +133,6 @@ $('atlas-reset').addEventListener('click',()=>{resetGuide();selected=null;viewer
 welcome();drawList();
 try{
   viewer=await createAtlas($('atlas-canvas'),{parts,files,onPick:id=>{resetGuide();selectPart(id);},onStatus:msg=>{$('load').textContent=msg;}});
+  if(selected)viewer.select(selected);
   $('load').hidden=true;
 }catch(error){$('load').textContent='No se pudo abrir el visor 3D. El manual local sigue disponible.';console.error(error);}

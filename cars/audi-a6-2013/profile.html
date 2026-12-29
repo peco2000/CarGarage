@@ -16,7 +16,7 @@
 <div class="notice"><strong>Atlas parcial · exterior por referencia fotográfica.</strong><br>Se revisaron fotos de otro A6 C7 2013 para construir el exterior. Los internos son esquemáticos; no hay fotogrametría de esta unidad ni un desarme mecánico completo validado.</div>
 <h2>Configuración registrada</h2><dl id="profile"></dl>
 <h2>Estado de las funciones para el Audi</h2><div class="grid">
-<section class="card"><h3>Disponible</h3><p>Atlas en español con 193 objetos visuales, cuatro conjuntos, selección, ocultación, aislamiento y vista explotada. Once capítulos locales y una guía de siete pasos. Funciona con los archivos locales del paquete, sin descargar contenido técnico de otros sitios.</p></section>
+<section class="card"><h3>Disponible</h3><p>Atlas en español con 197 objetos visuales, cuatro conjuntos, selección, ocultación, aislamiento y vista explotada. Once capítulos locales y una guía de siete pasos. Funciona con los archivos locales del paquete, sin descargar contenido técnico de otros sitios.</p></section>
 <section class="card"><h3>Pendiente</h3><p>Desarme completo: internos de motor y caja, fijaciones y conexiones, mazos, procedimientos dependientes de variante, pares y ángulos, herramientas especiales y comprobaciones de montaje. La vista explotada no indica el orden de extracción.</p></section>
 </div>
 <h2>Resultado de la búsqueda técnica</h2><dl id="findings"></dl>
@@ -46,11 +46,11 @@ document.getElementById('checked').textContent = checked;
 for (const item of catalog) {
   const card = document.createElement('article'); card.className = 'card';
   const heading = document.createElement('h3'); heading.textContent = `${item.number} · ${item.name}`;
-  const facts = document.createElement('p'); facts.textContent = `${item.side}. Referencia previa publicada: ${item.previous.join(', ')}.`;
+  const facts = document.createElement('p'); facts.textContent = `${item.side}. Referencia previa publicada: ${(item.previous||[]).join(', ') || 'No documentada'}.`;
   const status = document.createElement('p'); status.textContent = `${item.fitment}. ${item.geometry}.`;
   const source = document.createElement('a'); source.href = item.source; source.textContent = 'Ficha LLLParts'; source.target = '_blank'; source.rel = 'noopener noreferrer';
-  const crosscheck = document.createElement('a'); crosscheck.href = item.crosscheck; crosscheck.textContent = 'Contraste de catálogo'; crosscheck.target = '_blank'; crosscheck.rel = 'noopener noreferrer';
-  const links = document.createElement('p'); links.append(source, ' · ', crosscheck);
+  const crosscheck = document.createElement('a'); crosscheck.href = item.crosscheck || item.source; crosscheck.textContent = 'Contraste de catálogo'; crosscheck.target = '_blank'; crosscheck.rel = 'noopener noreferrer';
+  const links = document.createElement('p'); links.append(source); if(item.crosscheck)links.append(' · ', crosscheck);
   card.append(heading, facts, status, links); document.getElementById('catalog').append(card);
 }
 const query = document.getElementById('reference-query'), category = document.getElementById('reference-category');

@@ -44,3 +44,13 @@ def torus(name,label,center,major,minor,material=2,file='running',axis='x',width
 
 def panel(name,label,polygon,material=0,file='body'):
     add(name,label,polygon,[list(range(len(polygon)))],material,file)
+
+
+def ellipsoid(name, label, center, radii, material=0, file='body'):
+    rows=[]
+    for j in range(25):
+        latitude=math.pi*j/24
+        rows.append([[center[0]+radii[0]*math.sin(latitude)*math.cos(k*math.tau/48),
+                      center[1]+radii[1]*math.cos(latitude),
+                      center[2]+radii[2]*math.sin(latitude)*math.sin(k*math.tau/48)] for k in range(49)])
+    surface(name,label,rows,material,file)

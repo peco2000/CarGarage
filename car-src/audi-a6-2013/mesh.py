@@ -42,16 +42,24 @@ def write_model(file, objects):
         return len(doc['accessors']) - 1
 
     for name, vertices, faces, material in objects:
-        positions, normals = [], []
+        positions, normals, triangles = [], [], []
+        smooth = len(vertices) > 32
+        sums = [[0., 0., 0.] for _ in vertices]
         for face in faces:
             for j in range(1, len(face) - 1):
-                points = [vertices[face[k]] for k in (0, j, j + 1)]
+                ids = [face[k] for k in (0, j, j + 1)]
+                points = [vertices[k] for k in ids]
                 u = [points[1][k] - points[0][k] for k in range(3)]
                 v = [points[2][k] - points[0][k] for k in range(3)]
                 n = [u[1]*v[2]-u[2]*v[1], u[2]*v[0]-u[0]*v[2], u[0]*v[1]-u[1]*v[0]]
-                length = math.sqrt(sum(x*x for x in n)) or 1
-                positions.extend(points)
-                normals.extend([[x / length for x in n]] * 3)
+                triangles.append((ids, n))
+                for index in ids:
+                    for axis in range(3): sums[index][axis] += n[axis]
+        for ids, face_normal in triangles:
+            for index in ids:
+                normal = sums[index] if smooth else face_normal
+                length = math.sqrt(sum(x*x for x in normal)) or 1
+                positions.append(vertices[index]); normals.append([x / length for x in normal])
         p, n = accessor(positions, 'VEC3'), accessor(normals, 'VEC3')
         doc['scenes'][0]['nodes'].append(len(doc['nodes']))
         doc['nodes'].append({'name': name, 'mesh': len(doc['meshes'])})

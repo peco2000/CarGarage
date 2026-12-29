@@ -23,7 +23,11 @@ export default {
     "ignition_coil_right_0",
     "ignition_coil_right_1",
     "ignition_coil_right_2",
-    "intake"
+    "intake",
+    "air_filter",
+    "thermostat",
+    "charge_pressure_sensor_rear",
+    "breather_line"
   ],
   "body": [
     "fender_left",

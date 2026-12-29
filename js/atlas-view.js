@@ -7,6 +7,7 @@ export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
   const scene = setup(renderer); scene.background = new THREE.Color(0x172027);
+  scene.userData.aim({at:[0,4,-15],turn:-25,reach:35});
   const camera = new THREE.PerspectiveCamera(38, 1, .1, 600);
   const controls = new OrbitControls(camera, canvas); controls.enableDamping = true; controls.dampingFactor = .09;
   controls.minDistance = 2; controls.maxDistance = 240; controls.target.set(0, 6, -15);
@@ -32,7 +33,15 @@ export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
       holder.add(node); node.updateMatrixWorld(true);
       const center = new THREE.Box3().setFromObject(node).getCenter(new THREE.Vector3());
       node.userData.atlas = { id, file: key, base: node.position.clone(), center };
-      node.traverse(m => { if (m.isMesh) { m.userData.atlasOwner = id; m.material = m.material.clone(); m.userData.originalColor = m.material.color.clone(); } });
+      node.traverse(m => { if (m.isMesh) { m.userData.atlasOwner = id; m.material = m.material.clone();
+        if(m.material.name==='silver') {
+          const old=m.material;
+          m.material=new THREE.MeshPhysicalMaterial({name:'silver',color:old.color,metalness:.82,roughness:.28,clearcoat:1,clearcoatRoughness:.16,side:THREE.DoubleSide});
+          old.dispose();
+        }
+        if(m.material.name==='headlight'){m.material.color.setHex(0x394d5a);m.material.metalness=.65;m.material.roughness=.14;}
+        if(m.material.name==='glass'){m.material.color.setHex(0x233945);m.material.metalness=.15;m.material.roughness=.12;}
+        m.userData.originalColor = m.material.color.clone(); } });
       nodes.set(node.name, node);
     }
     loaded++; onStatus?.(`Cargando conjuntos ${loaded}/${entries.length}`);
