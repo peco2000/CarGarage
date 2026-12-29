@@ -1217,5 +1217,257 @@ export default [
         "14 mm; espesor 0,8–2"
       ]
     ]
+  },
+  {
+    "group": "Aire secundario · bomba y válvulas",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/131/131030",
+    "scope": "CGWB / CGWD / CGXB / CTUA; confirmar motor completo y equipo montado. Se excluyen las variantes CHVA",
+    "rows": [
+      [
+        "1",
+        "079959231",
+        "Bomba de aire secundario",
+        "1",
+        ""
+      ],
+      [
+        "2",
+        "1J0973852",
+        "Carcasa de conector",
+        "1",
+        "Negra; 2 pines"
+      ],
+      [
+        "3",
+        "N90685101",
+        "Soporte de conector",
+        "1",
+        "6,5"
+      ],
+      [
+        "4",
+        "06A133567F",
+        "Tope elástico",
+        "3",
+        ""
+      ],
+      [
+        "5",
+        "4G0906617A",
+        "Soporte de bomba",
+        "1",
+        ""
+      ],
+      [
+        "6",
+        "N90106304",
+        "Tuerca con collar",
+        "3",
+        "M6"
+      ],
+      [
+        "7",
+        "N10347103",
+        "Tornillo combinado",
+        "2",
+        "M6 × 20"
+      ],
+      [
+        "8",
+        "N90771003",
+        "Tuerca remachable",
+        "1",
+        "M6/2,4–4,5"
+      ],
+      [
+        "9",
+        "4G0133889G",
+        "Tubo de conexión",
+        "1",
+        ""
+      ],
+      [
+        "10",
+        "06E131101K",
+        "Válvula combinada izquierda",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "06E131102K",
+        "Válvula combinada derecha",
+        "1",
+        ""
+      ],
+      [
+        "12",
+        "06E131120B",
+        "Junta",
+        "2",
+        ""
+      ],
+      [
+        "13",
+        "N91071701",
+        "Tornillo de cabeza plana",
+        "2",
+        "M6 × 25"
+      ],
+      [
+        "14",
+        "N91055301",
+        "Tornillo de cabeza plana",
+        "2",
+        "M6 × 42"
+      ],
+      [
+        "15",
+        "06E131143AJ",
+        "Tubo de conexión",
+        "1",
+        "CGWB / CGWD; CGXB / CTUA desde 20-02-2012"
+      ],
+      [
+        "16",
+        "06K906052",
+        "Sensor de presión",
+        "1",
+        ""
+      ],
+      [
+        "17",
+        "N10413405",
+        "Tornillo de cabeza plana",
+        "4",
+        "M6 × 25"
+      ],
+      [
+        "20",
+        "06E133773BR",
+        "Conjunto de mangueras de vacío",
+        "1",
+        ""
+      ],
+      [
+        "21",
+        "06E133817AD",
+        "Tubo de conexión",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "N10339301",
+        "Clip",
+        "1",
+        "6,5 × 28; sin posición numerada"
+      ]
+    ]
+  },
+  {
+    "group": "Escape · silenciadores y sujeciones",
+    "source": "https://www.lllparts.co.uk/product/4g0253609ad/rear-silencer-4g0253609ad",
+    "scope": "Catálogo V6 gasolina CGWB / CGWD / CGXB / CTUA; revisar carrocería, equipo y sustituciones. Se excluyen silenciadores CHVA / CNYA / CLXB",
+    "rows": [
+      [
+        "2",
+        "4G0253409H",
+        "Silenciador central",
+        "1",
+        ""
+      ],
+      [
+        "5",
+        "4G0253609AD",
+        "Silenciador trasero izquierdo",
+        "1",
+        ""
+      ],
+      [
+        "6",
+        "4G0253610AD",
+        "Silenciador trasero derecho",
+        "1",
+        ""
+      ],
+      [
+        "8",
+        "1K0253141M",
+        "Abrazadera doble",
+        "2",
+        "55 × 95 mm; posición 8"
+      ],
+      [
+        "9",
+        "1K0253141N",
+        "Abrazadera doble",
+        "2",
+        "60 × 95 mm; posición 9"
+      ],
+      [
+        "13",
+        "4G0253144B",
+        "Soporte de escape",
+        "1",
+        ""
+      ],
+      [
+        "14",
+        "N91165402",
+        "Tornillo con reborde estriado",
+        "1",
+        "M8 × 45"
+      ],
+      [
+        "15",
+        "N0195307",
+        "Tornillo con collar",
+        "1",
+        "M8 × 25"
+      ],
+      [
+        "16",
+        "8K0253144F",
+        "Soporte de escape",
+        "1",
+        ""
+      ],
+      [
+        "17",
+        "N0195307",
+        "Tornillo con collar",
+        "1",
+        "M8 × 25; otra posición"
+      ],
+      [
+        "18",
+        "8K0253144M",
+        "Soporte de escape",
+        "2",
+        ""
+      ],
+      [
+        "19",
+        "N90348411",
+        "Tuerca con arandela",
+        "2",
+        "M8"
+      ],
+      [
+        "20",
+        "4G0253684A",
+        "Embellecedor de salida",
+        "2",
+        ""
+      ],
+      [
+        "21",
+        "8E0253139",
+        "Abrazadera",
+        "2",
+        "58–55 mm"
+      ]
+    ]
   }
 ];

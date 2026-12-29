@@ -20,7 +20,7 @@ Abre el atlas en el navegador y sirve los archivos sólo en la computadora local
 
 - Atlas con rotación, zoom, capas, selección, búsqueda, aislamiento y separación visual de conjuntos.
 - Cuatro archivos 3D con 197 objetos gráficos seleccionables.
-- 196 referencias OE documentadas, con posiciones, cantidades y condiciones de aplicación cuando la fuente las publica.
+- 227 referencias OE documentadas, con posiciones, cantidades y condiciones de aplicación cuando la fuente las publica.
 - Fotografías comerciales para 13 referencias, con fuente y fabricante anunciado; ampliación dentro de la app. Requieren conexión.
 - Fotos propias por pieza guardadas sólo en el navegador, sin publicación.
 - Once capítulos locales y una guía de cubiertas decorativas del motor.
