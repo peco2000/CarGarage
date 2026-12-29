@@ -1,5 +1,6 @@
 """Package the standalone Audi atlas for a static host; no server or build tools required."""
 from pathlib import Path
+import os
 import shutil
 import re
 
@@ -32,7 +33,16 @@ def main():
 <meta http-equiv="refresh" content="0;url=cars/audi-a6-2013/atlas.html">
 </head><body><p><a href="cars/audi-a6-2013/atlas.html">Abrir Audi A6 Garage</a></p></body></html>
 ''', encoding='utf-8')
-    print(f'Static site ready: {OUT}')
+    # Keep the module graph and models on one release when a browser has an older cache.
+    revision = os.environ.get('GITHUB_SHA', 'preview')[:12]
+    asset = re.compile(r"""(['"`])(\.[^'"`\n]+?\.(?:js|css))(?:\?[^'"`\n]*)?\1""")
+    for page in [*OUT.rglob('*.js'), *OUT.rglob('*.html')]:
+        text = page.read_text(encoding='utf-8')
+        text = asset.sub(lambda m: m[1]+m[2]+'?v='+revision+m[1], text)
+        if page == OUT / 'index.html':
+            text = text.replace('atlas.html', 'atlas.html?v='+revision)
+        page.write_text(text, encoding='utf-8')
+    print(f'Static site ready: {OUT} (revision {revision})')
 
 
 if __name__ == '__main__':

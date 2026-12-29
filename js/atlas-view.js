@@ -27,7 +27,10 @@ export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
   let loaded = 0;
   await Promise.all(entries.map(async ([key, f]) => {
     // Data paths are rooted at the app, while atlas.html can live in a car subfolder.
-    const object = await build(await get(new URL('../' + f.model, import.meta.url).href));
+    const modelURL = new URL('../' + f.model, import.meta.url);
+    const revision = new URL(import.meta.url).searchParams.get('v');
+    if(revision)modelURL.searchParams.set('v',revision);
+    const object = await build(await get(modelURL.href));
     for (const node of [...object.children]) {
       const id = owners.get(node.name); if (!id) continue;
       holder.add(node); node.updateMatrixWorld(true);

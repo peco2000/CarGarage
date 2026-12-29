@@ -34,7 +34,7 @@ export async function get(url, onProgress) {
   const rd = r.body.getReader(), bits = []; let n = 0;
   for (;;) { const { done, value } = await rd.read(); if (done) break; bits.push(value); n += value.length; onProgress?.(n); }
   const buf = await new Blob(bits).arrayBuffer();
-  return url.endsWith('.txt') ? fromBase64(new Uint8Array(buf)) : buf; // hosts that refuse .glb files get it as text
+  return url.split('?')[0].endsWith('.txt') ? fromBase64(new Uint8Array(buf)) : buf; // hosts that refuse .glb files get it as text
 }
 export async function build(buf) {
   const l = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
