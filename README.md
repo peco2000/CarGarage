@@ -2,6 +2,10 @@
 
 Aplicación local en español para explorar un Audi A6 C7 3.0 TFSI quattro de 2013. Adaptación independiente de [Garage](https://github.com/iprotsiuk/garage), de iprotsiuk y colaboradores.
 
+## Abrir desde un enlace
+
+[Usar Audi A6 Garage en el navegador](https://peco2000.github.io/CarGarage/) sin instalar nada ni abrir una terminal. GitHub Pages se actualiza automáticamente después de cada cambio en la rama `main`.
+
 ## Ejecutar
 
 Requiere Python 3. Desde la carpeta del repositorio:
