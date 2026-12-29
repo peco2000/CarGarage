@@ -1,6 +1,7 @@
 """Package the standalone Audi atlas for a static host; no server or build tools required."""
 from pathlib import Path
 import shutil
+import re
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'dist' / 'pages'
@@ -9,7 +10,7 @@ CAR = 'audi-a6-2013'
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for name in ('js', 'lib'):
+    for name in ('js', 'lib', 'data'):
         shutil.copytree(ROOT / name, OUT / name, dirs_exist_ok=True)
     for name in ('app.css', 'LICENSE', 'LICENSE-CC-BY-SA', 'THIRD-PARTY.md'):
         shutil.copy2(ROOT / name, OUT / name)
@@ -19,6 +20,10 @@ def main():
     for model in (OUT / 'cars' / CAR / 'model').glob('*.glb.txt'):
         if model.read_bytes().startswith(b'version https://git-lfs'):
             raise RuntimeError(f'Model is an LFS pointer: {model.name}')
+    for module in OUT.rglob('*.js'):
+        for target in re.findall(r'''(?:\bfrom\s*|\bimport\s*)['"](\.[^'"]+)['"]''', module.read_text(encoding='utf-8')):
+            if not (module.parent / target.split('?')[0]).is_file():
+                raise RuntimeError(f'Missing static dependency: {module.relative_to(OUT)} -> {target}')
     (OUT / '.nojekyll').touch()
     (OUT / 'index.html').write_text('''<!doctype html>
 <html lang="es"><head><meta charset="utf-8">
