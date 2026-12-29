@@ -3,6 +3,19 @@ import { createViewer } from './viewer.js';
 import { store, savedIn, connect } from './saved.js';
 
 const $ = id => document.getElementById(id);
+if (car.profilePage) {
+  const link = document.createElement('a');
+  link.id = 'vehicle-profile';
+  link.href = shown.at + car.profilePage;
+  link.textContent = 'Ficha y fuentes';
+  $('sections').append(link);
+}
+if (car.notice) {
+  const notice = document.createElement('aside');
+  notice.id = 'vehicle-notice';
+  notice.textContent = car.notice;
+  document.body.append(notice);
+}
 const el = (tag, props, ...kids) => { const { on, ...rest } = props || {}; const e = Object.assign(document.createElement(tag), rest); if (on) e.addEventListener('click', on); e.append(...kids.filter(k => k != null && k !== false)); return e; };
 // everything saved about one job, or about all of them. The chosen side of the car alone doesn't count as progress
 const saved = (job, sides) => store.keys().filter(k => { const m = /^(at|check|done|version|also|side)-([^/@]+)/.exec(k); return m && (!job || m[2] === job) && (sides || m[1] !== 'side'); });

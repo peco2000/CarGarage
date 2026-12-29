@@ -15,7 +15,13 @@ export function show(id) { const kept = choose(id), to = new URL(location.href);
 export const prefix = shown.saved ?? shown.id + '~';
 
 const NAMES = ['car', 'parts', 'procedures', 'jobs', 'menu', 'checks', 'safety', 'tools', 'fitted', 'circuits', 'areas', 'groups', 'sets'];
-const all = await Promise.all(NAMES.map(n => import(`../${shown.at}data/${n}.js`))).catch(e => { choose(null); document.getElementById('load').textContent = 'This car didn’t load. Reload the page to go back to the first one.'; throw e; });
+const all = [];
+try {
+  // Local HTTP servers and embedded browsers may drop a large burst of module requests.
+  for (const n of NAMES) all.push(await import(`../${shown.at}data/${n}.js`));
+} catch (e) {
+  choose(null); document.getElementById('load').textContent = 'No se pudo cargar la configuración del vehículo. Recargá la app.'; throw e;
+}
 const data = Object.fromEntries(NAMES.map((n, i) => [n, all[i]]));
 
 export const [car, parts, procedures, jobs, menu, checks, safety, toolbox, places, circuits] = all.map(m => m.default);
@@ -25,3 +31,10 @@ export const { colors } = data.circuits, { areas, first } = data.areas, { hood, 
 // paths of model files are written from the car's folder
 export const files = Object.fromEntries(Object.entries(data.areas.files).map(([k, f]) => [k, { ...f, model: shown.at + f.model }]));
 export const pathsFile = shown.at + 'model/paths.json';
+// Optional self-contained technical content for a car. Existing cars need no new data files.
+export const handbook = await import(`../${shown.at}data/handbook.js`).then(m => m.default).catch(() => null);
+export const catalog = await import(`../${shown.at}data/catalog.js`).then(m => m.default).catch(() => []);
+for (const record of catalog) if (parts[record.modelPart]) {
+  parts[record.modelPart].number = record.number;
+  parts[record.modelPart].specs = [...(parts[record.modelPart].specs || []), ['Compatibilidad con esta unidad', record.fitment, 'check']];
+}

@@ -1,0 +1,57 @@
+# Audi A6 C7 3.0 TFSI quattro 2013
+
+Adaptación de [Garage por iprotsiuk y colaboradores](https://github.com/iprotsiuk/garage).
+Código MIT; modelo y biblioteca derivada CC BY-SA 4.0. Modificaciones: Audi, atlas de conjuntos, contenido local y arranque. Proyecto independiente de Audi.
+
+## Abrir la app
+
+En la carpeta de entrega, abrir **Iniciar Audi.command**. Requiere Python 3 y abre la app en el navegador. Mantener la ventana del servidor abierta; Ctrl+C lo detiene.
+
+También se puede ejecutar desde la carpeta principal `audi-garage`:
+
+    python3 car-src/audi-a6-2013/serve.py --open
+
+Dirección habitual: http://localhost:8765/cars/audi-a6-2013/atlas.html . Si ese puerto está ocupado, el iniciador elige otro y muestra la dirección correcta. No abrir el HTML con doble clic: `file://` no permite cargar el conjunto de módulos y modelos.
+
+El servidor se limita a la computadora local. Envía `Cache-Control: no-store` para evitar versiones mezcladas durante el desarrollo. No hay compilación, paquetes que instalar ni dependencia de Internet para cargar modelos, capítulos y guía incluidos. Se necesita el servidor local en funcionamiento. Los enlaces externos son procedencia opcional.
+
+## Contenido incorporado
+
+- Atlas en español con cuatro conjuntos: carrocería, grupo propulsor, interior y tren rodante.
+- 193 objetos visuales seleccionables; incluye detalles gráficos, no equivale a 193 piezas mecánicas documentadas.
+- Rotación, zoom, búsqueda, capas, aislamiento, ocultación y vista explotada. La explosión es una separación ilustrativa, no una dirección u orden de desarme real.
+- Once capítulos originales locales y una guía de siete pasos para retirar y volver a colocar las cubiertas decorativas de motor. El progreso se conserva localmente, sin VIN ni datos personales.
+- Perfil y 26 registros bibliográficos con alcance, estado de lectura y URL de procedencia.
+
+El contenido tiene una única fuente de datos: `cars/audi-a6-2013/data/handbook.js`. No se reeditan manuales de terceros ni se redistribuyen sus dibujos. La guía de cubiertas se basa en hechos del manual 3.0 TFSI, redactados de nuevo: https://workshop-manuals.com/audi/a6_c7/6_cylinder_direct_injection_engine_with/engine_cover_panel/removing_and_installing_engine_cover_panel/ . Requiere confirmar que los anclajes de la unidad coinciden.
+
+## Modelo y referencias reales
+
+El exterior se construyó observando la galería de un Audi A6 3.0T 2013 real, en vistas frontal, lateral y posterior:
+https://www.fairwayautobrokers.com/pre-owned-cars/detail/2013-Audi-A6/702084
+
+Se contrastó una fotografía exterior en https://www.caranddriver.com/audi/a6/specs/2013/audi_a6_audi-a6_2013 . La ficha 2.0T no se usó para datos mecánicos. Ninguna de las fotos es de la unidad del propietario; su equipamiento no se adoptó como configuración real de este auto. No se distribuyen fotos ni texturas tomadas de ellas.
+
+Dimensiones de escala: largo 4915 mm, ancho sin espejos 1874 mm, alto 1455 mm, distancia entre ejes 2912 mm y voladizo delantero 912 mm. Fuente: folleto Audi A6/S6 2013, Dimensions, https://xr793.com/wp-content/uploads/2022/10/2013-Audi-A6-S6-Saloon-Avant-UK.pdf . Arquitectura: SSP 486 y SSP 990613, registrados en `data/references.js`.
+
+Todas las superficies son paramétricas y aproximadas; no es fotogrametría ni CAD. Paneles, contornos y radios de rueda se estiman visualmente. Los internos no fotografiados son envolventes esquemáticas. No se inventaron fijaciones, conexiones ni pares de apriete para rellenar el modelo.
+
+## Límite del desarme
+
+**No es un desarme mecánico completo.** Faltan internos de motor y caja, todas las fijaciones y conexiones, mazos, tuberías, climatización, retenciones, herramientas especiales, secuencias completas, piezas de un solo uso, pares/ángulos y comprobaciones de montaje. Hay sólo dos brazos esquemáticos por esquina; no representan todos los brazos reales. Los puntos de elevación no se modelaron ni verificaron. No usar las posiciones o formas como referencia para ejecutar reparaciones.
+
+El número informado contiene el prefijo CGW y serie, no la cuarta letra del código. La caja y los códigos PR siguen pendientes de identificación. vPIC fue inconcluso: no se usaron sus campos parciales para asignar motor ni transmisión. La identificación de fábrica o evidencia equivalente sigue siendo necesaria para instrucciones dependientes de variante. El VIN y la serie no se distribuyen.
+
+La ficha comercial de LLLParts bloqueó la consulta directa; se localizaron tablas indexadas de su catálogo A6Q/717 y se incorporaron datos de referencia. Se contrastó 4G0 821 134 D como pasarruedas delantero derecho, referencia previa 4G0 821 134 A; no se confirma compatibilidad con la unidad. VAGLinks permitió localizar SSP y Ross-Tech. Los detalles y estados están en `data/references.js` y `data/catalog.js`.
+
+## Reconstruir y verificar
+
+    python3 car-src/audi-a6-2013/build.py
+    node scripts/check-data.mjs cars/audi-a6-2013
+    node scripts/check-layout.mjs
+
+`build.py`, `mesh.py` y `forms.py` usan sólo Python estándar y regeneran las cuatro mallas y los datos de piezas. El atlas se implementa en `js/atlas.js` y `js/atlas-view.js`, sin otro framework. Las comprobaciones de datos y estructura no certifican exactitud mecánica ni validación sobre un vehículo real.
+
+## Fotos y referencias OE
+
+La pestaña Piezas OE muestra referencias documentadas, antecedentes, posición y estado de compatibilidad. La búsqueda acepta números sin espacios. Una referencia asociada a una malla no acredita el montaje de esa referencia en el auto. Hay 31 referencias documentadas de pasarruedas, admisión, bomba de vacío, refrigeración y soportes del motor. Se conservan posición, cantidad y condiciones publicadas. Son candidatas: las variantes no equivalen a piezas instaladas. Sólo el pasarruedas tiene enlace a una malla esquemática; las nuevas fichas carecen de malla y fotografía individual. El capítulo local Fotos de tu auto y números de pieza explica la captura exterior, de interiores, vano motor y etiquetas accesibles sin desmontaje.
