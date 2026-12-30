@@ -1,4 +1,4 @@
-// Factual catalogue references; quantities belong to diagram positions, not a VIN-verified inventory.
+// Factual catalogue rows, rewritten from the cited public sources. Fitment remains unverified.
 export default [
   {
     "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/115/115005",
@@ -3161,6 +3161,1027 @@ export default [
         "Culata del banco 4–6",
         "1",
         "19-04-2013 a 21-03-2014"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · capó y cierre",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/hood-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "USA; lados según marcha. Revisar equipamiento; cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0823029A",
+        "Capó",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "3D0823429A",
+        "Tope",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "3",
+        "8T0827249",
+        "Tope",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "4",
+        "8D0803583L",
+        "Tapón",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "5",
+        "8D0955754",
+        "Pasacables",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "6",
+        "4G0823186A",
+        "Retén",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "7",
+        "WHT001308",
+        "Tuerca de retén",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0823480A",
+        "Traba de seguridad",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "WHT001308",
+        "Tuerca de traba",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0823485A",
+        "Gancho",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "N90820401",
+        "Tornillo del gancho",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G8823301E",
+        "Bisagra izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G8823302E",
+        "Bisagra derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "N91154701",
+        "Tornillo de bisagra",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "N90798808",
+        "Tuerca de bisagra",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G88236299B9",
+        "Cubrebisagra izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G88236309B9",
+        "Cubrebisagra derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4G0823126A",
+        "Protector",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "1H0823717",
+        "Clip del protector",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0823723",
+        "Burlete posterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G8823359A",
+        "Amortiguador de capó",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "20",
+        "WHT006579",
+        "Perno esférico",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "4G0823509D",
+        "Cerradura con interruptor",
+        "No publicada",
+        ""
+      ],
+      [
+        "22",
+        "N91183201",
+        "Tornillo de cerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "23",
+        "4H0953236",
+        "Microinterruptor",
+        "No publicada",
+        ""
+      ],
+      [
+        "24",
+        "4H0823188",
+        "Cubrecerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "25",
+        "4G0823531A",
+        "Cable",
+        "No publicada",
+        ""
+      ],
+      [
+        "26",
+        "4H0823543",
+        "Cubrecable",
+        "No publicada",
+        ""
+      ],
+      [
+        "27",
+        "4G0823535",
+        "Cable de apertura",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · guardabarros delanteros",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/fender-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Catálogo USA, ambos lados salvo indicación. Revisar revisión; cantidades de montaje no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0821101",
+        "Guardabarros izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0821102",
+        "Guardabarros derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N91166901",
+        "Tornillo superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "N10009507",
+        "Tornillo inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "N91166901",
+        "Tornillo posterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0821135A",
+        "Soporte izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0821136A",
+        "Soporte derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "N10009507",
+        "Tornillo de soporte",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0821111",
+        "Panel terminal izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0821112",
+        "Panel terminal derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "8K0868307",
+        "Remache del panel",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0823731",
+        "Junta izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0823732",
+        "Junta derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0823721",
+        "Almohadilla izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0823722",
+        "Almohadilla derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0821133D",
+        "Revestimiento izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0821134D",
+        "Revestimiento derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0809967",
+        "Tapa del revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "N90775801",
+        "Retén del revestimiento",
+        "No publicada",
+        "Desde 21-11-2011"
+      ],
+      [
+        "14",
+        "N91057001",
+        "Tornillo del revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "WHT003207",
+        "Tuerca del revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "8E0821989A",
+        "Retén superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4F0825429A",
+        "Retén inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4B0863907A01C",
+        "Retén deflector lateral",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Iluminación · pilotos traseros USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/tail-lamps",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA 2012–2015; no asignar variante europea. I/D: izquierda/derecha; int/ext: interior/exterior. Cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G5945093B",
+        "Piloto int I",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5945094B",
+        "Piloto int D",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5945095B",
+        "Piloto ext I",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5945096B",
+        "Piloto ext D",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N90319404",
+        "Tornillo int",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N10651801",
+        "Tornillo ext",
+        "No publicada",
+        "Hasta 09/07/2012, formato USA"
+      ],
+      [
+        "2",
+        "N91074201",
+        "Tornillo ext",
+        "No publicada",
+        "Desde 09/08/2012, formato USA"
+      ],
+      [
+        "3",
+        "4G5945191",
+        "Junta int I",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5945192",
+        "Junta int D",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8E0945299A",
+        "Tuerca ext",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5945221C",
+        "Portalámparas ext",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5945567A",
+        "Soporte int I",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5945568A",
+        "Soporte int D",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "N10591501",
+        "Lámpara reversa ext",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G5945222C",
+        "Portalámparas int",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "N10445602",
+        "Lámpara int",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G5853267",
+        "Moldura ext I",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G5853268",
+        "Moldura ext D",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G5945255",
+        "Moldura int I",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G5945256",
+        "Moldura int D",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · tapa de baúl",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/trunk-lid-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; confirmar mecanismos y revisión. Cantidades de montaje no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G5827023C",
+        "Tapa de baúl",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5827797",
+        "Tope exterior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "3",
+        "4G5827127",
+        "Tope interior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "4",
+        "8P4827951A",
+        "Tapón",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "5",
+        "8X0827499",
+        "Tope interior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "6",
+        "4G5827373",
+        "Tope exterior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "7",
+        "4H0827589B",
+        "Tope superior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "12",
+        "N90511505",
+        "Tuerca de bisagra",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "13",
+        "N10536103",
+        "Tornillo de bisagra",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "14",
+        "8P382726101C",
+        "Cubrebisagra",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "15",
+        "4G5827499",
+        "Tope de bisagra",
+        "No publicada",
+        "Ambos lados"
+      ]
+    ]
+  },
+  {
+    "group": "Puertas delanteras · manijas y cerraduras",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/front-door-lock-hardware",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "USA LHD; I/D izquierda/derecha. Cromado y revisión pendientes; GRU imprimado. Cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4H0837205GRU",
+        "Manija exterior I",
+        "No publicada",
+        "Sin cromado"
+      ],
+      [
+        "1",
+        "4H0837206GRU",
+        "Manija exterior D",
+        "No publicada",
+        "Sin cromado"
+      ],
+      [
+        "2",
+        "4H0837205BGRU",
+        "Manija exterior I",
+        "No publicada",
+        "Cromada"
+      ],
+      [
+        "2",
+        "4H0837206BGRU",
+        "Manija exterior D",
+        "No publicada",
+        "Cromada"
+      ],
+      [
+        "3",
+        "4H0837209",
+        "Junta delantera",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4H0837277A",
+        "Junta posterior I",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4H0837278A",
+        "Junta posterior D",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "8T0837109",
+        "Ajustador",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G8927753B",
+        "Sensor",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4H0837886",
+        "Base D",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4H1837885",
+        "Base I",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4H0837099B",
+        "Cable exterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0837019A4PK",
+        "Manija interior I",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0837020A4PK",
+        "Manija interior D",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0837085",
+        "Cable interior",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G0837915A",
+        "Cubierta I",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G0837916A",
+        "Cubierta D",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "8J1837015F",
+        "Cerradura I",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "8J1837016F",
+        "Cerradura D",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "WHT003348",
+        "Tornillo de cerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0837087",
+        "Aislante",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G1837349",
+        "Cubrecerradura I",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4H0837033",
+        "Cerradero",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "N91017402",
+        "Tornillo de cerradero",
+        "No publicada",
+        ""
+      ],
+      [
+        "30",
+        "4G0837249C",
+        "Limitador",
+        "No publicada",
+        ""
+      ],
+      [
+        "31",
+        "4G0837923",
+        "Junta del limitador",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Dirección · rótulas y articulación axial",
+    "source": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=94",
+    "publisher": "OCAP · catálogo de dirección y suspensión 2024",
+    "checked": "2026-12-30",
+    "scope": "Cruce OE de OCAP para A6/4G2-C7 desde 11-2010; confirmar cremallera y revisión. No identifica montaje por VIN",
+    "rows": [
+      [
+        "—",
+        "4G0423810A",
+        "Articulación axial",
+        "No publicada",
+        "Rosca derecha M16×1,5"
+      ],
+      [
+        "—",
+        "4G0423811A",
+        "Terminal izquierdo",
+        "No publicada",
+        "Rosca derecha M16×1,5"
+      ],
+      [
+        "—",
+        "4G0423812A",
+        "Terminal derecho",
+        "No publicada",
+        "Rosca derecha M16×1,5"
+      ]
+    ]
+  },
+  {
+    "group": "Climatización · condensador y línea superior",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/a-c-heating/air-conditioner",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sólo filas indicadas 3.0L gasolina USA; revisar revisión. Posición según lámina de condensador; cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0260403B",
+        "Condensador",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8K0298403A",
+        "Deshidratador",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8E0820855",
+        "Válvula de tubería",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "3C0820581",
+        "Tapón de tubería",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0260707BT",
+        "Tubería superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "WHT001247A",
+        "Junta tórica superior",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Limpia y lavaparabrisas · mecanismo",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/wipers",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "USA, lámina limpiaparabrisas; revisar fecha y revisión. Cantidades de montaje no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G1998002A",
+        "Escobillas",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "2",
+        "4G1955407D1P9",
+        "Brazo izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G1955408D1P9",
+        "Brazo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "N10609201",
+        "Tuerca del brazo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "5N09552059B9",
+        "Tapa del brazo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G1955023C",
+        "Motor con varillaje",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G8998754",
+        "Kit de bujes",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carga eléctrica · alternador V6",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/electrics/alternator_and_belt.html",
+    "publisher": "OEMWolf · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Fila TC6, V6 gasolina 3.0 USA. S/SX alternativas; confirmar fabricante y revisión. Posiciones no publicadas",
+    "rows": [
+      [
+        "—",
+        "06E903018S",
+        "Alternador Valeo",
+        "1",
+        "TC6"
+      ],
+      [
+        "—",
+        "06E903018SX",
+        "Alternador Valeo de intercambio",
+        "1",
+        "TC6"
+      ]
+    ]
+  },
+  {
+    "group": "Cristales · parabrisas y sensor de lluvia",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/wipers",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "USA; alternativas por HUD y asistencia. Confirmar equipamiento; cantidades de montaje no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0845099FNVB",
+        "Parabrisas",
+        "No publicada",
+        "Sin HUD ni asistencia"
+      ],
+      [
+        "1",
+        "4G0845099GNVB",
+        "Parabrisas",
+        "No publicada",
+        "Sin HUD, con asistencia; reemplazo publicado 4G0845099AFNVB"
+      ],
+      [
+        "1",
+        "4G0845099HNVB",
+        "Parabrisas",
+        "No publicada",
+        "Con HUD"
+      ],
+      [
+        "3",
+        "8K0955559C",
+        "Sensor de lluvia",
+        "No publicada",
+        "Hasta 31-10-2016"
+      ],
+      [
+        "4",
+        "8U0907671",
+        "Resorte del sensor",
+        "No publicada",
+        ""
       ]
     ]
   }
