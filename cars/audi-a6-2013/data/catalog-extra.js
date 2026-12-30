@@ -1825,5 +1825,788 @@ export default [
         "Alternativa histórica; no sumar con N90959101"
       ]
     ]
+  },
+  {
+    "group": "Frenos traseros · PR 1KW y estacionamiento eléctrico",
+    "source": "https://oemwolf.com/audi/faw_vw/audi_a6_avant_quattro_d_/2013/wheels_brakes/disk_brakes_and_calipers_page_2.html",
+    "publisher": "OEMWolf · A6 quattro 2013, catálogo FAW VW",
+    "checked": "2026-12-30",
+    "scope": "PR 1KW; confirmar equipamiento. Fijaciones y protectores seleccionados para quattro PR 1X1. Posiciones no publicadas",
+    "rows": [
+      [
+        "—",
+        "N01024124",
+        "Tornillo autoblocante",
+        "4",
+        "M8 × 22"
+      ],
+      [
+        "—",
+        "4H0611483",
+        "Capuchón",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "1K0615273C",
+        "Purgador",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "4G0615403",
+        "Pinza izquierda con servomotor",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G0615404",
+        "Pinza derecha con servomotor",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "8K0615425C",
+        "Portapinza izquierdo",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "8K0615426C",
+        "Portapinza derecho",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4H0998281",
+        "Servomotor con fijaciones",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "4E0615137",
+        "Junta tórica",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "N10285506",
+        "Tornillo",
+        "4",
+        "M6 × 12"
+      ],
+      [
+        "—",
+        "N91041702",
+        "Tornillo inferior",
+        "2",
+        "PR 1X1; M12 × 1,5 × 38"
+      ],
+      [
+        "—",
+        "N91126801",
+        "Tornillo superior",
+        "2",
+        "PR 1X1; M12 × 1,5 × 62"
+      ],
+      [
+        "—",
+        "8K0615601B",
+        "Disco macizo",
+        "2",
+        "300 × 12; 5/112"
+      ],
+      [
+        "—",
+        "8K0615611A",
+        "Protector izquierdo",
+        "1",
+        "PR 1X1"
+      ],
+      [
+        "—",
+        "8K0615612A",
+        "Protector derecho",
+        "1",
+        "PR 1X1"
+      ],
+      [
+        "—",
+        "N10741402",
+        "Tornillo",
+        "8",
+        "M6 × 14"
+      ],
+      [
+        "—",
+        "4G0615121",
+        "Sensor de desgaste",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "N10648301",
+        "Tornillo avellanado",
+        "2",
+        "M6 × 16"
+      ],
+      [
+        "—",
+        "4G0698451",
+        "Juego de pastillas",
+        "1",
+        "300 × 12"
+      ],
+      [
+        "—",
+        "8R0615231",
+        "Placa intermedia",
+        "4",
+        ""
+      ],
+      [
+        "—",
+        "8K0698470A",
+        "Juego de guardapolvos de guías",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "3D0698671",
+        "Juego de juntas de pinza",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "3B0973722A",
+        "Carcasa de conector",
+        "2",
+        "2 pines"
+      ],
+      [
+        "—",
+        "4G0615133",
+        "Soporte de sensor",
+        "1",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Climatización · compresor V6 y fijaciones",
+    "source": "https://oemwolf.com/audi/mexico/audi_a6_s6_avant_quattro/2013/fuel_exhaust_cooling_system/a_c_system.html",
+    "publisher": "OEMWolf · A6 quattro 2013, catálogo México",
+    "checked": "2026-12-30",
+    "scope": "Variante V6 PR 1VH; verificar equipo, revisión y mercado. Posiciones no publicadas; se excluyen diésel, híbrido y V8",
+    "rows": [
+      [
+        "—",
+        "4G0260805A",
+        "Compresor de aire acondicionado",
+        "1",
+        "Denso"
+      ],
+      [
+        "—",
+        "1J0973802",
+        "Carcasa de conector",
+        "1",
+        "Negra; 2 pines"
+      ],
+      [
+        "—",
+        "8K0260810A",
+        "Polea de compresor",
+        "1",
+        "Denso"
+      ],
+      [
+        "—",
+        "03L260817",
+        "Casquillo centrador",
+        "2",
+        "11,15 × 6,5"
+      ],
+      [
+        "—",
+        "N10636501",
+        "Tornillo con hombro",
+        "3",
+        "M8 × 90"
+      ],
+      [
+        "—",
+        "N91026602",
+        "Tornillo de posicionamiento",
+        "3",
+        "M8 × 35"
+      ]
+    ]
+  },
+  {
+    "group": "Climatización · filtro de habitáculo",
+    "source": "https://www.partshaus.co.uk/collections/rs6/products/audi-a6-s6-a7-s7-a8-rs6-rs7-cabin-pollen-filter-4h0819439",
+    "publisher": "Partshaus · ficha Genuine Audi",
+    "checked": "2026-12-30",
+    "scope": "A6 2011–2018; verificar revisión montada. Cantidad y posición de catálogo no publicadas",
+    "rows": [
+      [
+        "—",
+        "4H0819439",
+        "Filtro de habitáculo",
+        "No publicada",
+        "Elemento de polen; referencia Audi, no código de alternativa comercial"
+      ]
+    ]
+  },
+  {
+    "group": "Encendido · bujías V6 TFSI",
+    "source": "https://oemwolf.com/wiki/audi/usa/audi_a6_s6_quattro/2013/service_parts.html",
+    "publisher": "OEMWolf · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Familia 3.0 gasolina PR TC6; referencia de origen, sin selección para la preparación Stage 1. Posiciones no publicadas",
+    "rows": [
+      [
+        "—",
+        "101905611G",
+        "Bujía de encendido",
+        "6",
+        "NGK; desde 10-01-2011; no confundir con bujías T44 de 2.8"
+      ]
+    ]
+  },
+  {
+    "group": "Arranque · variantes V6",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_avant/2013/electrics/starter.html",
+    "publisher": "OEMWolf · A6 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Alternativas por motor, fecha y PR; no sumar motores de arranque. Posiciones no publicadas. Transmisión y sistema de arranque de la unidad pendientes",
+    "rows": [
+      [
+        "—",
+        "079911021G",
+        "Motor de arranque",
+        "1",
+        "Bosch; TC6; desde 15-07-2013"
+      ],
+      [
+        "—",
+        "079911021GX",
+        "Motor de arranque, variante X",
+        "1",
+        "Bosch; TC6; desde 15-07-2013; alternativa"
+      ],
+      [
+        "—",
+        "06E911021D",
+        "Motor de arranque",
+        "1",
+        "Bosch; PR 7L8, start/stop"
+      ],
+      [
+        "—",
+        "06E911021DX",
+        "Motor de arranque, variante X",
+        "1",
+        "Bosch; PR 7L8, start/stop; alternativa"
+      ]
+    ]
+  },
+  {
+    "group": "Refrigeración · radiador auxiliar izquierdo",
+    "source": "https://www.lllparts.co.uk/product/4g0121212/additional-cooler-for-coolant-4g0121212",
+    "publisher": "LLLParts · tabla pública de conjunto",
+    "checked": "2026-12-30",
+    "scope": "A6 4G V6 gasolina 3.0; revisar soporte y variante. Esta lámina no determina el circuito completo ni el procedimiento de purgado",
+    "rows": [
+      [
+        "1",
+        "4G0121212",
+        "Radiador auxiliar izquierdo",
+        "1",
+        ""
+      ],
+      [
+        "2",
+        "N10471802",
+        "Tornillo de cabeza ovalada",
+        "2",
+        "5 × 12"
+      ],
+      [
+        "3",
+        "N90225901",
+        "Arandela",
+        "2",
+        "6,2 × 24 × 2"
+      ],
+      [
+        "4",
+        "4G0121261F",
+        "Soporte de radiador auxiliar",
+        "1",
+        "Izquierdo"
+      ],
+      [
+        "5",
+        "4D0317867A",
+        "Buje de goma",
+        "3",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Bloque motor · cárteres y equilibrado",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/103/103010",
+    "publisher": "LLLParts · catálogo A6 quattro 4G",
+    "checked": "2026-12-30",
+    "scope": "CGWB / CGXB / CGWD; revisiones por fecha pendientes. No incluye selección de ventilación por mercado",
+    "rows": [
+      [
+        "2",
+        "06E103011BS",
+        "Bloque motor",
+        "1",
+        "Usar también N10547301"
+      ],
+      [
+        "—",
+        "N10547301",
+        "Inserto roscado",
+        "1",
+        "AM12 × 18"
+      ],
+      [
+        "3",
+        "N90951301",
+        "Junta tórica",
+        "1",
+        "21 × 2"
+      ],
+      [
+        "4",
+        "06E103138G",
+        "Inserto",
+        "1",
+        ""
+      ],
+      [
+        "5",
+        "06E103153E",
+        "Brida de estanqueidad",
+        "1",
+        "Delantera"
+      ],
+      [
+        "6",
+        "06E103158K",
+        "Surtidor",
+        "3",
+        "Hasta 10-11-2014"
+      ],
+      [
+        "7",
+        "06E103171BH",
+        "Brida de estanqueidad",
+        "1",
+        "Trasera"
+      ],
+      [
+        "8",
+        "06E103271A",
+        "Tapón",
+        "2",
+        ""
+      ],
+      [
+        "9",
+        "06E103175A",
+        "Válvula antirretorno",
+        "1",
+        ""
+      ],
+      [
+        "10",
+        "022103139B",
+        "Casquillo centrador",
+        "2",
+        "16 × 13,5"
+      ],
+      [
+        "12",
+        "06E103273AC",
+        "Eje equilibrador",
+        "1",
+        ""
+      ],
+      [
+        "13",
+        "06E103331L",
+        "Contrapeso",
+        "1",
+        "Trasero"
+      ],
+      [
+        "14",
+        "06E103332H",
+        "Contrapeso",
+        "1",
+        "Delantero"
+      ],
+      [
+        "17",
+        "06E103601AP",
+        "Cárter superior",
+        "1",
+        ""
+      ],
+      [
+        "18",
+        "06E103604K",
+        "Cárter inferior",
+        "1",
+        ""
+      ],
+      [
+        "19",
+        "06E103623K",
+        "Deflector",
+        "1",
+        ""
+      ],
+      [
+        "20",
+        "06E103517",
+        "Junta de respiración",
+        "1",
+        ""
+      ],
+      [
+        "22",
+        "06C115444",
+        "Junta tórica",
+        "1",
+        "16 × 3"
+      ],
+      [
+        "23",
+        "WHT000399",
+        "Tapón roscado",
+        "1",
+        "M14 × 1,5"
+      ],
+      [
+        "25",
+        "055105277",
+        "Pasador elástico",
+        "2",
+        "6,2 × 22"
+      ],
+      [
+        "26",
+        "06E115243G",
+        "Válvula de control",
+        "1",
+        "Con junta tórica"
+      ],
+      [
+        "27",
+        "N10405604",
+        "Tornillo ovalado",
+        "1",
+        "M6 × 14"
+      ],
+      [
+        "28",
+        "077115143D",
+        "Casquillo centrador",
+        "4",
+        "10,4 × 12 × 12"
+      ],
+      [
+        "30",
+        "06E103181L",
+        "Junta",
+        "2",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Distribución · cadenas, tensores y guías",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/109/109030",
+    "publisher": "LLLParts · catálogo A6 quattro 4G",
+    "checked": "2026-12-30",
+    "scope": "CGWB / CGXB / CGWD / CTUA; revisar revisiones. La lista no establece calado, aprietes ni procedimiento",
+    "rows": [
+      [
+        "1",
+        "06E109077E",
+        "Piñón de cadena",
+        "2",
+        "24 dientes"
+      ],
+      [
+        "2",
+        "06E109083Q",
+        "Variador de admisión",
+        "2",
+        "Desde 03-10-2011"
+      ],
+      [
+        "3",
+        "06E109571D",
+        "Piñón de cadena",
+        "2",
+        ""
+      ],
+      [
+        "5",
+        "057109116J",
+        "Piñón de cadena",
+        "1",
+        "25 dientes"
+      ],
+      [
+        "7",
+        "079109470",
+        "Cubierta",
+        "2",
+        ""
+      ],
+      [
+        "8",
+        "06E109217AH",
+        "Tensor de cadena",
+        "1",
+        ""
+      ],
+      [
+        "9",
+        "06E109218AJ",
+        "Tensor de cadena",
+        "1",
+        ""
+      ],
+      [
+        "10",
+        "06E109220A",
+        "Pasador de apoyo",
+        "1",
+        "Derecho"
+      ],
+      [
+        "11",
+        "06E109493",
+        "Placa",
+        "1",
+        ""
+      ],
+      [
+        "12",
+        "06E109465AS",
+        "Cadena de distribución",
+        "1",
+        "Derecha"
+      ],
+      [
+        "13",
+        "06E109465BC",
+        "Cadena de distribución",
+        "1",
+        "Central superior"
+      ],
+      [
+        "14",
+        "06E109465AT",
+        "Cadena de distribución",
+        "1",
+        "Izquierda"
+      ],
+      [
+        "16",
+        "06E109339R",
+        "Eje de entrada",
+        "1",
+        "Desde 23-04-2012"
+      ],
+      [
+        "17",
+        "06E109360A",
+        "Placa portadora",
+        "1",
+        ""
+      ],
+      [
+        "18",
+        "079109180B",
+        "Cojinete axial",
+        "1",
+        "Derecho"
+      ],
+      [
+        "19",
+        "N91129001",
+        "Tornillo multipunta",
+        "4",
+        "M7 × 36"
+      ],
+      [
+        "20",
+        "06E109289",
+        "Pasador de apoyo",
+        "1",
+        "Izquierdo"
+      ],
+      [
+        "21",
+        "06E109465",
+        "Cadena de distribución",
+        "1",
+        "Central inferior"
+      ],
+      [
+        "22",
+        "079109507AK",
+        "Tensor de cadena",
+        "1",
+        ""
+      ],
+      [
+        "23",
+        "079109469AM",
+        "Patín de guía",
+        "1",
+        ""
+      ],
+      [
+        "24",
+        "079109469AL",
+        "Patín de guía",
+        "1",
+        ""
+      ],
+      [
+        "25",
+        "059109481",
+        "Resorte de presión",
+        "1",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Pistones · conjuntos y aros",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/107/107010",
+    "publisher": "LLLParts · catálogo A6 quattro 4G",
+    "checked": "2026-12-30",
+    "scope": "CGWB / CGXB / CGWD / CTUA; verificar asignación y revisión del motor. Las cantidades corresponden a la lámina",
+    "rows": [
+      [
+        "1",
+        "06E107065DM",
+        "Pistón completo",
+        "3",
+        "Cilindros 4–6"
+      ],
+      [
+        "1",
+        "06E107066DM",
+        "Pistón completo",
+        "3",
+        "Cilindros 1–3"
+      ],
+      [
+        "2",
+        "N0122781",
+        "Anillo de retención",
+        "6",
+        "22 × 1,5; una de las dos filas publicadas"
+      ],
+      [
+        "2",
+        "N0122781",
+        "Anillo de retención",
+        "6",
+        "22 × 1,5; segunda fila publicada; no consolidar cantidades sin validar"
+      ],
+      [
+        "3",
+        "06E198151Q",
+        "Juego de aros de pistón",
+        "6",
+        "84,51; desde 20-12-2010"
+      ]
+    ]
+  },
+  {
+    "group": "Cigüeñal · amortiguador y volante",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/105/105010",
+    "publisher": "LLLParts · catálogo A6 quattro 4G",
+    "checked": "2026-12-30",
+    "scope": "CGWB / CGXB / CGWD / CTUA; fecha y transmisión pendientes. Amortiguadores alternativos; volante sólo para PR G1D",
+    "rows": [
+      [
+        "1",
+        "06E105101AD",
+        "Cigüeñal",
+        "1",
+        "Desde 31-01-2011; considerar pasador de posición 17"
+      ],
+      [
+        "2",
+        "06E105251E",
+        "Amortiguador torsional",
+        "1",
+        "Hasta 10-09-2012"
+      ],
+      [
+        "2",
+        "06E105251F",
+        "Amortiguador torsional",
+        "1",
+        "Desde 10-09-2012"
+      ],
+      [
+        "4",
+        "0B5105317K",
+        "Volante motor",
+        "1",
+        "PR G1D; no asignado a esta unidad"
+      ],
+      [
+        "5",
+        "06E105323T",
+        "Placa de acoplamiento",
+        "1",
+        ""
+      ],
+      [
+        "6",
+        "059105189K",
+        "Rotor de impulsos",
+        "1",
+        ""
+      ],
+      [
+        "17",
+        "N0131994",
+        "Pasador cilíndrico",
+        "1",
+        "6 × 12"
+      ]
+    ]
   }
 ];
