@@ -1469,5 +1469,361 @@ export default [
         "58–55 mm"
       ]
     ]
+  },
+  {
+    "group": "Correas auxiliares · poleas y soportes",
+    "source": "https://oemwolf.com/audi/local_market/audi_a6_s6_avant_quattro/2013/electrics/alternator_and_belt_page_2.html",
+    "publisher": "OEMWolf · catálogo A6 quattro 2013",
+    "checked": "2026-12-30",
+    "scope": "V6 gasolina; contrastar código completo y revisión instalada. Se excluyen filas 2.8 y diésel; posiciones no publicadas en esta lista",
+    "rows": [
+      [
+        "—",
+        "06E903137T",
+        "Correa de accesorios",
+        "1",
+        "21,36 × 2334 mm"
+      ],
+      [
+        "—",
+        "06E903143D",
+        "Soporte de alternador",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "WHT005825",
+        "Espárrago de soporte",
+        "2",
+        "Medida no transcrita: difiere entre catálogos"
+      ],
+      [
+        "—",
+        "N10609203",
+        "Tuerca con collar",
+        "2",
+        "M8"
+      ],
+      [
+        "—",
+        "N10636601",
+        "Tornillo con hombro",
+        "2",
+        "M8 × 110 × 80"
+      ],
+      [
+        "—",
+        "06E903133R",
+        "Tensor de accesorios",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "N91189401",
+        "Tornillo multipunta de tensor",
+        "1",
+        "M10 × 60; posición de tensor de accesorios"
+      ],
+      [
+        "—",
+        "06E903341G",
+        "Polea guía con tornillo",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "06E903137AB",
+        "Correa de compresor volumétrico",
+        "1",
+        "24,92 × 1270 mm"
+      ],
+      [
+        "—",
+        "06E903133M",
+        "Tensor de compresor volumétrico",
+        "1",
+        "Hasta 01-09-2014; no extrapolar revisiones posteriores"
+      ],
+      [
+        "—",
+        "N91189401",
+        "Tornillo multipunta de tensor",
+        "1",
+        "M10 × 60; posición de tensor de compresor"
+      ],
+      [
+        "—",
+        "06E903341H",
+        "Polea guía de compresor",
+        "1",
+        "Con tornillo"
+      ]
+    ]
+  },
+  {
+    "group": "Tren delantero · cubos, horquillas y estabilizadora",
+    "source": "https://oemwolf.com/audi/local_market/audi_a6_s6_avant_quattro/2013/front_axle_steering/front_axle.html",
+    "publisher": "OEMWolf · catálogo A6 quattro 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 quattro 2013; variantes por PR pendientes. Posiciones no publicadas; las alternativas no se suman.",
+    "rows": [
+      [
+        "—",
+        "8K0407613B",
+        "Cubo de rueda",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "4H0498625A",
+        "Rodamiento con fijaciones",
+        "2",
+        "Delantero"
+      ],
+      [
+        "—",
+        "WHT000237A",
+        "Tornillo de rodamiento",
+        "8",
+        "M12 × 1,5 × 45"
+      ],
+      [
+        "—",
+        "8E0407643A",
+        "Tornillo multipunta",
+        "2",
+        "M16 × 1,5 × 72"
+      ],
+      [
+        "—",
+        "8K0413037L",
+        "Horquilla izquierda",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "8K0413038L",
+        "Horquilla derecha",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "N10421304",
+        "Tornillo combinado",
+        "2",
+        "M12 × 1,5 × 80"
+      ],
+      [
+        "—",
+        "N10106402",
+        "Tuerca autoblocante",
+        "4",
+        "M12 × 1,5"
+      ],
+      [
+        "—",
+        "N10241202",
+        "Tornillo hexagonal",
+        "2",
+        "M12 × 1,5 × 85"
+      ],
+      [
+        "—",
+        "4G0411317A",
+        "Bieleta de estabilizadora",
+        "2",
+        "PR 2MB; 170 mm, ambos lados"
+      ],
+      [
+        "—",
+        "N10699901",
+        "Tornillo hexagonal",
+        "2",
+        "M10 × 45"
+      ],
+      [
+        "—",
+        "N10570702",
+        "Tornillo con hombro",
+        "2",
+        "AM10 × 60"
+      ],
+      [
+        "—",
+        "N10286110",
+        "Tuerca autoblocante",
+        "2",
+        "M10"
+      ],
+      [
+        "—",
+        "4G0411309F",
+        "Barra estabilizadora",
+        "1",
+        "PR 1BA; verde"
+      ],
+      [
+        "—",
+        "4G0411309E",
+        "Barra estabilizadora",
+        "1",
+        "PR 2MB; azul"
+      ],
+      [
+        "—",
+        "4G0411309C",
+        "Barra estabilizadora",
+        "1",
+        "PR 1BR"
+      ],
+      [
+        "—",
+        "4D0411327G",
+        "Buje de estabilizadora",
+        "2",
+        "PR 1BA"
+      ],
+      [
+        "—",
+        "8K0411327B",
+        "Buje de estabilizadora",
+        "2",
+        "PR 2MB; desde 17-01-2011"
+      ],
+      [
+        "—",
+        "8K0411327A",
+        "Buje de estabilizadora",
+        "2",
+        "PR 1BR"
+      ],
+      [
+        "—",
+        "4D0411336G",
+        "Abrazadera de estabilizadora",
+        "2",
+        "PR 2MB"
+      ],
+      [
+        "—",
+        "N90183803",
+        "Tuerca autoblocante",
+        "4",
+        "M8"
+      ]
+    ]
+  },
+  {
+    "group": "Pasarruedas · revestimientos y fijaciones",
+    "source": "https://www.wwspares.com/en/products/4g0821134d",
+    "publisher": "WW Spares · contraste del conjunto aportado en LLLParts",
+    "checked": "2026-12-30",
+    "scope": "Conjunto A6 4G; carrocería y revisiones por confirmar. Cantidades individuales no publicadas en la tabla consultada; no se importan cantidades de Avant ni allroad",
+    "rows": [
+      [
+        "1",
+        "4G0821133D",
+        "Revestimiento delantero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0821134D",
+        "Revestimiento delantero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "1A",
+        "4G0098629",
+        "Juego de fijaciones",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809967",
+        "Tapa de pasarruedas",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "N90775801",
+        "Tornillo de revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4B0863907A",
+        "Clip de revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4F0825429A",
+        "Elemento de sujeción",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "WHT003207",
+        "Tuerca plástica con collar",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "N91057001",
+        "Tornillo de revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "9A",
+        "8E0821989A",
+        "Elemento de sujeción",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0810171A",
+        "Revestimiento trasero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0810172A",
+        "Revestimiento trasero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "N90959101",
+        "Tuerca rápida",
+        "No publicada",
+        "Revisión por fecha pendiente"
+      ],
+      [
+        "12",
+        "N90156103",
+        "Tuerca rápida",
+        "No publicada",
+        "Alternativa histórica; no sumar con N90959101"
+      ]
+    ]
   }
 ];

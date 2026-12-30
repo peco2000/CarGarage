@@ -20,10 +20,11 @@ Abre el atlas en el navegador y sirve los archivos sólo en la computadora local
 
 - Atlas con rotación, zoom, capas, selección, búsqueda, aislamiento y separación visual de conjuntos.
 - Cuatro archivos 3D con 197 objetos gráficos seleccionables.
-- 227 referencias OE documentadas, con posiciones, cantidades y condiciones de aplicación cuando la fuente las publica.
+- 269 referencias OE documentadas, con posiciones, cantidades y condiciones de aplicación cuando la fuente las publica.
 - Fotografías comerciales para 13 referencias, con fuente y fabricante anunciado; ampliación dentro de la app. Requieren conexión.
 - Fotos propias por pieza guardadas sólo en el navegador, sin publicación.
-- Once capítulos locales y una guía de cubiertas decorativas del motor.
+- Panel de cobertura por conjunto, con referencias cargadas y sistemas pendientes; sin porcentaje estimado.
+- Doce capítulos locales y una guía de cubiertas decorativas del motor.
 
 **Es un prototipo parcial.** El modelo conserva geometría paramétrica, con curvas, normales suavizadas y materiales físicos. No tiene texturas fotográficas ni es una réplica fotorrealista. No incluye el despiece completo, fotos individuales de cada pieza ni instrucciones completas de reparación. Los objetos gráficos no equivalen a piezas mecánicas documentadas. Las referencias OE no acreditan compatibilidad con una unidad concreta; motor, caja y códigos PR requieren confirmación.
 

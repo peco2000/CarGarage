@@ -33,6 +33,8 @@ function resetGuide() {
 function welcome() {
   const r = $('atlas-reader'); r.replaceChildren(el('div','TU BIBLIOTECA DE TALLER','atlas-eyebrow'),el('h2','Explorá el auto por conjuntos'),el('p','Seleccioná una pieza del modelo o de la lista. Abrí Manual para leer el contenido técnico sin salir de esta pantalla. Las Guías ofrecen operaciones paso a paso incorporadas.'),badge('Alcance parcial, visible y documentado'),el('p',content.limitation));
   r.append(el('h3','Qué contiene esta versión'),facts([['Referencias OE',String(catalog.length)],['Referencias con foto comercial',String(catalog.filter(c=>c.photos?.length).length)],['Objetos visuales',String(Object.keys(parts).length)],['Conjuntos',String(Object.keys(files).length)],['Capítulos locales',String(content.chapters.length)],['Guías locales',String(content.guides.length)]]));
+  const coverage = content.chapters.find(chapter => chapter.id === content.coverageChapter);
+  if (coverage) r.append(button('Ver cobertura del catálogo',()=>openChapter(coverage),'atlas-related'));
   const photos = el('details'); photos.append(el('summary','Cómo se construyó el modelo'));
   photos.append(el('p','Exterior paramétrico construido observando fotos reales de otra unidad y dimensiones Audi. Los componentes internos no fotografiados son esquemáticos. No es fotogrametría ni una réplica verificada de tu auto.'));
   for (const p of content.photoReferences) { photos.append(el('h4',p.name),el('p',p.used)); }
@@ -66,7 +68,7 @@ function openCatalog(record) {
   if(parts[selected]){const actions=el('div',null,'atlas-actions');actions.append(button('Aislar pieza en 3D',()=>{viewer?.select(selected);viewer?.isolate(true);viewer?.zoom(selected);}),button('Ver auto completo',()=>viewer?.isolate(false)));r.append(actions);}
   r.append(facts([['Número sin espacios',codeKey(record.number).toUpperCase()],['Referencias anteriores publicadas',(record.previous||[]).join(' · ')||'No documentadas'],['Conjunto',record.group || 'Carrocería'],['Posición en lámina',record.position || 'No registrada'],['Cantidad en posición de catálogo',record.quantity || 'No registrada'],['Notas de la fila',record.side],['Compatibilidad',record.fitment],['Representación 3D',record.geometry],['Consulta de la fuente',record.checked]]));
   for (const application of (record.applications||[]).slice(1)) r.append(el('h3','También figura en '+application.group),facts([['Posición',application.position],['Cantidad de esa posición',application.quantity],['Notas',application.note],['Aplicación',application.fitment]]));
-  r.append(el('p','La referencia identifica un producto de catálogo. Antes de usarla como repuesto de este auto deben coincidir la aplicación, los códigos PR y las sustituciones vigentes. La malla es una ilustración.'),provenance([{title:'Fuente de catálogo aportada',url:record.source},...(record.crosscheck ? [{title:'Contraste de posición y referencia',url:record.crosscheck}] : [])]));
+  r.append(el('p','La referencia identifica un producto de catálogo. Antes de usarla como repuesto de este auto deben coincidir la aplicación, los códigos PR y las sustituciones vigentes. La malla es una ilustración.'),provenance([...new Set([record.source,...(record.applications || []).map(application=>application.source)].filter(Boolean))].map((url,index)=>({title:'Fuente de catálogo '+(index+1),url})).concat(record.crosscheck ? [{title:'Contraste de posición y referencia',url:record.crosscheck}] : [])));
 }
 function openChapter(c) {
   if (!c) return; resetGuide(); selected = c.part; viewer?.select(c.part);

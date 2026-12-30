@@ -20,7 +20,7 @@ El servidor se limita a la computadora local. Envía `Cache-Control: no-store` p
 - Atlas en español con cuatro conjuntos: carrocería, grupo propulsor, interior y tren rodante.
 - 197 objetos visuales seleccionables; incluye detalles gráficos, no equivale a 197 piezas mecánicas documentadas.
 - Rotación, zoom, búsqueda, capas, aislamiento, ocultación y vista explotada. La explosión es una separación ilustrativa, no una dirección u orden de desarme real.
-- Once capítulos originales locales y una guía de siete pasos para retirar y volver a colocar las cubiertas decorativas de motor. El progreso se conserva localmente, sin VIN ni datos personales.
+- Doce capítulos originales locales y una guía de siete pasos para retirar y volver a colocar las cubiertas decorativas de motor. El progreso se conserva localmente, sin VIN ni datos personales.
 - Perfil y 33 registros bibliográficos con alcance, estado de lectura y URL de procedencia.
 
 El contenido tiene una única fuente de datos: `cars/audi-a6-2013/data/handbook.js`. No se reeditan manuales de terceros ni se redistribuyen sus dibujos. La guía de cubiertas se basa en hechos del manual 3.0 TFSI, redactados de nuevo: https://workshop-manuals.com/audi/a6_c7/6_cylinder_direct_injection_engine_with/engine_cover_panel/removing_and_installing_engine_cover_panel/ . Requiere confirmar que los anclajes de la unidad coinciden.
@@ -52,9 +52,13 @@ La ficha comercial de LLLParts bloqueó la consulta directa; se localizaron tabl
 
 `build.py`, `mesh.py` y `forms.py` usan sólo Python estándar y regeneran las cuatro mallas y los datos de piezas. El atlas se implementa en `js/atlas.js` y `js/atlas-view.js`, sin otro framework. Las comprobaciones de datos y estructura no certifican exactitud mecánica ni validación sobre un vehículo real.
 
+## Cobertura del catálogo
+
+El botón Ver cobertura del catálogo y el capítulo homónimo del Manual calculan los códigos únicos por conjunto a partir del catálogo cargado. Enumeran sistemas pendientes, distinguen referencias, fotos, mallas y procedimientos, y explican por qué no hay porcentaje hasta determinar el inventario aplicable a la unidad. Las fuentes alternativas conservan su editor, fecha de consulta y cantidades no publicadas explícitas.
+
 ## Fotos y referencias OE
 
-La pestaña Piezas OE muestra referencias documentadas, antecedentes, posición y estado de compatibilidad. La búsqueda acepta números sin espacios. Una referencia asociada a una malla no acredita el montaje de esa referencia en el auto. Hay 227 referencias documentadas de carrocería, admisión, lubricación, distribución, inyección, compresor, refrigeración, vacío, soportes, suspensión, frenos, aire secundario y escape. Se conservan posición, cantidad y condiciones publicadas. Son candidatas: las variantes no equivalen a piezas instaladas. Hay mallas ilustrativas enlazadas al pasarruedas, caja de filtro, filtro de aire, termostato, sensor de presión trasero y tubo de respiración. Trece referencias tienen foto comercial desde el proveedor, con marca y procedencia. Las alternativas no se presentan como Genuine. El capítulo local Fotos de tu auto y números de pieza explica la captura exterior, de interiores, vano motor y etiquetas accesibles sin desmontaje.
+La pestaña Piezas OE muestra referencias documentadas, antecedentes, posición y estado de compatibilidad. La búsqueda acepta números sin espacios. Una referencia asociada a una malla no acredita el montaje de esa referencia en el auto. Hay 269 referencias documentadas de carrocería, admisión, lubricación, distribución, inyección, compresor, refrigeración, vacío, soportes, suspensión, frenos, aire secundario y escape. Se conservan posición, cantidad y condiciones publicadas. Son candidatas: las variantes no equivalen a piezas instaladas. Hay mallas ilustrativas enlazadas al pasarruedas, caja de filtro, filtro de aire, termostato, sensor de presión trasero y tubo de respiración. Trece referencias tienen foto comercial desde el proveedor, con marca y procedencia. Las alternativas no se presentan como Genuine. El capítulo local Fotos de tu auto y números de pieza explica la captura exterior, de interiores, vano motor y etiquetas accesibles sin desmontaje.
 
 
 ## Fotografías y revisión visual

@@ -65,10 +65,10 @@ const researched = groups.flatMap(([path, group, application, rows]) => rows.map
  source: 'https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/' + path,
  checked: '2026-12-29',
 })));
-const extraRecords = extra.flatMap(({source, group, scope, rows}) => rows.map(([position, number, name, quantity, note]) => ({
+const extraRecords = extra.flatMap(({source, group, scope, rows, checked}) => rows.map(([position, number, name, quantity, note]) => ({
  number, name, group, position, quantity, side: note || 'Sin indicación adicional',
- fitment: scope + '. Aplicación a la unidad pendiente de identificación de fábrica, PR y revisión montada.',
- geometry: 'Sin malla individual verificada', source, checked: '2026-12-29',
+ fitment: scope.replace(/[.\s]+$/, '') + '. Aplicación a la unidad pendiente de identificación de fábrica, PR y revisión montada.',
+ geometry: 'Sin malla individual verificada', source, checked: checked || '2026-12-29',
 })));
 const unique = new Map();
 for (const row of [...initial, ...researched, ...extraRecords]) {

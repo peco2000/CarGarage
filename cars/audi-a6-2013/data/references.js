@@ -2,7 +2,7 @@
 import extraCatalogue from './catalog-extra.js';
 const workshop = 'https://workshop-manuals.com/audi/a6_c7/';
 const engine = workshop + '6_cylinder_direct_injection_engine_with/';
-export const checked = '2026-12-29';
+export const checked = '2026-12-30';
 const existing = [
   { id: 'lllparts', category: 'Catálogo de piezas', title: 'LLLParts: 4G0 821 134 D, revestimiento de pasarruedas',
     url: 'https://www.lllparts.co.uk/product/4g0821134d/wheel-housing-liner-4g0821134d', publisher: 'LLLParts; enlace aportado por el propietario',
@@ -112,9 +112,9 @@ const existing = [
 
 export default [...existing,...extraCatalogue.map((entry,index)=>({
  id:'catalogue-group-'+index,category:'Catálogo de piezas',title:entry.group,
- url:entry.source,publisher:'LLLParts / tablas públicas indexadas',scope:entry.scope,
- status:'Referencias, posiciones y cantidades incorporadas; compatibilidad de unidad pendiente',
- summary:'Filas de referencia incorporadas en el catálogo local con condiciones por fecha, motor o códigos PR. Las cantidades corresponden a posiciones de la ilustración y las alternativas no se suman como piezas instaladas.',
+ url:entry.source,publisher:entry.publisher || 'LLLParts / tablas públicas indexadas',scope:entry.scope,
+ status:'Referencias incorporadas; posiciones y cantidades sólo cuando publicadas; compatibilidad pendiente',
+ summary:'Filas de referencia incorporadas en el catálogo local con condiciones por fecha, motor o códigos PR. Las cantidades y posiciones se incorporan sólo cuando están publicadas; las alternativas no se suman como piezas instaladas.',
 })),{id:'exterior-public-domain',category:'Fotografías',title:'Audi A6 C7 2012 · fotografía exterior',
  url:'https://commons.wikimedia.org/wiki/File:2012_Audi_A6_--_07-07-2011_1.jpg',publisher:'IFCAR / Wikimedia Commons',
  scope:'Otra unidad; sólo referencia exterior de conjunto',status:'Dominio público; incluida sin modificar',summary:'No representa una pieza aislada ni confirma equipamiento del auto del propietario.'}];

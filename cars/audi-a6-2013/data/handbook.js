@@ -1,7 +1,11 @@
 // Original local articles. Sources are provenance, not a dependency of the reading flow.
+import catalog from './catalog.js';
+const catalogueGroups = [...new Set(catalog.flatMap(record => record.applications.map(application => application.group)))];
+const coverageFacts = catalogueGroups.map(group => [group + ' · parcial', String(catalog.filter(record => record.applications.some(application => application.group === group)).length) + ' referencias únicas']);
 const manual = 'https://workshop-manuals.com/audi/a6_c7/6_cylinder_direct_injection_engine_with/';
 export default {
-  version: '2026-12-29.1',
+  version: '2026-12-30.1',
+  coverageChapter: 'catalog-coverage',
   title: 'A6 Garage',
   subtitle: 'Audi A6 C7 · 3.0 TFSI quattro · 2013',
   limitation: 'Atlas de conjuntos y guía parcial. No contiene un desarme mecánico completo: faltan fijaciones, conexiones, internos y especificaciones por variante. Las posiciones internas son esquemáticas.',
@@ -10,6 +14,19 @@ export default {
     { name: 'Audi A6 2013 · fotografía exterior, Car and Driver', url: 'https://www.caranddriver.com/audi/a6/specs/2013/audi_a6_audi-a6_2013', used: 'Contraste visual del exterior. Su ficha 2.0T no se utilizó para datos mecánicos del 3.0 TFSI.' },
   ],
   chapters: [
+    { id: 'catalog-coverage', title: 'Cobertura del despiece y pendientes', category: 'Catálogo', part: 'engine_block', status: 'Inventario parcial; total de la unidad todavía sin determinar',
+      intro: 'Este panel se calcula desde las referencias cargadas. Permite revisar qué conjuntos tienen datos y qué falta incorporar. Ningún conjunto se considera completo ni validado para esta unidad.',
+      sections: [
+        { title: 'Cómo leer el avance', text: 'Las cifras inferiores cuentan códigos OE únicos por conjunto. Un mismo código puede aparecer en varios conjuntos; no se deben sumar sus cifras para obtener piezas instaladas. Las alternativas por motor, PR o fecha tampoco son piezas adicionales del auto.' },
+        { title: 'Qué falta para declarar el 100%', text: 'Un inventario de fábrica aplicable a esta unidad, todas sus láminas revisadas, selección de variantes, fijaciones y piezas suministradas sólo como conjunto. El número total todavía no está determinado: no se muestra un porcentaje estimado. Las piezas sin venta individual deben identificarse como integrantes del conjunto, sin inventarles un código OE.' },
+        { title: 'Identificación pendiente', text: 'Código completo de motor, identificación de transmisión, códigos PR y revisiones montadas. Las modificaciones del auto también requieren comparar lo instalado con el equipamiento original.' },
+        { title: 'Motor y alimentación · pendientes', text: 'Bloque, cigüeñal, pistones, culatas y distribución completa; combustible desde el depósito, bombas y tuberías; encendido, sensores y gestión electrónica. Los grupos de admisión, inyección, aceite, compresor, refrigeración y vacío cargados siguen siendo parciales.' },
+        { title: 'Transmisión y quattro · pendientes', text: 'Caja y sus internos, mecatrónica, embragues, soportes, selector, semiejes, árbol longitudinal y diferenciales. No se cargan variantes de caja como si estuvieran confirmadas para esta unidad.' },
+        { title: 'Chasis y frenos · pendientes', text: 'Subchasis, dirección, suspensión trasera, amortiguadores y resortes por PR, ruedas y neumáticos; frenos traseros, estacionamiento, hidráulica y ABS. Los brazos, cubos, estabilizadoras y frenos delanteros publicados tampoco forman un inventario completo.' },
+        { title: 'Carrocería e interior · pendientes', text: 'Paneles, paragolpes, refuerzos, cristales, juntas, puertas, cerraduras y sus fijaciones; asientos, cinturones, airbags, tablero, consola y tapizados. Los revestimientos de pasarruedas son sólo una parte de la carrocería.' },
+        { title: 'Climatización y electricidad · pendientes', text: 'Compresor de aire acondicionado, evaporador, condensador, calefacción y conductos; batería, alternador, arranque, módulos, mazos, conectores, fusibles, iluminación y multimedia RMC por equipamiento.' },
+        { title: 'Fotos y 3D son coberturas distintas', text: 'Una referencia documentada puede no tener foto ni malla individual. Una malla ilustrativa puede no tener código verificado. El catálogo, las fotografías, la geometría y los procedimientos de desmontaje se revisan por separado.' },
+      ], facts: [['Referencias OE únicas en toda la app', String(catalog.length)], ...coverageFacts], sources: [] },
     { id: 'capture', title: 'Fotos de tu auto y números de pieza', category: 'Vehículo', part: 'hood', status: 'Guía de captura; no requiere desmontaje',
       intro: 'Las fotos de la unidad permiten corregir formas y equipamiento del modelo. No revelan por sí solas todas las fijaciones o componentes ocultos.',
       sections: [
