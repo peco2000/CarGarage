@@ -3135,11 +3135,11 @@ export default [
     ]
   },
   {
-    "group": "Culata · variantes del banco 4–6",
+    "group": "Culatas · bancos, juntas y fijaciones",
     "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/103/103025",
     "publisher": "LLLParts · catálogo A6 quattro 4G",
     "checked": "2026-12-30",
-    "scope": "CGWB / CGXB / CGWD. Alternativas sin árboles: usar también 06E109101BH y 06E109102BG. Selección por PR y fecha pendiente",
+    "scope": "CGWB/CGXB/CGWD. Culatas sin árboles: banco 4–6 usa 06E109101BH/102BG; banco 1–3, 06E109101BG/102BF. Selección por PR y fecha pendiente",
     "rows": [
       [
         "1",
@@ -3161,6 +3161,111 @@ export default [
         "Culata del banco 4–6",
         "1",
         "19-04-2013 a 21-03-2014"
+      ],
+      [
+        "2",
+        "06E103066M",
+        "Culata banco 1–3",
+        "1",
+        "PR7MG; desde 30-01-2012"
+      ],
+      [
+        "2",
+        "06E103066MX",
+        "Culata banco 1–3 de intercambio",
+        "1",
+        "PR7MG; desde 30-01-2012"
+      ],
+      [
+        "2",
+        "06E103066P",
+        "Culata banco 1–3",
+        "1",
+        "PR7GB; 30-01-2012 a 13-05-2013"
+      ],
+      [
+        "3",
+        "036103113A",
+        "Tapón",
+        "2",
+        "36,6"
+      ],
+      [
+        "4",
+        "06B103113C",
+        "Tapón",
+        "2",
+        "26 mm"
+      ],
+      [
+        "5",
+        "06E103148AG",
+        "Junta de culata",
+        "1",
+        "Banco 1–3"
+      ],
+      [
+        "6",
+        "06E103239E",
+        "Espárrago",
+        "6",
+        "M8"
+      ],
+      [
+        "7",
+        "06E103149AG",
+        "Junta de culata",
+        "1",
+        "Banco 4–6"
+      ],
+      [
+        "8",
+        "06E103154C",
+        "Boquilla de agua",
+        "1",
+        ""
+      ],
+      [
+        "9",
+        "06E103175A",
+        "Válvula antirretorno",
+        "2",
+        ""
+      ],
+      [
+        "10",
+        "06E103977B",
+        "Aislante central",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "06E103978B",
+        "Aislante derecho",
+        "1",
+        ""
+      ],
+      [
+        "12",
+        "06E103177A",
+        "Tapa",
+        "1",
+        ""
+      ],
+      [
+        "13",
+        "06E103979B",
+        "Aislante izquierdo",
+        "1",
+        ""
+      ],
+      [
+        "15",
+        "WHT005739",
+        "Tornillo de culata",
+        "16",
+        "M10×170; desde 11-07-2011"
       ]
     ]
   },
@@ -5394,6 +5499,896 @@ export default [
         "6",
         "8K0407719",
         "Protector izquierdo",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · encendido y sensores V6",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/ignition-system",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sólo filas 3.0L gasolina USA. Revisar motor/revisión; no define selección Stage 1. Cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "06E905115G",
+        "Bobina",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "101905611G",
+        "Bujía",
+        "No publicada",
+        "Especificación de catálogo"
+      ],
+      [
+        "3",
+        "07L905163C",
+        "Sensor de árbol de levas",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "059906433K",
+        "Sensor de cigüeñal",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "06E905377J",
+        "Sensor de detonación",
+        "No publicada",
+        "Verde"
+      ],
+      [
+        "5",
+        "06E905377K",
+        "Sensor de detonación",
+        "No publicada",
+        "Gris"
+      ],
+      [
+        "6",
+        "4G0907551D",
+        "ECU de motor",
+        "No publicada",
+        "Variante USA; no asignada a CGW ni al archivo Jackal"
+      ],
+      [
+        "7",
+        "4G1907355B",
+        "Carcasa inferior de ECU",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G1907613B",
+        "Tapa de ECU",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · tapas de culata, cruce OE",
+    "source": "https://www.engineteam.com/en/article-detail/view/318468/cylinder-head-cover-rv0055-et-engineteam-06e103471-06e103472q-06e103471s",
+    "publisher": "ET ENGINETEAM · cruce OE RV0055",
+    "checked": "2026-12-30",
+    "scope": "Cruce OE de fabricante alternativo, incluido CGWD. Confirmar revisión; no acredita pieza Genuine ni montaje de fábrica. Cantidades no publicadas",
+    "rows": [
+      [
+        "—",
+        "06E103471S",
+        "Tapa izquierda de culata",
+        "No publicada",
+        "Banco 4–6"
+      ],
+      [
+        "—",
+        "06E103472Q",
+        "Tapa derecha de culata",
+        "No publicada",
+        "Banco 1–3"
+      ]
+    ]
+  },
+  {
+    "group": "Refrigeración · electroventiladores V6",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/electrics/central_control_unit_and_switches_page_4.html",
+    "publisher": "OEMWolf · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sólo filas TC6, V6 gasolina 3.0 USA. Confirmar revisión y equipamiento; posiciones no publicadas",
+    "rows": [
+      [
+        "—",
+        "4H0959455AD",
+        "Ventilador izquierdo con módulo",
+        "1",
+        "400 W; 400 mm"
+      ],
+      [
+        "—",
+        "4H0959455AE",
+        "Ventilador derecho con módulo",
+        "1",
+        "400 W; 400 mm"
+      ]
+    ]
+  },
+  {
+    "group": "Refrigeración · tuberías V6 y juntas",
+    "source": "https://audi.oempartsonline.com/v-2013-audi-a6-quattro--premium-plus--3-0l-v6-gas/cooling-system--hoses-and-lines?assembly=2",
+    "publisher": "OEM Parts Online · A6 quattro V6 2013",
+    "checked": "2026-12-30",
+    "scope": "3.0L gasolina USA, alimentación 2012–2015; revisar revisiones. Cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0122101",
+        "Manguera superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4E0121666",
+        "Junta de manguera",
+        "No publicada",
+        "Incluida en manguera"
+      ],
+      [
+        "3",
+        "4E0121142",
+        "Clip de manguera",
+        "No publicada",
+        "Incluido en manguera"
+      ],
+      [
+        "4",
+        "06E121045BB",
+        "Conjunto de tubería",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "06E121119K",
+        "Junta de tubería",
+        "No publicada",
+        "40×6 mm"
+      ],
+      [
+        "6",
+        "05C919501",
+        "Sensor de temperatura",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "N90316801",
+        "Junta del sensor",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · puertas y burletes",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/door-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA LHD; I/D izquierda/derecha, del/tras delantera/trasera. Posición por lámina; cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0831051",
+        "Puerta del I",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0831052",
+        "Puerta del D",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5833051",
+        "Puerta tras I",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5833052",
+        "Puerta tras D",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "191971908B",
+        "Tapón",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "431971908",
+        "Junta",
+        "No publicada",
+        "Fila 3"
+      ],
+      [
+        "3",
+        "N91041201",
+        "Junta",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "191971928",
+        "Pasacables",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "431971908",
+        "Pasacables",
+        "No publicada",
+        "Fila 4"
+      ],
+      [
+        "5",
+        "4H0837111",
+        "Tapa del",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4H0839111",
+        "Tapa tras",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "8K0837833A",
+        "Absorbente acústico",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0837841A",
+        "Almohadilla I",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0837842A",
+        "Almohadilla D",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G5833721A",
+        "Burlete de carrocería tras",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G5839911A",
+        "Burlete de puerta tras",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0831721A",
+        "Burlete de carrocería del",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0837911A",
+        "Burlete de puerta del",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0839717C",
+        "Burlete inferior tras I",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0839718C",
+        "Burlete inferior tras D",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0837717",
+        "Burlete inferior del I",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0837718",
+        "Burlete inferior del D",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4H0837732",
+        "Clip de burlete",
+        "No publicada",
+        "Fila 11"
+      ],
+      [
+        "12",
+        "4H0837732",
+        "Clip de burlete",
+        "No publicada",
+        "Fila 12"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · cristales y elevalunas",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/glass-door",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA LHD; I/D izquierda/derecha, del/tras delantera/trasera. Confirmar vidrio/revisión; posiciones por lámina; cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0837439E",
+        "Guía del I",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0837440E",
+        "Guía del D",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5839439G",
+        "Guía tras I",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5839440G",
+        "Guía tras D",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0845201",
+        "Cristal del I",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0845202",
+        "Cristal del D",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5845205",
+        "Cristal tras I",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5845206",
+        "Cristal tras D",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8K0845867",
+        "Pasador de cristal",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0837461",
+        "Elevalunas del I",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0837462",
+        "Elevalunas del D",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "8K0959801B",
+        "Motor del I",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "8K0959802B",
+        "Motor del D",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0839461",
+        "Elevalunas tras I",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0839462",
+        "Elevalunas tras D",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "8K0959811A",
+        "Motor tras I",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "8K0959812A",
+        "Motor tras D",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4H0959863",
+        "Aislante I",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4H0959864",
+        "Aislante D",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0907577",
+        "Protector de módulo",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · cerraduras traseras",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/rear-door-lock-hardware",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "USA LHD; confirmar cierre y revisión. Cantidades no publicadas; fecha de cerradura en formato USA",
+    "rows": [
+      [
+        "12",
+        "4G0839019A4PK",
+        "Manija interior izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0839020A4PK",
+        "Manija interior derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0839085",
+        "Cable interior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "14",
+        "4G0839915A",
+        "Cubierta izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0839916A",
+        "Cubierta derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G0839015A",
+        "Cerradura izquierda",
+        "No publicada",
+        "Hasta 11/02/2015"
+      ],
+      [
+        "15",
+        "4G0839016A",
+        "Cerradura derecha",
+        "No publicada",
+        "Hasta 11/02/2015"
+      ],
+      [
+        "16",
+        "WHT003348",
+        "Tornillo de cerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G0837087",
+        "Aislante de cerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4H0837033",
+        "Cerradero",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · paragolpes delantero sin S-line",
+    "source": "https://audi.oempartsonline.com/v/2013/audi/a6-quattro/body--bumper-and-components-front?assembly=1",
+    "publisher": "OEM Parts Online · A6 quattro 2013",
+    "checked": "2026-12-30",
+    "scope": "USA 2012–2015 sin S-line; alternativas por sensores y lavafaros. GRU=imprimado; I/D izquierda/derecha. Cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0807065AGRU",
+        "Cubierta",
+        "No publicada",
+        "Con sensores"
+      ],
+      [
+        "1",
+        "4G0807065GRU",
+        "Cubierta",
+        "No publicada",
+        "Sin sensores"
+      ],
+      [
+        "5",
+        "N10731701",
+        "Tornillo",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0807891",
+        "Pasador",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0807241GRU",
+        "Tapa de remolque",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0807749",
+        "Junta",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "10",
+        "4G0807087",
+        "Cubierta separadora",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0955275AGRU",
+        "Tapa izquierda",
+        "No publicada",
+        "Sin lavafaros"
+      ],
+      [
+        "11",
+        "4G0955276AGRU",
+        "Tapa derecha",
+        "No publicada",
+        "Sin lavafaros"
+      ],
+      [
+        "11",
+        "4G0955275GRU",
+        "Tapa izquierda",
+        "No publicada",
+        "Con lavafaros"
+      ],
+      [
+        "11",
+        "4G0955276GRU",
+        "Tapa derecha",
+        "No publicada",
+        "Con lavafaros"
+      ],
+      [
+        "12",
+        "4G0955159",
+        "Soporte de tapa I",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0955160",
+        "Soporte de tapa D",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0807611",
+        "Protector inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0807113A",
+        "Refuerzo de impacto",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "N10036203",
+        "Tornillo del refuerzo",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "N02300311",
+        "Tuerca del refuerzo",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "4G0807133E",
+        "Soporte exterior I",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "4G0807134E",
+        "Soporte exterior D",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · cubierta trasera sin S-line",
+    "source": "https://shopparts.audiniagara.com/v/2013/audi/a6-quattro/body--bumper-and-components-rear",
+    "publisher": "Parts Audi Niagara · A6 quattro 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA 2012–2015, sin S-line; alternativas por sensores. GRU=imprimado; cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G5807067AGRU",
+        "Cubierta trasera",
+        "No publicada",
+        "Con sensores"
+      ],
+      [
+        "1",
+        "4G5807067GRU",
+        "Cubierta trasera",
+        "No publicada",
+        "Sin sensores"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · guías y panel trasero sin S-line",
+    "source": "https://audi.oempartsonline.com/v/2013/audi/a6/body--bumper-and-components-rear",
+    "publisher": "OEM Parts Online · A6 sedán 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán A6 USA 2012–2015 sin S-line. Confirmar revisión; cantidades no publicadas",
+    "rows": [
+      [
+        "13",
+        "N10621301",
+        "Tuerca de guía inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4G5807458",
+        "Soporte central",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G5807889",
+        "Soporte lateral izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G5807890",
+        "Soporte lateral derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "N90905903",
+        "Tornillo lateral",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "4G0807521A9B9",
+        "Panel inferior trasero",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · colectores de escape y protecciones V6",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/exhaust-manifold",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sólo filas gasolina V6; se excluye junta del cuatro cilindros. I/D izquierda/derecha. Revisar motor y mercado; cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "06E253031AB",
+        "Colector izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "06E253032AB",
+        "Colector derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N91187001",
+        "Espárrago de colector",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "3",
+        "06E253039C",
+        "Junta de colector",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "4",
+        "06E253036AD",
+        "Protector superior D",
+        "No publicada",
+        "Hasta 25-02-2014"
+      ],
+      [
+        "4",
+        "06E253037AD",
+        "Protector superior I",
+        "No publicada",
+        "Hasta 25-02-2014"
+      ],
+      [
+        "5",
+        "06E253008K",
+        "Protector inferior D",
+        "No publicada",
+        "Hasta 25-02-2014"
+      ],
+      [
+        "5",
+        "06E253009K",
+        "Protector inferior I",
+        "No publicada",
+        "Hasta 25-02-2014"
+      ],
+      [
+        "6",
+        "06E253243H",
+        "Protector de esquina I",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "06E253244H",
+        "Protector de esquina D",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "06E253197",
+        "Soporte de protector I",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "06E253198",
+        "Soporte de protector D",
         "No publicada",
         ""
       ]

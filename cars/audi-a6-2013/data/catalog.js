@@ -78,6 +78,6 @@ for (const row of [...initial, ...researched, ...extraRecords]) {
  else unique.set(key, {...row, applications:[application], photos:photos.products[key] || []});
 }
 // A link to the existing schematic envelope is not a VIN fitment confirmation.
-const links = { '4G0823029A':'hood', '4G0821101':'fender_left', '4G0821102':'fender_right', '4G5827023C':'trunk_lid', '4G0133836R':'airbox', '06E103011BS':'engine_block', '4G0133843':'air_filter', '06E121111AL':'thermostat', '03C906051F':'charge_pressure_sensor_rear', '06E103213':'breather_line' };
+const links = { '4G0831051':'front_door_left', '4G0831052':'front_door_right', '4G5833051':'rear_door_left', '4G5833052':'rear_door_right', '4G0823029A':'hood', '4G0821101':'fender_left', '4G0821102':'fender_right', '4G5827023C':'trunk_lid', '4G0133836R':'airbox', '06E103011BS':'engine_block', '4G0133843':'air_filter', '06E121111AL':'thermostat', '03C906051F':'charge_pressure_sensor_rear', '06E103213':'breather_line' };
 for (const [code, part] of Object.entries(links)) if (unique.has(code)) {unique.get(code).modelPart = part;unique.get(code).geometry='Malla ilustrativa; forma y posición aproximadas, sin validar sobre la unidad.';}
 export default [...unique.values()];
