@@ -3139,26 +3139,26 @@ export default [
     "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/103/103025",
     "publisher": "LLLParts · catálogo A6 quattro 4G",
     "checked": "2026-12-30",
-    "scope": "CGWB/CGXB/CGWD. Culatas sin árboles: banco 4–6 usa 06E109101BH/102BG; banco 1–3, 06E109101BG/102BF. Selección por PR y fecha pendiente",
+    "scope": "CGWB/CGXB/CGWD; sin árboles de levas. Alternativas por PR y fecha; confirmar variante",
     "rows": [
       [
         "1",
         "06E103065L",
-        "Culata del banco 4–6",
+        "Culata banco 4–6",
         "1",
         "PR 7MG; desde 30-01-2012"
       ],
       [
         "1",
         "06E103065N",
-        "Culata del banco 4–6",
+        "Culata banco 4–6",
         "1",
         "PR 7GB; 30-01-2012 a 19-04-2013"
       ],
       [
         "1",
         "06E103065Q",
-        "Culata del banco 4–6",
+        "Culata banco 4–6",
         "1",
         "19-04-2013 a 21-03-2014"
       ],
@@ -3172,7 +3172,7 @@ export default [
       [
         "2",
         "06E103066MX",
-        "Culata banco 1–3 de intercambio",
+        "Culata banco 1–3, intercambio",
         "1",
         "PR7MG; desde 30-01-2012"
       ],
@@ -3266,6 +3266,48 @@ export default [
         "Tornillo de culata",
         "16",
         "M10×170; desde 11-07-2011"
+      ],
+      [
+        "20",
+        "06E103471P",
+        "Tapa banco 4–6",
+        "1",
+        ""
+      ],
+      [
+        "21",
+        "06E103472N",
+        "Tapa banco 1–3",
+        "1",
+        ""
+      ],
+      [
+        "22",
+        "06A103483D",
+        "Junta",
+        "1",
+        "58,5×2,2"
+      ],
+      [
+        "23",
+        "06E103483P",
+        "Junta banco 4–6",
+        "1",
+        ""
+      ],
+      [
+        "24",
+        "06E103484N",
+        "Junta banco 1–3",
+        "1",
+        ""
+      ],
+      [
+        "28",
+        "06B103831J",
+        "Tornillo con casquillo",
+        "24",
+        ""
       ]
     ]
   },
@@ -6389,6 +6431,671 @@ export default [
         "7",
         "06E253198",
         "Soporte de protector D",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · colectores de admisión V6",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/air-fuel-delivery/intake-manifold",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "A6 3.0 gasolina USA; revisar código de motor y revisión. Posiciones no publicadas",
+    "rows": [
+      [
+        "—",
+        "06E133109BE",
+        "Colector de admisión izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "06E133110BE",
+        "Colector de admisión derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "079129717B",
+        "Junta inferior de admisión",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Refrigeración · retorno V6",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/belts-cooling/hoses-lines-pipes",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Retorno, V6 gasolina USA 2012–2015. Revisar circuito y revisión; no corresponde al esquema 2.0",
+    "rows": [
+      [
+        "1",
+        "4G0145923C",
+        "Conjunto de mangueras",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N90687001",
+        "Abrazadera de manguera",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "06E121083F",
+        "Tubería de agua",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "N90686902",
+        "Abrazadera de tubería",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "06E121083N",
+        "Distribuidor de refrigerante",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "06E121119J",
+        "Junta del distribuidor",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "N90687001",
+        "Abrazadera del distribuidor",
+        "No publicada",
+        "Ambos lados; cantidad no indicada"
+      ]
+    ]
+  },
+  {
+    "group": "Motor · apoyos y placas V6 USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/engine-trans-mounting",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Esquema Gas V6 USA 2012–2015; confirmar transmisión y PR. No asignado a 0B5",
+    "rows": [
+      [
+        "1",
+        "4G0199381LF",
+        "Apoyo hidráulico derecho",
+        "No publicada",
+        "Alternativa por transmisión/PR"
+      ],
+      [
+        "2",
+        "4G0199381LE",
+        "Apoyo hidráulico izquierdo",
+        "No publicada",
+        "Alternativa; PR G1G en catálogo europeo"
+      ],
+      [
+        "3",
+        "N10207602",
+        "Tornillo de apoyo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0399060G",
+        "Placa derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0399059A",
+        "Placa izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "N91174401",
+        "Tornillo de placa",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0199308N",
+        "Soporte derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0199307H",
+        "Soporte izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "N10702603",
+        "Tornillo de soporte",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4H0199340B",
+        "Apoyo elástico",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "8K0199388BF",
+        "Cubierta derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "8K0199387T",
+        "Cubierta izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "N90724603",
+        "Tornillo de cubierta",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · panel posterior y bandeja estructural",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/rear-body",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; paneles estructurales. No constituye un procedimiento de corte o soldadura",
+    "rows": [
+      [
+        "1",
+        "4G5813331",
+        "Panel posterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5813307",
+        "Panel superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5813393",
+        "Cierre izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5813394",
+        "Cierre derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5813512A",
+        "Bandeja estructural trasera",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G5813085A",
+        "Refuerzo trasero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G5813086A",
+        "Refuerzo trasero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G5809301A",
+        "Soporte delantero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G5809302A",
+        "Soporte delantero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "N90812302",
+        "Remache de retención",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · piso posterior y largueros",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/rear-floor-rails",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; verificar revisión de carrocería. Paneles estructurales, sin instrucciones de reparación",
+    "rows": [
+      [
+        "1",
+        "4G0802088TA",
+        "Piso posterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0804869TA",
+        "Bandeja de batería",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0802715",
+        "Soporte de rueda de auxilio",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0802089TA",
+        "Extensión izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0802090TA",
+        "Extensión derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0802087TA",
+        "Piso central",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0804479",
+        "Refuerzo izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0803961C",
+        "Tapa de acceso derecha",
+        "No publicada",
+        "Desde 21-11-2011"
+      ],
+      [
+        "11",
+        "4G0803961B",
+        "Tapa de acceso izquierda",
+        "No publicada",
+        "Desde 21-11-2011"
+      ],
+      [
+        "12",
+        "8K0803963A",
+        "Junta de tapa",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "13",
+        "4G0803401TA",
+        "Larguero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0803402TA",
+        "Larguero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0803399",
+        "Soporte izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0803400",
+        "Soporte derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0804480",
+        "Refuerzo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0802225A",
+        "Placa izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0802226A",
+        "Placa derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0802695A",
+        "Soporte exterior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0802696",
+        "Soporte exterior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0802695",
+        "Soporte interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0802696A",
+        "Soporte interior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G0864731",
+        "Junta de larguero",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G0803535",
+        "Travesaño delantero",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0802299A",
+        "Travesaño central",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · piso delantero y travesaños",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/floor-rails",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; comprobar revisión. Paneles estructurales y protecciones inferiores",
+    "rows": [
+      [
+        "1",
+        "4G0802205TA",
+        "Piso izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0802206TA",
+        "Piso derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0802893A",
+        "Refuerzo izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0802894A",
+        "Refuerzo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0802353TA",
+        "Soporte central",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0803803",
+        "Refuerzo izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0803804",
+        "Refuerzo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0803331",
+        "Soporte izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0803332",
+        "Soporte derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0803173A",
+        "Apoyo asiento delantero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0803174",
+        "Apoyo asiento delantero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0803141TA",
+        "Apoyo asiento trasero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0803142TA",
+        "Apoyo asiento trasero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0810253A",
+        "Travesaño delantero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0810254A",
+        "Travesaño delantero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0802085TA",
+        "Travesaño trasero",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0803751",
+        "Zócalo izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0803752",
+        "Zócalo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0803787",
+        "Cierre izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0803788",
+        "Cierre derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0825201B",
+        "Protección delantera izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0825202A",
+        "Protección delantera derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0825207F",
+        "Protección central izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0825208A",
+        "Protección central derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0825215F",
+        "Protección trasera izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0825216A",
+        "Protección trasera derecha",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · caja de aguas y soporte de limpiaparabrisas",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6-quattro/body--cowl",
+    "publisher": "AudiUSAParts · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "USA; revisar lado de conducción y revisión. Cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0806205A",
+        "Panel superior de caja de aguas",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0805310A",
+        "Travesaño de caja de aguas",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0805327A",
+        "Soporte derecho del limpiaparabrisas",
         "No publicada",
         ""
       ]
