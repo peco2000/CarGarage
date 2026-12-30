@@ -2608,5 +2608,560 @@ export default [
         "6 × 12"
       ]
     ]
+  },
+  {
+    "group": "Tren trasero · subchasis quattro y brazos",
+    "source": "https://oemwolf.com/audi/local_market/audi_a6_s6_avant_quattro/2013/rear_axle/rear_axle.html",
+    "publisher": "OEMWolf · A6 quattro 2013",
+    "checked": "2026-12-30",
+    "scope": "Filas quattro PR 1X1 y sedán K8B; confirmar suspensión y revisión. Posiciones no publicadas. Variantes no acumulables",
+    "rows": [
+      [
+        "—",
+        "4G0505235R",
+        "Subchasis trasero",
+        "1",
+        "1X1; 23-01-2012 a 24-02-2014"
+      ],
+      [
+        "—",
+        "4G0505145",
+        "Buje delantero",
+        "2",
+        "1X1"
+      ],
+      [
+        "—",
+        "4G0505145C",
+        "Apoyo hidráulico trasero",
+        "2",
+        "1X1"
+      ],
+      [
+        "—",
+        "8K0599257P",
+        "Buje",
+        "2",
+        "1X1; derecho; variante pendiente"
+      ],
+      [
+        "—",
+        "8K0599257N",
+        "Buje",
+        "2",
+        "1X1; variante pendiente"
+      ],
+      [
+        "—",
+        "8K0599381J",
+        "Buje",
+        "1",
+        "1X1; acero"
+      ],
+      [
+        "—",
+        "WHT004756",
+        "Tornillo con hombro",
+        "2",
+        "1X1; M12×1,5×145"
+      ],
+      [
+        "—",
+        "N10640501",
+        "Tornillo con hombro",
+        "2",
+        "1X1; M12×1,5×80"
+      ],
+      [
+        "—",
+        "N10719201",
+        "Tornillo combinado",
+        "1",
+        "1X1; M10×95"
+      ],
+      [
+        "—",
+        "8K0599287J",
+        "Travesaño",
+        "1",
+        "1X1; desde 10-06-2012"
+      ],
+      [
+        "—",
+        "4G0505561C",
+        "Protector izquierdo",
+        "1",
+        "1X1"
+      ],
+      [
+        "—",
+        "4G0505567A",
+        "Protector izquierdo",
+        "1",
+        "1X1; otra fila"
+      ],
+      [
+        "—",
+        "4G0505562C",
+        "Protector derecho",
+        "1",
+        "1X1"
+      ],
+      [
+        "—",
+        "4G0505566C",
+        "Protector derecho",
+        "1",
+        "1X1; otra fila"
+      ],
+      [
+        "—",
+        "4H0505565A",
+        "Protector posterior",
+        "1",
+        "1X1; hasta 14-04-2014"
+      ],
+      [
+        "—",
+        "N10687201",
+        "Tornillo multipunta",
+        "4",
+        "1X1; M10×45"
+      ],
+      [
+        "—",
+        "8K0501329",
+        "Remache expansible",
+        "2",
+        "1X1"
+      ],
+      [
+        "—",
+        "WHT002557",
+        "Tuerca autoblocante",
+        "4",
+        "K8B; M12×1,5"
+      ],
+      [
+        "—",
+        "8K0505323H",
+        "Brazo superior izquierdo",
+        "1",
+        "K8B"
+      ],
+      [
+        "—",
+        "8K0505324H",
+        "Brazo superior derecho",
+        "1",
+        "K8B"
+      ],
+      [
+        "—",
+        "N10500701",
+        "Tornillo con collar",
+        "2",
+        "K8B; M12×1,5×75"
+      ],
+      [
+        "—",
+        "WHT002053",
+        "Tornillo excéntrico",
+        "2",
+        "K8B; M12×1,5×65"
+      ],
+      [
+        "—",
+        "WHT002492",
+        "Arandela excéntrica",
+        "2",
+        "K8B; 35×3×3,5×12,05"
+      ]
+    ]
+  },
+  {
+    "group": "Combustible · depósito, bomba y aforadores",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/air-fuel-delivery/fuel-supply",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Diagrama gasolina USA; revisar motor, mercado y sustituciones. La cantidad del carrito no se toma como cantidad instalada",
+    "rows": [
+      [
+        "—",
+        "4G0201060CB",
+        "Depósito de combustible",
+        "No publicada",
+        "Gasolina; desde 25-04-2012"
+      ],
+      [
+        "19",
+        "4G0201308C",
+        "Pantalla térmica",
+        "No publicada",
+        "Lado conductor; gasolina"
+      ],
+      [
+        "22",
+        "4G0201220B",
+        "Línea de alimentación",
+        "No publicada",
+        "Gasolina; desde 26-04-2012"
+      ],
+      [
+        "23",
+        "4G0919051K",
+        "Conjunto de bomba",
+        "No publicada",
+        "Gasolina"
+      ],
+      [
+        "24",
+        "4G0919673B",
+        "Aforador",
+        "No publicada",
+        "Lado acompañante; gasolina"
+      ],
+      [
+        "25",
+        "4G0919673C",
+        "Aforador",
+        "No publicada",
+        "Lado conductor; gasolina"
+      ],
+      [
+        "26",
+        "4G0201317",
+        "Brida de aforador",
+        "No publicada",
+        "Lado conductor"
+      ],
+      [
+        "27",
+        "1J0919133B",
+        "Junta de aforador",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "28",
+        "1K0201375",
+        "Tuerca de aforador",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "29",
+        "4G0971751",
+        "Cable de conexión",
+        "No publicada",
+        "Gasolina"
+      ],
+      [
+        "30",
+        "4G0906093J",
+        "Módulo de bomba",
+        "No publicada",
+        "Gasolina"
+      ],
+      [
+        "—",
+        "07L127026AL",
+        "Bomba de alta presión",
+        "No publicada",
+        "3.0 L; contrastar revisión con Q/AB, sin asumir sustitución"
+      ],
+      [
+        "—",
+        "8K1723523A",
+        "Sensor de recorrido del pedal",
+        "No publicada",
+        "Referencia incluida para A6"
+      ]
+    ]
+  },
+  {
+    "group": "Climatización · evaporador, calefactor y trampillas",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/a-c-heating/a-c-evaporator-heater-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Verificar climatización Comfort, lado de conducción y mercado. Las variantes son alternativas. Cantidades de montaje no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G1820023",
+        "Carcasa de evaporador",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0898967",
+        "Válvula de expansión",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4H1898967",
+        "Evaporador",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4H1820231",
+        "Tapa de extremo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G1820356A",
+        "Distribuidor de aire",
+        "No publicada",
+        "Con Comfort AC"
+      ],
+      [
+        "5",
+        "4G1820356C",
+        "Distribuidor de aire",
+        "No publicada",
+        "Sin Comfort AC"
+      ],
+      [
+        "6",
+        "4G0820511",
+        "Actuador de trampilla",
+        "No publicada",
+        "Conductor y acompañante"
+      ],
+      [
+        "7",
+        "4H0898966",
+        "Kit de soporte de actuador",
+        "No publicada",
+        "Acompañante"
+      ],
+      [
+        "8",
+        "4H0898965",
+        "Kit de soporte de actuador",
+        "No publicada",
+        "Conductor"
+      ],
+      [
+        "9",
+        "4G0898001A",
+        "Kit de palanca",
+        "No publicada",
+        "Acompañante"
+      ],
+      [
+        "10",
+        "4G0898001",
+        "Kit de palanca",
+        "No publicada",
+        "Conductor"
+      ],
+      [
+        "11",
+        "4H0907543",
+        "Sensor de temperatura",
+        "No publicada",
+        "Superior"
+      ],
+      [
+        "12",
+        "4B0820539",
+        "Sensor de temperatura",
+        "No publicada",
+        "Inferior"
+      ],
+      [
+        "13",
+        "4H1816311",
+        "Conducto de aire",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4H0898037",
+        "Radiador de calefacción",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4H1898037",
+        "Conjunto de tuberías",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4H0898037A",
+        "Kit de retención de tuberías",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Climatización · ventilador de habitáculo",
+    "source": "https://www.audipartsgiant.com/oem-audi-blower_motor",
+    "publisher": "AudiPartsGiant · ficha Genuine Audi",
+    "checked": "2026-12-30",
+    "scope": "A6 quattro 2012–2018, incluido V6 gasolina. Confirmar revisión; cantidad de montaje no publicada",
+    "rows": [
+      [
+        "—",
+        "4H1820021C",
+        "Ventilador de habitáculo",
+        "No publicada",
+        "La ficha relaciona revisiones 4H1820021, A y B; no confundir con electroventilador del radiador"
+      ]
+    ]
+  },
+  {
+    "group": "Electricidad · soportes y conectores centrales",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_avant/2013/electrics/central_wiring_sets_page_2.html",
+    "publisher": "OEMWolf · A6 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Elementos de catálogo; revisar mazo, equipamiento y motor. Cantidades por fila; sin asignar circuitos ni posiciones de fusible",
+    "rows": [
+      [
+        "—",
+        "N90488005",
+        "Tuerca con arandela de terminal",
+        "1",
+        "M6"
+      ],
+      [
+        "—",
+        "4F0972575B",
+        "Carcasa de conector interior",
+        "1",
+        "17 pines; roja"
+      ],
+      [
+        "—",
+        "4H0937529",
+        "Soporte de relé doble",
+        "1",
+        "10 pines"
+      ],
+      [
+        "—",
+        "4G0937501",
+        "Portafusibles",
+        "1",
+        "17 posiciones"
+      ],
+      [
+        "—",
+        "4H0937527",
+        "Placa de relés",
+        "2",
+        "9 pines; negra"
+      ],
+      [
+        "—",
+        "443971989",
+        "Carcasa de conector de condensador",
+        "1",
+        "2 pines; natural"
+      ],
+      [
+        "—",
+        "4G0971871N",
+        "Guía de cables de caja de aguas",
+        "1",
+        "Desde año modelo 2012"
+      ]
+    ]
+  },
+  {
+    "group": "Electricidad · portafusibles LHD",
+    "source": "https://oemwolf.com/audi/local_market/audi_a6_s6_avant_quattro/2013/electrics/fuse_holder_relay_plate_and_relays_potential_distributor.html",
+    "publisher": "OEMWolf · A6 quattro 2013",
+    "checked": "2026-12-30",
+    "scope": "Sólo filas L0L, volante izquierdo; confirmar unidad. No se asignan fusibles a circuitos sin esquema eléctrico",
+    "rows": [
+      [
+        "—",
+        "8K0941824",
+        "Portafusibles",
+        "1",
+        "L0L; 12 pines"
+      ],
+      [
+        "—",
+        "8A0937530",
+        "Portafusibles",
+        "1",
+        "L0L; 2 pines"
+      ],
+      [
+        "—",
+        "N10251901",
+        "Fusible plano",
+        "1",
+        "L0L; 40 A, naranja"
+      ]
+    ]
+  },
+  {
+    "group": "Lavaparabrisas · bomba sedán y cuello de llenado",
+    "source": "https://oemwolf.com/audi/argentina/audi_a6_s6_avant_quattro/2013/electrics/windows_washer_systems.html",
+    "publisher": "OEMWolf · A6 quattro 2013, catálogo Argentina",
+    "checked": "2026-12-30",
+    "scope": "Sólo bomba sedán K8B y cuello L0L; se excluyen bombas y depósitos exclusivos de Avant. Posiciones no publicadas",
+    "rows": [
+      [
+        "—",
+        "1K5955651",
+        "Bomba de lavaparabrisas",
+        "1",
+        "PR K8B, sedán"
+      ],
+      [
+        "—",
+        "4G1955463",
+        "Cuello de llenado de lavaparabrisas",
+        "1",
+        "PR L0L; no es cuello del depósito de combustible"
+      ]
+    ]
+  },
+  {
+    "group": "Culata · variantes del banco 4–6",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/103/103025",
+    "publisher": "LLLParts · catálogo A6 quattro 4G",
+    "checked": "2026-12-30",
+    "scope": "CGWB / CGXB / CGWD. Alternativas sin árboles: usar también 06E109101BH y 06E109102BG. Selección por PR y fecha pendiente",
+    "rows": [
+      [
+        "1",
+        "06E103065L",
+        "Culata del banco 4–6",
+        "1",
+        "PR 7MG; desde 30-01-2012"
+      ],
+      [
+        "1",
+        "06E103065N",
+        "Culata del banco 4–6",
+        "1",
+        "PR 7GB; 30-01-2012 a 19-04-2013"
+      ],
+      [
+        "1",
+        "06E103065Q",
+        "Culata del banco 4–6",
+        "1",
+        "19-04-2013 a 21-03-2014"
+      ]
+    ]
   }
 ];
