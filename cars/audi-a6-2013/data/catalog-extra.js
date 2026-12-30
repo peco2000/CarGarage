@@ -596,7 +596,7 @@ export default [
       [
         "5",
         "057128063D",
-        "Unidad de control de mariposa",
+        "Control de mariposa",
         "1",
         ""
       ],
@@ -673,14 +673,14 @@ export default [
       [
         "23",
         "06E145621E",
-        "Intercambiador de aire de carga",
+        "Intercambiador de carga",
         "2",
-        "Comprobar número montado; requiere juntas y tornillos asociados"
+        "Verificar revisión; requiere juntas y tornillos asociados"
       ],
       [
         "23",
         "06E145621F",
-        "Intercambiador de aire de carga",
+        "Intercambiador de carga",
         "2",
         "Alternativa; comprobar número montado"
       ],
@@ -7996,6 +7996,946 @@ export default [
         "Brida doble",
         "1",
         "7×213/140 mm"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · estructura interior posterior y pilares C",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/inner-structure-quarter-panel",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; confirmar revisión. Subpiezas y conjuntos no se suman; sin instrucciones de reparación estructural",
+    "rows": [
+      [
+        "1",
+        "4G5809051",
+        "Panel interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5809052",
+        "Panel interior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5810613",
+        "Cierre posterior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5810614",
+        "Cierre posterior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5809507",
+        "Soporte izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5809868",
+        "Soporte derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5809737",
+        "Refuerzo pilar izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5809738",
+        "Refuerzo pilar derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G5809647",
+        "Aislante superior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "6",
+        "4G0809697",
+        "Aislante inferior exterior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "7",
+        "4G0809698",
+        "Aislante inferior interior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "8",
+        "4G5809289",
+        "Pilar superior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G5809290",
+        "Pilar superior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G5810569",
+        "Tabique izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G5810570",
+        "Tabique derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G5809493",
+        "Placa izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G5809494",
+        "Placa derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0809411A",
+        "Pasarruedas exterior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0809412A",
+        "Pasarruedas exterior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0809347",
+        "Cierre izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0809348",
+        "Cierre derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "N90654704",
+        "Pasador",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "14",
+        "4G0810363TA",
+        "Pasarruedas interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0810364TA",
+        "Pasarruedas interior derecho",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · largueros y alojamientos delanteros",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/structural-components-rails",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; confirmar revisión. Conjuntos y paneles no se suman. No describe corte o soldadura",
+    "rows": [
+      [
+        "1",
+        "4G0805115TB",
+        "Conjunto larguero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0805116TA",
+        "Conjunto larguero derecho",
+        "No publicada",
+        "Sustitución: 4G0805116TB"
+      ],
+      [
+        "1",
+        "4G0805116TB",
+        "Conjunto larguero derecho",
+        "No publicada",
+        "Sustituye 4G0805116TA"
+      ],
+      [
+        "2",
+        "4G0803103A",
+        "Larguero interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0803104A",
+        "Larguero interior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0805139",
+        "Torreta izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0805140",
+        "Torreta derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0803443TA",
+        "Apoyo torreta izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0803444TA",
+        "Apoyo torreta derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0805263TB",
+        "Extensión izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0805264TB",
+        "Extensión derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0805239A",
+        "Cierre izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0805240A",
+        "Cierre derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0805361A",
+        "Placa terminal izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0805362A",
+        "Placa terminal derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0805583",
+        "Tapa posterior izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0805584",
+        "Tapa posterior derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0805699",
+        "Tapa anterior izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0805700",
+        "Tapa anterior derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0810889",
+        "Aislante izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0810890",
+        "Aislante derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0802755TB",
+        "Panel inferior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0802756TB",
+        "Panel inferior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0803107TA",
+        "Placa posterior izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0803108TA",
+        "Placa posterior derecha",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · refuerzos y terminales de larguero",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6/body--structural-components-and-rails",
+    "publisher": "AudiUSAParts · A6 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Catálogo A6 2013 USA; comprobar variante quattro y revisión. Subpiezas de conjuntos, sin procedimiento estructural",
+    "rows": [
+      [
+        "16",
+        "4G0133045",
+        "Aislante izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4G0133046",
+        "Aislante derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G0802441A",
+        "Refuerzo superior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G0802442A",
+        "Refuerzo superior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0802127C",
+        "Placa conectora izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0802118C",
+        "Placa conectora derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G0805275D",
+        "Refuerzo izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G0805276D",
+        "Refuerzo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G0803351",
+        "Sección terminal izquierda",
+        "No publicada",
+        "Juego de reparación"
+      ],
+      [
+        "20",
+        "4G0803352",
+        "Sección terminal derecha",
+        "No publicada",
+        "Juego de reparación"
+      ],
+      [
+        "21",
+        "4G0805677A",
+        "Soporte terminal izquierdo",
+        "No publicada",
+        "Incluido en sección"
+      ],
+      [
+        "21",
+        "4G0805678A",
+        "Soporte terminal derecho",
+        "No publicada",
+        "Incluido en sección"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · paneles y refuerzos del pilar B",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6-quattro/body--center-pillar-and-rocker",
+    "publisher": "AudiUSAParts · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; confirmar revisión. Conjuntos y componentes internos no se suman",
+    "rows": [
+      [
+        "1",
+        "4G0810073J",
+        "Conjunto pilar izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0810074J",
+        "Conjunto pilar derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809227A",
+        "Refuerzo exterior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809228A",
+        "Refuerzo exterior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809609B",
+        "Refuerzo interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809610B",
+        "Refuerzo interior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "N90507608",
+        "Placa roscada",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "4",
+        "4G0809455",
+        "Refuerzo inferior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0809456",
+        "Refuerzo inferior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0809485A",
+        "Placa inferior izquierda",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · zócalos y paneles interiores laterales",
+    "source": "https://www.audiusaparts.com/v-2013-audi-a6-quattro--premium--3-0l-v6-gas/body--universal?assembly=2",
+    "publisher": "AudiUSAParts · A6 quattro 3.0 gasolina 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; verificar revisión. Paneles estructurales; no sumar conjuntos y subpiezas",
+    "rows": [
+      [
+        "5",
+        "4G0809486A",
+        "Placa inferior derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4B0809237B",
+        "Placa roscada del cierre",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809609B",
+        "Viga izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809610B",
+        "Viga derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0810199A",
+        "Pilar interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0810200A",
+        "Pilar interior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0810261",
+        "Aislante inferior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0810262",
+        "Aislante inferior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G5809847",
+        "Zócalo izquierdo con pilar",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G5809848",
+        "Zócalo derecho con pilar",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0803764B",
+        "Refuerzo interior derecho",
+        "No publicada",
+        "Posición alternativa a 12"
+      ],
+      [
+        "11",
+        "4G0809755A",
+        "Refuerzo zócalo izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0809756A",
+        "Refuerzo zócalo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0803763B",
+        "Refuerzo interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G0803764B",
+        "Refuerzo interior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0803775",
+        "Aislante izquierdo",
+        "No publicada",
+        "Delantero/trasero"
+      ],
+      [
+        "14",
+        "4G0803776",
+        "Aislante derecho",
+        "No publicada",
+        "Delantero/trasero"
+      ],
+      [
+        "15",
+        "4G0810619",
+        "Cierre delantero izquierdo",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · soporte frontal de radiador",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/body-hardware/radiator-support",
+    "publisher": "AudiPartsGiant · A6 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "A6 2013 USA; confirmar revisión, motor y variante quattro. Cantidades no publicadas",
+    "rows": [
+      [
+        "1",
+        "4G0805594C",
+        "Panel soporte del radiador",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N91202901",
+        "Tornillo del soporte",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "3",
+        "4G0805201",
+        "Aislante del soporte",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "4",
+        "N90629803",
+        "Tornillo del aislante",
+        "No publicada",
+        "Ambos lados"
+      ]
+    ]
+  },
+  {
+    "group": "Compresor · revisiones y componentes V6 USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/supercharger-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Gas V6 USA 2012–2015; confirmar revisión. Conjunto y componentes no se suman; no presupone sustitución de referencias europeas",
+    "rows": [
+      [
+        "1",
+        "06E145601BC",
+        "Compresor completo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "06E145603AF",
+        "Compresor",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "06E103239E",
+        "Espárrago del compresor",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "06E133382A",
+        "Adaptador del compresor",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "079129717D",
+        "Junta del compresor",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "06E145607A",
+        "Accionamiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "06E145218",
+        "Tapón de accionamiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "06E145635A",
+        "Resorte de accionamiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "038906051J",
+        "Sensor de presión anterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "03C906051F",
+        "Sensor de presión posterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "036906149D",
+        "Junta del sensor",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "06E133062H",
+        "Cuerpo de mariposa",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "06E145175J",
+        "Adaptador",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "06E145272C",
+        "Junta de adaptador",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "057128063G",
+        "Regulador",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "N90521604",
+        "Junta del regulador",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "06E145175A",
+        "Adaptador del regulador",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "06E145641B",
+        "Racor de entrada",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "06E198012A",
+        "Juego juntas del racor",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "06E145621S",
+        "Intercambiador de carga",
+        "No publicada",
+        ""
+      ],
+      [
+        "22",
+        "06E145723E",
+        "Junta de intercambiador",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "23",
+        "06E145723A",
+        "Junta de intercambiador",
+        "No publicada",
+        "Ambos lados"
+      ]
+    ]
+  },
+  {
+    "group": "Motor · sensores de aceite y admisión USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/maintenance-lubrication/filters",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Gas V6 USA 2012–2015; variantes por revisión. Posiciones pertenecen a sus respectivos esquemas",
+    "rows": [
+      [
+        "1",
+        "4G0133836AB",
+        "Caja de filtro de aire",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N91005902",
+        "Tornillo amortiguador torsional",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "06E129615M",
+        "Manguito de admisión",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "03C907660S",
+        "Sensor de nivel de aceite",
+        "No publicada",
+        "Sustitución: 03C907660AB"
+      ],
+      [
+        "11",
+        "03C907660AB",
+        "Sensor de nivel de aceite",
+        "No publicada",
+        "Sustituye 03C907660S"
+      ],
+      [
+        "12",
+        "038103196B",
+        "Junta del sensor de aceite",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "06E103483Q",
+        "Junta tapa izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "06E103484P",
+        "Junta tapa derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "4G0201317B",
+        "Filtro de combustible",
+        "No publicada",
+        "Posición no publicada"
       ]
     ]
   }
