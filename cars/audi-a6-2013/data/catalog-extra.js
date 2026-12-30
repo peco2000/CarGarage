@@ -7100,5 +7100,903 @@ export default [
         ""
       ]
     ]
+  },
+  {
+    "group": "Carrocería · aletas traseras y boca de combustible",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/quarter-panel-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; verificar revisión. I/D: izquierda/derecha. Conjuntos y subpiezas no se suman",
+    "rows": [
+      [
+        "1",
+        "4G5809837",
+        "Aleta trasera izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5809838",
+        "Aleta trasera derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5809833",
+        "Conjunto lateral izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G5809834",
+        "Conjunto lateral derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5810651B",
+        "Canal izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5810652B",
+        "Canal derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5810415",
+        "Alojamiento piloto izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5810416",
+        "Alojamiento piloto derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0810171A",
+        "Pasarruedas trasero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0810172A",
+        "Pasarruedas trasero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "N91057001",
+        "Tornillo pasarruedas",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4F0825429A",
+        "Casquillo pasarruedas",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "N90959101",
+        "Tuerca pasarruedas",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G0809907GRU",
+        "Tapa combustible imprimada",
+        "No publicada",
+        "Sustitución publicada: 4G0809907ROH"
+      ],
+      [
+        "9",
+        "4G0809907ROH",
+        "Tapa combustible",
+        "No publicada",
+        "Sustituye 4G0809907GRU; confirmar acabado"
+      ],
+      [
+        "10",
+        "4G0809906C",
+        "Cazoleta combustible",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0809937",
+        "Manguera drenaje",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "8V0862153B",
+        "Actuador combustible",
+        "No publicada",
+        "Sustitución publicada: 8V0862153C"
+      ],
+      [
+        "12",
+        "8V0862153C",
+        "Actuador combustible",
+        "No publicada",
+        "Sustituye 8V0862153B"
+      ],
+      [
+        "13",
+        "4G5819161A",
+        "Válvula ventilación carrocería",
+        "No publicada",
+        "Ambos lados"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · pilar A y refuerzos delanteros",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/hinge-pillar",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA LHD; revisar variante. Paneles estructurales; sin procedimiento de reparación",
+    "rows": [
+      [
+        "1",
+        "4G0809055A",
+        "Refuerzo pilar izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0809056A",
+        "Refuerzo pilar derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809111A",
+        "Refuerzo superior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0809112A",
+        "Refuerzo superior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0805143",
+        "Riostra diagonal izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0805144",
+        "Riostra diagonal derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0810715",
+        "Aislante inferior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0810716",
+        "Aislante inferior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0810179",
+        "Pilar interior izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0810180",
+        "Pilar interior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0810375E",
+        "Deflector izquierdo",
+        "No publicada",
+        "Variante «With S Pillar»; confirmar, sin asignar a S-line"
+      ],
+      [
+        "6",
+        "4G0810376E",
+        "Deflector derecho",
+        "No publicada",
+        "Variante «With S Pillar»; confirmar, sin asignar a S-line"
+      ],
+      [
+        "7",
+        "4G5809201",
+        "Conjunto pilar izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G5809202",
+        "Conjunto pilar derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0810283B",
+        "Pilar exterior izquierdo",
+        "No publicada",
+        "Sin conjunto"
+      ],
+      [
+        "8",
+        "4G0810284B",
+        "Pilar exterior derecho",
+        "No publicada",
+        "Sin conjunto"
+      ],
+      [
+        "9",
+        "8T0803536",
+        "Placa de montaje",
+        "No publicada",
+        "Ambos lados"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · panel y refuerzos de techo",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/roof-components",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; confirmar techo y revisión. No describe corte, soldadura ni manipulación de airbags",
+    "rows": [
+      [
+        "1",
+        "4G5817017A",
+        "Panel de techo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0817995A",
+        "Travesaño de parabrisas",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G5817961",
+        "Travesaño posterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5810825A",
+        "Refuerzo delantero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5810826A",
+        "Refuerzo delantero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G5810827A",
+        "Refuerzo trasero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G5810828A",
+        "Refuerzo trasero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G5880667B",
+        "Absorbedor delantero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G5880668B",
+        "Absorbedor delantero derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G5880667A",
+        "Absorbedor central izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G5880668A",
+        "Absorbedor central derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G5880673",
+        "Absorbedor trasero izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G5880674",
+        "Absorbedor trasero derecho",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · techo corredizo, drenajes y mando",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/sunroof",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Con techo corredizo; PR, color y revisión sin confirmar. Marco omitido: fecha contradictoria entre catálogos",
+    "rows": [
+      [
+        "1",
+        "4G5877071",
+        "Cristal corredizo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4F0877665",
+        "Tope",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "3",
+        "8K5877297A",
+        "Burlete",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "8D9877781A01C",
+        "Fuelle izquierdo negro",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "8D9877782A01C",
+        "Fuelle derecho negro",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G8877255AHF6",
+        "Cortina plateada",
+        "No publicada",
+        "Alternativa de color"
+      ],
+      [
+        "5",
+        "4G8877255AJJ3",
+        "Cortina beige",
+        "No publicada",
+        "Alternativa de color"
+      ],
+      [
+        "5",
+        "4G8877255AJY1",
+        "Cortina negra",
+        "No publicada",
+        "Alternativa de color"
+      ],
+      [
+        "6",
+        "8T8898924A",
+        "Conjunto guía",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "N91079901",
+        "Tornillo de marco",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "N90436904",
+        "Tuerca de marco",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G8898925",
+        "Moldura de abertura",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G5877651",
+        "Deflector de aire",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "8T8877695",
+        "Resorte de deflector",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "13",
+        "8T8898644",
+        "Juego anclajes deflector",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G8959591A",
+        "Motor corredizo",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "8D9877721",
+        "Tornillo del motor",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4G5877201A",
+        "Drenaje delantero",
+        "No publicada",
+        "Ambos lados; hasta 18-05-2014"
+      ],
+      [
+        "17",
+        "4G5877203B",
+        "Drenaje trasero",
+        "No publicada",
+        "Ambos lados; hasta 18-05-2014"
+      ],
+      [
+        "20",
+        "4B0875699",
+        "Manivela",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "4G09596136PS",
+        "Interruptor",
+        "No publicada",
+        "Posición no publicada"
+      ]
+    ]
+  },
+  {
+    "group": "Motor · bielas, cojinetes y variantes de culata USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/engine",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "V6 3.0 USA; confirmar revisión. Cojinetes alternativos por color y posición; no sumar ni seleccionar sin medición",
+    "rows": [
+      [
+        "2",
+        "06E103791B",
+        "Culata banco 4–6",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "06E103792B",
+        "Culata banco 1–3",
+        "No publicada",
+        ""
+      ],
+      [
+        "29",
+        "06E198401J",
+        "Bielas",
+        "No publicada",
+        ""
+      ],
+      [
+        "30",
+        "06E105701RGLB",
+        "Cojinete biela superior",
+        "No publicada",
+        "Amarillo"
+      ],
+      [
+        "30",
+        "06E105701SBLA",
+        "Cojinete biela inferior",
+        "No publicada",
+        "Azul"
+      ],
+      [
+        "30",
+        "06E105701SGLB",
+        "Cojinete biela inferior",
+        "No publicada",
+        "Amarillo"
+      ],
+      [
+        "30",
+        "06E105701SROT",
+        "Cojinete biela inferior",
+        "No publicada",
+        "Rojo"
+      ],
+      [
+        "30",
+        "07L105701DBLA",
+        "Cojinete biela superior",
+        "No publicada",
+        "Azul"
+      ],
+      [
+        "30",
+        "07L105701DROT",
+        "Cojinete biela superior",
+        "No publicada",
+        "Rojo"
+      ],
+      [
+        "31",
+        "06E103171CG",
+        "Brida posterior con retén",
+        "No publicada",
+        ""
+      ],
+      [
+        "32",
+        "06E105561ACBLA",
+        "Cojinete bancada superior",
+        "No publicada",
+        "Azul"
+      ],
+      [
+        "32",
+        "06E105561ACGLB",
+        "Cojinete bancada superior",
+        "No publicada",
+        "Amarillo"
+      ],
+      [
+        "32",
+        "06E105561ACROT",
+        "Cojinete bancada superior",
+        "No publicada",
+        "Rojo"
+      ],
+      [
+        "32",
+        "06E105561ACSWA",
+        "Cojinete bancada superior",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "32",
+        "06E105591ACBLA",
+        "Cojinete bancada inferior",
+        "No publicada",
+        "Azul"
+      ],
+      [
+        "32",
+        "06E105591ACGLB",
+        "Cojinete bancada inferior",
+        "No publicada",
+        "Amarillo"
+      ],
+      [
+        "32",
+        "06E105591ACROT",
+        "Cojinete bancada inferior",
+        "No publicada",
+        "Rojo"
+      ],
+      [
+        "32",
+        "06E105591ACSWA",
+        "Cojinete bancada inferior",
+        "No publicada",
+        "Negro"
+      ]
+    ]
+  },
+  {
+    "group": "Lubricación · filtro y enfriador V6, revisiones USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/maintenance-lubrication/filters",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Esquema Gas V6 2012–2015 USA; revisiones de servicio pendientes, sin asumir equivalencia con referencias europeas",
+    "rows": [
+      [
+        "20",
+        "06E115405K",
+        "Soporte del filtro",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "06E115446",
+        "Junta del soporte",
+        "No publicada",
+        ""
+      ],
+      [
+        "22",
+        "06E115562C",
+        "Filtro de aceite",
+        "No publicada",
+        ""
+      ],
+      [
+        "23",
+        "06D115475",
+        "Anillo de sellado",
+        "No publicada",
+        ""
+      ],
+      [
+        "24",
+        "06E115433C",
+        "Tapa del filtro",
+        "No publicada",
+        "Sustitución publicada: 06E115433F"
+      ],
+      [
+        "24",
+        "06E115433F",
+        "Tapa del filtro",
+        "No publicada",
+        "Sustituye 06E115433C"
+      ],
+      [
+        "25",
+        "N91046501",
+        "Junta de tapa",
+        "No publicada",
+        ""
+      ],
+      [
+        "26",
+        "06E117021L",
+        "Enfriador de aceite",
+        "No publicada",
+        ""
+      ],
+      [
+        "27",
+        "06E117070J",
+        "Junta de enfriador",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · ventilación de combustible y sondas USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/vapor-canister",
+    "publisher": "AudiPartsGiant · A6 quattro 2013, catálogo USA",
+    "checked": "2026-12-30",
+    "scope": "Gas V6 USA 2012–2015; verificar emisiones y revisión. No incluye elementos del esquema 2.0",
+    "rows": [
+      [
+        "16",
+        "4G0201997BD",
+        "Manguera de vapores",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G0201991J",
+        "Conducto de ventilación derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0201992C",
+        "Conducto de ventilación izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "06E906265AJ",
+        "Sonda lambda anterior",
+        "No publicada",
+        "Ambos lados"
+      ],
+      [
+        "20",
+        "06E906265AA",
+        "Sonda lambda posterior",
+        "No publicada",
+        "Ambos lados"
+      ]
+    ]
+  },
+  {
+    "group": "Refrigeración · retorno V6 y fijaciones",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/121/121041",
+    "publisher": "LLLParts · catálogo A6 quattro 4G",
+    "checked": "2026-12-30",
+    "scope": "V6 gasolina 3.0; revisar motor y revisión. Cantidades de la ilustración, sin confirmar montaje en la unidad",
+    "rows": [
+      [
+        "1",
+        "06E121083A",
+        "Tubo superior",
+        "1",
+        ""
+      ],
+      [
+        "2",
+        "06E121119D",
+        "Junta del tubo",
+        "4",
+        "Sólo para 06E121083A"
+      ],
+      [
+        "3",
+        "N10637301",
+        "Tornillo ovalado",
+        "6",
+        "M5×20"
+      ],
+      [
+        "4",
+        "06E121545",
+        "Manguera",
+        "1",
+        ""
+      ],
+      [
+        "5",
+        "06E121546",
+        "Manguera",
+        "1",
+        ""
+      ],
+      [
+        "6",
+        "06E121083F",
+        "Tubo delantero",
+        "1",
+        "Alimentación/retorno"
+      ],
+      [
+        "7",
+        "N10405604",
+        "Tornillo superior",
+        "1",
+        "M6×14"
+      ],
+      [
+        "8",
+        "N10196103",
+        "Tornillo inferior",
+        "1",
+        "M6×18"
+      ],
+      [
+        "9",
+        "06E121660",
+        "Soporte delantero",
+        "1",
+        ""
+      ],
+      [
+        "10",
+        "N91026802",
+        "Tornillo multipunta",
+        "1",
+        "M8×20"
+      ],
+      [
+        "11",
+        "4G0145923C",
+        "Manguera derecha",
+        "1",
+        ""
+      ],
+      [
+        "12",
+        "6E0971842B",
+        "Grapa",
+        "1",
+        ""
+      ],
+      [
+        "13",
+        "4G0145926C",
+        "Manguera izquierda",
+        "1",
+        ""
+      ],
+      [
+        "14",
+        "N10519301",
+        "Anillo separador",
+        "1",
+        "25×35×20"
+      ],
+      [
+        "15",
+        "4A0820199",
+        "Brida doble",
+        "1",
+        "7×213/140 mm"
+      ]
+    ]
   }
 ];
