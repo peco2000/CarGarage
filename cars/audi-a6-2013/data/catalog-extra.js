@@ -13053,5 +13053,229 @@ export default [
         ""
       ]
     ]
+  },
+  {
+    "group": "Motor · manguera de combustible CGW",
+    "source": "https://wolfautoparts.com/parts/fuel-line-hose-06e127513f-ps63903/",
+    "publisher": "Wolf Auto Parts · referencia de pieza y aplicación",
+    "checked": "2026-12-30",
+    "scope": "A6 quattro sedán 2013; CGWB/CGWD/CGXB/CTUA. Confirmar motor completo y revisión.",
+    "rows": [
+      [
+        "—",
+        "06E127513F",
+        "Manguera de combustible",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · apoyos y fijaciones del radiador",
+    "source": "https://www.audiusaparts.com/v-2013-audi-a6-quattro--premium--2-0l-l4-gas/body--radiator-support",
+    "publisher": "AudiUSAParts · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Tabla compartida; filas de apoyo, confirmar revisión del conjunto V6. Cantidades no publicadas.",
+    "rows": [
+      [
+        "3",
+        "4H0121276",
+        "Aislante inferior central",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "N10442003",
+        "Tornillo inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "WHT001506A",
+        "Perno superior",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · deflector inferior delantero V6",
+    "source": "https://audi.oempartsonline.com/v/2013/audi/a6-quattro/belts-and-cooling--radiators-coolers-and-related-components?assembly=4",
+    "publisher": "OEM Parts Online · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Deflector 3.0; pin de servicio sustituye 8K0805121. Comprobar fecha y revisión.",
+    "rows": [
+      [
+        "1",
+        "4G0863821F",
+        "Deflector delantero",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8W0805121",
+        "Pasador guía",
+        "No publicada",
+        "Sustituye 8K0805121"
+      ],
+      [
+        "3",
+        "N91195101",
+        "Tornillo guía",
+        "No publicada",
+        "Hasta 22-10-2012"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · luneta y moldura del sedán",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/glass-hardware-back-glass",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; verificar cristal y homologación. Cantidades de montaje no publicadas.",
+    "rows": [
+      [
+        "1",
+        "4G5845501NVB",
+        "Luneta",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8A5845515",
+        "Asiento de cristal",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8D0845237",
+        "Separador de cristal",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5853305",
+        "Moldura de luneta",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · interfaces de ECU y placa de relés",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/electrics/central_wiring_sets_page_2.html",
+    "publisher": "OEMwolf · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Plataforma 4G; confirmar ECU y mazo antes de asignar conectores. Placa L0L. Sin posiciones publicadas.",
+    "rows": [
+      [
+        "—",
+        "3C0906385",
+        "Carcasa de conector ECU",
+        "1",
+        "94 contactos"
+      ],
+      [
+        "—",
+        "3C0906379",
+        "Carcasa de conector ECU",
+        "1",
+        "60 contactos"
+      ],
+      [
+        "—",
+        "4G1937503",
+        "Placa de relés",
+        "1",
+        "Conducción izquierda"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · conexiones y sujeciones eléctricas de puerta",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/electrics/central_wiring_sets_page_20.html",
+    "publisher": "OEMwolf · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; cierre asistido GZ2 y avisador de carril 7Y4 opcionales sin confirmar. Sin posiciones publicadas.",
+    "rows": [
+      [
+        "—",
+        "4G5971030EC",
+        "Mazo de puerta",
+        "1",
+        "KA4; desde 28-05-2012"
+      ],
+      [
+        "—",
+        "4G5971030FM",
+        "Mazo de puerta",
+        "1",
+        "9VD; desde 28-05-2012"
+      ],
+      [
+        "—",
+        "4H0973702",
+        "Conector de luz periférica",
+        "1",
+        "GZ2; dos contactos beige"
+      ],
+      [
+        "—",
+        "6Q0971848P",
+        "Soporte de cable",
+        "No publicada",
+        "GZ2"
+      ],
+      [
+        "—",
+        "8P4971843",
+        "Soporte de cable con sello",
+        "No publicada",
+        "GZ2"
+      ],
+      [
+        "—",
+        "N0209022",
+        "Brida de cable",
+        "No publicada",
+        "GZ2; 3,6×246"
+      ],
+      [
+        "—",
+        "4G5971035AJ",
+        "Mazo de puerta",
+        "1",
+        "7Y4; desde 30-05-2011"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · aislantes de travesaño y selector",
+    "source": "https://oemwolf.com/audi/local_market/audi_a6_s6_avant_quattro/2013/body/floor_mat_sound_absorber_center_console_page_7.html",
+    "publisher": "OEMwolf · catálogo 4G 2013",
+    "checked": "2026-12-30",
+    "scope": "Sólo filas L0L, conducción izquierda; confirmar forma y revisión. Sin posiciones publicadas.",
+    "rows": [
+      [
+        "—",
+        "4G1867640",
+        "Absorbente superior de travesaño",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G1863807",
+        "Aislante de selector",
+        "1",
+        ""
+      ]
+    ]
   }
 ];
