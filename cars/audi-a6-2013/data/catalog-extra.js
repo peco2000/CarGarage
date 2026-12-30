@@ -8938,5 +8938,4120 @@ export default [
         "Posición no publicada"
       ]
     ]
+  },
+  {
+    "group": "Carrocería · molduras exteriores delanteras",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/exterior-trim-front-door",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; comprobar acabado y revisión.",
+    "rows": [
+      [
+        "1",
+        "4G08532832ZZ",
+        "Moldura izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G08532842ZZ",
+        "Moldura der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0837901A5FQ",
+        "Aplique izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0837902A5FQ",
+        "Aplique der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "WHT002250",
+        "Tornillo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4H0837199",
+        "Tuerca de retención",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · molduras de techo",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/exterior-trim-roof",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; verificar fecha.",
+    "rows": [
+      [
+        "1",
+        "4G5853703F2ZZ",
+        "Moldura izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5853704F2ZZ",
+        "Moldura der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8K0853585C",
+        "Clip",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8K0853929B",
+        "Retén",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "N91019701",
+        "Remache",
+        "No publicada",
+        "Hasta 01/2013"
+      ],
+      [
+        "4",
+        "N91201401",
+        "Remache",
+        "No publicada",
+        "Desde 02/2013"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · remates exteriores de zócalos",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/exterior-trim-pillars",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; verificar equipamiento y acabado.",
+    "rows": [
+      [
+        "3",
+        "4G0898909A",
+        "Cinta adhesiva",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0853445GRU",
+        "Tapa izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0853446GRU",
+        "Tapa der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0853921B",
+        "Soporte delantero izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0853922B",
+        "Soporte delantero der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0854729",
+        "Remate izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0854730",
+        "Remate der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G8854863A",
+        "Aislante",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · tapizados de pilares A y B",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/interior-exterior-trim/interior-trim-pillars",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; colores y Comfort AC alternativos, sin asignar.",
+    "rows": [
+      [
+        "1",
+        "4G0867233HF6",
+        "Pilar A izq.",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "1",
+        "4G0867233JJ3",
+        "Pilar A izq.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "1",
+        "4G0867233JY1",
+        "Pilar A izq.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "1",
+        "4G0867234HF6",
+        "Pilar A der.",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "1",
+        "4G0867234JJ3",
+        "Pilar A der.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "1",
+        "4G0867234JY1",
+        "Pilar A der.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "2",
+        "4G0867276",
+        "Retén",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8Z0867276",
+        "Clip",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0868204A4PK",
+        "Cubierta der.",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "9",
+        "8X0867276A",
+        "Clip de cubierta",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0867243AJY1",
+        "Pilar B izq.",
+        "No publicada",
+        "Negro; Comfort AC"
+      ],
+      [
+        "10",
+        "4G0867244AJY1",
+        "Pilar B der.",
+        "No publicada",
+        "Negro; Comfort AC"
+      ],
+      [
+        "10",
+        "4G0867243JY1",
+        "Pilar B izq.",
+        "No publicada",
+        "Negro; sin Comfort AC"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · revestimientos laterales inferiores",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/interior-trim-pillars",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; colores alternativos sin asignar.",
+    "rows": [
+      [
+        "5",
+        "4G18672714PK",
+        "Panel inferior izq.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "5",
+        "4G18672724PK",
+        "Panel inferior der.",
+        "No publicada",
+        "Negro"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · tapizado posterior y pilares C",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/interior-trim-quarter-panels",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; colores alternativos. Beige desde 14-11-2011.",
+    "rows": [
+      [
+        "1",
+        "4G5867287ASZI",
+        "Contorno de cristal izq.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "1",
+        "4G5867287AYI",
+        "Contorno de cristal izq.",
+        "No publicada",
+        "Plata/gris"
+      ],
+      [
+        "1",
+        "4G5867287BAI",
+        "Contorno de cristal izq.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "1",
+        "4G5867287IMS",
+        "Contorno de cristal izq.",
+        "No publicada",
+        "Negro/plata"
+      ],
+      [
+        "1",
+        "4G5867288ASZI",
+        "Contorno de cristal der.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "1",
+        "4G5867288AYI",
+        "Contorno de cristal der.",
+        "No publicada",
+        "Plata/gris"
+      ],
+      [
+        "1",
+        "4G5867288BAI",
+        "Contorno de cristal der.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "1",
+        "4G5867288IMS",
+        "Contorno de cristal der.",
+        "No publicada",
+        "Negro/plata"
+      ],
+      [
+        "2",
+        "4A0867276A",
+        "Clip",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "N91141501",
+        "Remache",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5867245AJY1",
+        "Pilar C izq.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "4",
+        "4G5867246AJY1",
+        "Pilar C der.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "5",
+        "N90251602",
+        "Retén",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "8L4867276",
+        "Clip superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G5867245AHF6",
+        "Pilar C izq.",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "4",
+        "4G5867245AJJ3",
+        "Pilar C izq.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "4",
+        "4G5867246AHF6",
+        "Pilar C der.",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "4",
+        "4G5867246AJJ3",
+        "Pilar C der.",
+        "No publicada",
+        "Beige"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · revestimiento de tapa de baúl",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/interior-trim-trunk",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; comprobar revisión.",
+    "rows": [
+      [
+        "1",
+        "4G5867975B36R",
+        "Revestimiento interior",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4B0867276A",
+        "Clip",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "N90707203",
+        "Tornillo de revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4F5863559",
+        "Tapón",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4F5867969B",
+        "Asidero",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "N10507201",
+        "Tornillo de asidero",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · guarnecidos de puertas delanteras",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/interior-trim-front-door",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; acabados y asistencia opcionales sin asignar.",
+    "rows": [
+      [
+        "2",
+        "7L6868243",
+        "Clip",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4H0867260",
+        "Retén",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "N91180901",
+        "Tornillo",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G8860385",
+        "Tope",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0863979B",
+        "Absorbente acústico",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G08676094PK",
+        "Moldura interior izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G08676104PK",
+        "Moldura interior der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0867367D",
+        "Junta delantera izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0867368D",
+        "Junta delantera der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G08575054PK",
+        "Tapa izq.",
+        "No publicada",
+        "Sin asistencia lateral"
+      ],
+      [
+        "9",
+        "4G0857505A4PK",
+        "Tapa izq.",
+        "No publicada",
+        "Con asistencia lateral"
+      ],
+      [
+        "9",
+        "4G08575064PK",
+        "Tapa der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0867409AR66",
+        "Inserto izq.",
+        "No publicada",
+        "Metal flexible"
+      ],
+      [
+        "11",
+        "4G086717324A",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "11",
+        "4G086717424A",
+        "Apoyabrazos der.",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "12",
+        "4G18671716PS",
+        "Marco de mando izq.",
+        "No publicada",
+        "Sin plegado; negro"
+      ],
+      [
+        "12",
+        "4G1867171A6PS",
+        "Marco de mando izq.",
+        "No publicada",
+        "Con plegado; negro"
+      ],
+      [
+        "11",
+        "4G0867173EH2",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Gris"
+      ],
+      [
+        "11",
+        "4G0867173EM4",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "11",
+        "4G0867173HW3",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Marrón"
+      ],
+      [
+        "11",
+        "4G0867174EH2",
+        "Apoyabrazos der.",
+        "No publicada",
+        "Gris"
+      ],
+      [
+        "11",
+        "4G0867174EM4",
+        "Apoyabrazos der.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "11",
+        "4G0867174HW3",
+        "Apoyabrazos der.",
+        "No publicada",
+        "Marrón"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · guarnecidos de puertas traseras",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/interior-trim-rear-door",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; audio y acabado pendientes de identificar.",
+    "rows": [
+      [
+        "11",
+        "4G0035436DS5",
+        "Rejilla derecha",
+        "No publicada",
+        "Audio estándar; beige"
+      ],
+      [
+        "11",
+        "4G0035436DT4",
+        "Rejilla derecha",
+        "No publicada",
+        "Audio estándar; gris"
+      ],
+      [
+        "12",
+        "4G086737324A",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Sin cuero; negro"
+      ],
+      [
+        "12",
+        "4G0867373A25D",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Cuero; negro"
+      ],
+      [
+        "12",
+        "4G0867373ABC3",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Cuero; gris"
+      ],
+      [
+        "12",
+        "4G0867373ABJ6",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Cuero; marrón"
+      ],
+      [
+        "12",
+        "4G0867373ABK4",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Cuero; beige"
+      ],
+      [
+        "12",
+        "4G0867373AEX7",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Cuero; plata"
+      ],
+      [
+        "12",
+        "4G0867373EH2",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Sin cuero; gris"
+      ],
+      [
+        "12",
+        "4G0867373EM4",
+        "Apoyabrazos izq.",
+        "No publicada",
+        "Sin cuero; beige"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · espejos exteriores y cristales",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/mirrors",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; cámara, plegado y oscurecimiento sin identificar. Conjuntos sin cámara desde 07-11-2011.",
+    "rows": [
+      [
+        "1",
+        "4G1857409AQ01C",
+        "Espejo izq.",
+        "No publicada",
+        "Sin cámara ni plegado"
+      ],
+      [
+        "1",
+        "4G1857409BE01C",
+        "Espejo izq.",
+        "No publicada",
+        "Sin cámara; plegable"
+      ],
+      [
+        "1",
+        "4G1857409BG01C",
+        "Espejo izq.",
+        "No publicada",
+        "Cámara; no plegable"
+      ],
+      [
+        "1",
+        "4G1857409BL01C",
+        "Espejo izq.",
+        "No publicada",
+        "Cámara; plegable"
+      ],
+      [
+        "1",
+        "4G1857410AQ01C",
+        "Espejo der.",
+        "No publicada",
+        "Sin cámara ni plegado"
+      ],
+      [
+        "1",
+        "4G1857410BB01C",
+        "Espejo der.",
+        "No publicada",
+        "Sin cámara; plegable"
+      ],
+      [
+        "1",
+        "4G1857410BD01C",
+        "Espejo der.",
+        "No publicada",
+        "Cámara; no plegable"
+      ],
+      [
+        "1",
+        "4G1857410BH01C",
+        "Espejo der.",
+        "No publicada",
+        "Cámara; plegable"
+      ],
+      [
+        "2",
+        "N91096703",
+        "Tornillo",
+        "No publicada",
+        "M6×16"
+      ],
+      [
+        "2",
+        "N91177601",
+        "Tornillo",
+        "No publicada",
+        "M6×45"
+      ],
+      [
+        "6",
+        "4G0867129A",
+        "Aislante izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0867130A",
+        "Aislante der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0857535",
+        "Cristal izq.",
+        "No publicada",
+        "Sin oscurecimiento"
+      ],
+      [
+        "7",
+        "4G0857535C",
+        "Cristal izq.",
+        "No publicada",
+        "Con oscurecimiento"
+      ],
+      [
+        "7",
+        "4G0857536F",
+        "Cristal der.",
+        "No publicada",
+        "Sin oscurecimiento"
+      ],
+      [
+        "7",
+        "4G0857536G",
+        "Cristal der.",
+        "No publicada",
+        "Con oscurecimiento"
+      ],
+      [
+        "4",
+        "8T0959577",
+        "Motor izq.",
+        "No publicada",
+        "Sin plegado"
+      ],
+      [
+        "4",
+        "8T0959577A",
+        "Motor izq.",
+        "No publicada",
+        "Con plegado"
+      ],
+      [
+        "4",
+        "8T0959578",
+        "Motor der.",
+        "No publicada",
+        "Sin plegado"
+      ],
+      [
+        "4",
+        "8T0959578A",
+        "Motor der.",
+        "No publicada",
+        "Con plegado"
+      ],
+      [
+        "5",
+        "7P6980551C",
+        "Cámara lateral",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G1949145",
+        "Indicador izquierdo",
+        "No publicada",
+        "Asistencia lateral"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · bandeja y remates interiores de baúl",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/interior-exterior-trim/interior-trim-rear-body",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; persiana y audio opcionales sin confirmar.",
+    "rows": [
+      [
+        "1",
+        "4G5863471C4PK",
+        "Umbral de baúl",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G5863411EHP3",
+        "Bandeja negra",
+        "No publicada",
+        "Sin persiana"
+      ],
+      [
+        "14",
+        "4B0863907A01C",
+        "Retén de revestimiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G5863470",
+        "Soporte",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4G5863992D36R",
+        "Compartimiento der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G58617104PK",
+        "Red derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G5863991B36R",
+        "Tapa izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4L0867467A4PK",
+        "Pomo",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4L08679534PK",
+        "Marco",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "4L08637839B9",
+        "Arandela",
+        "No publicada",
+        ""
+      ],
+      [
+        "22",
+        "4L08674689B9",
+        "Placa de cierre",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · cinturones y anclajes",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/seat-belt-body",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; variantes de cinturón negras. Equipamiento pendiente; sólo identificación, sin procedimiento.",
+    "rows": [
+      [
+        "1",
+        "4G0857805CV04",
+        "Cinturón trasero exterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G8857705HV04",
+        "Cinturón delantero izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G8857706GV04",
+        "Cinturón delantero der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "443857847B4PK",
+        "Botón",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "WHT003233",
+        "Tornillo trasero inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G0857817",
+        "Guía delantera",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "803019813",
+        "Sello",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "N98926102",
+        "Tornillo delantero inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "N98924301",
+        "Tornillo delantero superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G8857791A6PS",
+        "Guía izq.",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "6",
+        "4G8857792A6PS",
+        "Guía der.",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "6",
+        "N90905902",
+        "Tornillo de anclaje",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0857807CV04",
+        "Cinturón trasero central",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "811807577C",
+        "Tuerca",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "8T8857833",
+        "Regulador de altura",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "WHT003307",
+        "Tornillo del regulador",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4H0857755A9B9",
+        "Hebilla delantera",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4F5857761A4PK",
+        "Guía central negra",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "8K08577634PK",
+        "Tapa central negra",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G88577399B9",
+        "Extremo trasero der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G08577399B9",
+        "Extremo trasero izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "N98991001",
+        "Tuerca de extremo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0857805CDBG",
+        "Cinturón trasero exterior",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "1",
+        "4G0857805CGID",
+        "Cinturón trasero exterior",
+        "No publicada",
+        "Gris"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · airbags y sensores",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/air-bag-components",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; variantes sin asignar. Sólo referencias; no es una guía de intervención.",
+    "rows": [
+      [
+        "1",
+        "4G8880204D",
+        "Airbag acompañante",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0880201AA6PS",
+        "Airbag conductor",
+        "No publicada",
+        "Cuatro radios; negro"
+      ],
+      [
+        "2",
+        "4G0880201AB6PS",
+        "Airbag conductor",
+        "No publicada",
+        "Tres radios; negro"
+      ],
+      [
+        "3",
+        "4G0971589A",
+        "Cableado",
+        "No publicada",
+        "Cuatro radios"
+      ],
+      [
+        "3",
+        "4G0971589B",
+        "Cableado",
+        "No publicada",
+        "Tres radios"
+      ],
+      [
+        "4",
+        "4H0953568H",
+        "Contacto espiral",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0959655A",
+        "Módulo de airbag",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4H0959651A",
+        "Sensor de impacto frontal",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4H0955557A",
+        "Sensor lateral delantero",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4H0959643",
+        "Sensor lateral trasero",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G5880741F",
+        "Cortina izq.",
+        "No publicada",
+        "Hasta 25-05-2014"
+      ],
+      [
+        "9",
+        "4G5880742F",
+        "Cortina der.",
+        "No publicada",
+        "Hasta 25-05-2014"
+      ],
+      [
+        "10",
+        "4G5880241B",
+        "Airbag asiento izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G5880242B",
+        "Airbag asiento der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G8880441C",
+        "Airbag trasero izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G8880442C",
+        "Airbag trasero der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G8880842A",
+        "Airbag rodilla acompañante",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G8880841A",
+        "Airbag rodilla conductor",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G1880918",
+        "Soporte derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G1857219",
+        "Soporte izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4G0864441",
+        "Tapa inferior derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G18803016PS",
+        "Tapa inferior izq.",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "2",
+        "4G0880201AAAZ3",
+        "Airbag conductor",
+        "No publicada",
+        "Cuatro radios; gris"
+      ],
+      [
+        "2",
+        "4G0880201ABAZ3",
+        "Airbag conductor",
+        "No publicada",
+        "Tres radios; gris"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · guías y motores de asientos",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/tracks-components",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; confirmar tipo de asiento y mandos.",
+    "rows": [
+      [
+        "1",
+        "8K0881183A",
+        "Guía izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "8K0881184A",
+        "Guía der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8K0959761",
+        "Motor inclinación izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8K0959762",
+        "Motor inclinación der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8K0959111",
+        "Motor altura izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8K0959112",
+        "Motor altura der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "8K0959747B",
+        "Mando izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "8K0959748C",
+        "Mando derecho",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · bastidores de respaldos",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/power-seats",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; asiento deportivo opcional sin confirmar.",
+    "rows": [
+      [
+        "—",
+        "4G0881515",
+        "Bastidor izq.",
+        "No publicada",
+        "No deportivo"
+      ],
+      [
+        "—",
+        "4G0881516",
+        "Bastidor der.",
+        "No publicada",
+        "No deportivo"
+      ],
+      [
+        "—",
+        "4G8881515B",
+        "Bastidor izq.",
+        "No publicada",
+        "Deportivo"
+      ],
+      [
+        "—",
+        "4G8881516B",
+        "Bastidor der.",
+        "No publicada",
+        "Deportivo"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · lavafaros y conexiones",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/headlamp-washers-wipers",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; confirmar presencia de lavafaros y cámara nocturna.",
+    "rows": [
+      [
+        "2",
+        "4G0955101B",
+        "Cilindro izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0955102B",
+        "Cilindro derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "1J0955665E",
+        "Conector",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "1J0955964F",
+        "Manguera",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "N10098001",
+        "Abrazadera",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "1J0955665A",
+        "Codo",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "8D0955873",
+        "Conexión en T",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4H0955187",
+        "Boquilla",
+        "No publicada",
+        "Visión nocturna"
+      ],
+      [
+        "9",
+        "4G8955191",
+        "Válvula antirretorno",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0955665",
+        "Tubo",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "3B7955681",
+        "Bomba",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "N90303801",
+        "Junta tórica",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "431955465A",
+        "Pasamuros",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "447857991J",
+        "Aislante",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G0955875",
+        "Adaptador",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "4G8955101B",
+        "Cilindro izquierdo",
+        "No publicada",
+        "Revisión alternativa"
+      ],
+      [
+        "—",
+        "4G8955102B",
+        "Cilindro derecho",
+        "No publicada",
+        "Revisión alternativa"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · ópticas delanteras USA",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/bulbs",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Variantes USA, sin asignar. Antinieblas hasta 23-10-2013; verificar homologación.",
+    "rows": [
+      [
+        "1",
+        "8T0941699E",
+        "Antiniebla izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "8T0941700E",
+        "Antiniebla der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0941003P",
+        "Faro halógeno izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0941004P",
+        "Faro halógeno der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0941043E",
+        "Faro xenón izq.",
+        "No publicada",
+        "Sin giro direccional"
+      ],
+      [
+        "1",
+        "4G0941044E",
+        "Faro xenón der.",
+        "No publicada",
+        "Sin giro direccional"
+      ],
+      [
+        "1",
+        "4G0941753D",
+        "Faro xenón izq.",
+        "No publicada",
+        "Direccional"
+      ],
+      [
+        "1",
+        "4G0941754D",
+        "Faro xenón der.",
+        "No publicada",
+        "Direccional"
+      ],
+      [
+        "2",
+        "N90763001",
+        "Tornillo antiniebla",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N91199601",
+        "Tornillo de faro",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · aire secundario y vapores V6",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/emission-components",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Gasolina USA 2012–2015; confirmar revisión. Válvulas de aire secundario, no EGR.",
+    "rows": [
+      [
+        "3",
+        "4G0906617L",
+        "Soporte de bomba",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "06E131101K",
+        "Válvula secundaria izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "06E131102K",
+        "Válvula secundaria der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "06L906052A",
+        "Sensor de presión",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0133889G",
+        "Tubo de conexión",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "06E133817AD",
+        "Tubería de aire",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "06E133773BR",
+        "Tubería de vacío",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "8K0201801C",
+        "Canister",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0201827C",
+        "Soporte de canister",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "8K0906253N",
+        "Interruptor de presión",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G0201997AB",
+        "Manguera de conexión",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · alojamiento del ventilador de habitáculo",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/a-c-heating/blower-motor-fan",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; Comfort AC opcional sin identificar.",
+    "rows": [
+      [
+        "1",
+        "4H1820024A",
+        "Carcasa",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4H0898006",
+        "Juego de montaje",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4H0820513",
+        "Junta de carcasa",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4H1820153A",
+        "Conducto de entrada",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4H0819229A",
+        "Junta",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4H0819422A",
+        "Tapa inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G0819593",
+        "Cubierta inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "WHT000155",
+        "Tornillo",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G1971569",
+        "Cableado",
+        "No publicada",
+        "Sin Comfort AC"
+      ],
+      [
+        "11",
+        "4G1971569A",
+        "Cableado",
+        "No publicada",
+        "Con Comfort AC"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · sensores de climatización",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/a-c-heating/automatic-temperature-controls",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; verificar climatizador montado.",
+    "rows": [
+      [
+        "—",
+        "4H0907658D",
+        "Sensor de calidad del aire",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "8Z0820535",
+        "Sensor de temperatura exterior",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "4G0907539A4PK",
+        "Sensor solar",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · mandos auxiliares de climatización",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/a-c-heating/auxiliary-heater-a-c",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; calefacción trasera opcional sin confirmar.",
+    "rows": [
+      [
+        "—",
+        "4G0919158M5PR",
+        "Mando de climatización",
+        "No publicada",
+        "Sin asientos traseros calefactados"
+      ],
+      [
+        "—",
+        "4G0919158N5PR",
+        "Mando de climatización",
+        "No publicada",
+        "Con asientos traseros calefactados"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · columna y cubiertas de dirección",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/steering/steering-wheel",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; ajuste eléctrico y colores alternativos sin identificar.",
+    "rows": [
+      [
+        "1",
+        "4G0419502AC",
+        "Columna",
+        "No publicada",
+        "Ajuste manual"
+      ],
+      [
+        "1",
+        "4G0419502AP",
+        "Columna",
+        "No publicada",
+        "Ajuste eléctrico"
+      ],
+      [
+        "2",
+        "4G1419753C",
+        "Eje intermedio",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G09535156PS",
+        "Cubierta superior",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "3",
+        "4G0953515AZ3",
+        "Cubierta superior",
+        "No publicada",
+        "Gris acero"
+      ],
+      [
+        "3",
+        "4G0953515BD6",
+        "Cubierta superior",
+        "No publicada",
+        "Marrón"
+      ],
+      [
+        "4",
+        "4G0953512C6PS",
+        "Cubierta inferior",
+        "No publicada",
+        "Manual; negra"
+      ],
+      [
+        "—",
+        "4G0419091BE1KT",
+        "Volante deportivo",
+        "No publicada",
+        "Cuero; levas; sin calefacción; negro"
+      ],
+      [
+        "—",
+        "4G0419091BEINW",
+        "Volante deportivo",
+        "No publicada",
+        "Cuero; levas; sin calefacción; marrón"
+      ],
+      [
+        "—",
+        "4G0419091BFINU",
+        "Volante deportivo",
+        "No publicada",
+        "Cuero; levas; calefactado; negro"
+      ],
+      [
+        "—",
+        "4G0419091BFINW",
+        "Volante deportivo",
+        "No publicada",
+        "Cuero; levas; calefactado; marrón"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · conductos de ventilación",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/ducts",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; variantes Comfort AC sin asignar. Conductos centrales E/F hasta 06-11-2017.",
+    "rows": [
+      [
+        "1",
+        "4G1858431B",
+        "Conducto intermedio",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G1819904A",
+        "Conducto de entrada",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4G1819408A",
+        "Rejilla",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G1819656B",
+        "Desempañador der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G1819655B",
+        "Desempañador izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G1819389A",
+        "Conector",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G0819513",
+        "Distribuidor",
+        "No publicada",
+        ""
+      ],
+      [
+        "15",
+        "4G1819152",
+        "Conducto de piso der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "16",
+        "4G1819151",
+        "Conducto de piso izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G0819504A",
+        "Conducto inferior der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "4G0819503A",
+        "Conducto inferior izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G0819802C",
+        "Salida derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G0819801C",
+        "Salida izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "4G0857039E",
+        "Conducto central",
+        "No publicada",
+        "Comfort AC"
+      ],
+      [
+        "21",
+        "4G0857039F",
+        "Conducto central",
+        "No publicada",
+        "Sin Comfort AC"
+      ],
+      [
+        "22",
+        "4G0857042A",
+        "Conector central",
+        "No publicada",
+        "Sin Comfort AC"
+      ],
+      [
+        "22",
+        "4G0857042D",
+        "Conector central",
+        "No publicada",
+        "Comfort AC"
+      ],
+      [
+        "23",
+        "4G0819203C6PS",
+        "Persiana",
+        "No publicada",
+        ""
+      ],
+      [
+        "24",
+        "4G0819348B",
+        "Conducto trasero der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "25",
+        "4G0819347E",
+        "Conducto trasero izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "26",
+        "4G0819830",
+        "Extensión derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "27",
+        "4G0819829",
+        "Extensión izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "28",
+        "4G0819724C",
+        "Conducto superior der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "29",
+        "4G0819723B",
+        "Conducto superior izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "30",
+        "4G0819210C6PS",
+        "Salida derecha",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "31",
+        "4G0819209C6PS",
+        "Salida izquierda",
+        "No publicada",
+        "Negra"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · cierre y accionamiento de baúl",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/trunk",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; cámara y apertura eléctrica opcionales sin confirmar.",
+    "rows": [
+      [
+        "1",
+        "4H0827505A",
+        "Cerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "N10609201",
+        "Tuerca de cerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4H0827520",
+        "Tapa de cerradura",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "8K9827645",
+        "Tapa",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G5827569A",
+        "Protector",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "8J7880729A",
+        "Cable de apertura",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "5N0827566T",
+        "Manija",
+        "No publicada",
+        "Sin cámara"
+      ],
+      [
+        "9",
+        "5N0827566AA",
+        "Manija",
+        "No publicada",
+        "Cámara trasera solamente"
+      ],
+      [
+        "9",
+        "7P6827566F",
+        "Manija",
+        "No publicada",
+        "Cámaras delantera y trasera"
+      ],
+      [
+        "10",
+        "N90488005",
+        "Tuerca de manija",
+        "No publicada",
+        ""
+      ],
+      [
+        "12",
+        "4G5827229",
+        "Tapa protectora",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "N90511302",
+        "Remache de tapa",
+        "No publicada",
+        ""
+      ],
+      [
+        "14",
+        "4G5827507",
+        "Cerradero",
+        "No publicada",
+        "Apertura manual"
+      ],
+      [
+        "15",
+        "4H0827383A",
+        "Cerradero",
+        "No publicada",
+        "Apertura eléctrica"
+      ],
+      [
+        "16",
+        "N90511505",
+        "Tuerca de cerradero",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4B0947415A",
+        "Luz de baúl",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "N0177535",
+        "Lámpara",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "3AA962243D",
+        "Módulo de apertura",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G0907113",
+        "Soporte de módulo",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "N10415903",
+        "Tornillo de módulo",
+        "No publicada",
+        ""
+      ],
+      [
+        "22",
+        "4G0962239A",
+        "Cableado de sensor",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G5827603",
+        "Soporte",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G5971821A9B9",
+        "Tapa de bisagra izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G5971822A9B9",
+        "Tapa de bisagra der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "4G5827851B",
+        "Accionamiento eléctrico",
+        "No publicada",
+        ""
+      ],
+      [
+        "22",
+        "4G8827439A",
+        "Rótula del accionamiento",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · fusibles y relés",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/fuse-relay",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; circuitos sin asignar. Confirmar amperaje.",
+    "rows": [
+      [
+        "1",
+        "4H0971845AC",
+        "Caja delantera izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0971845A",
+        "Panel trasero",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G1937503B",
+        "Placa delantera der.",
+        "No publicada",
+        "Desde 12-12-2011"
+      ],
+      [
+        "2",
+        "4H0941824",
+        "Portafusibles delantero izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8A0937530",
+        "Soporte",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "4F1941824",
+        "Portafusibles trasero",
+        "No publicada",
+        "12 puntos"
+      ],
+      [
+        "3",
+        "4G0937501",
+        "Portafusibles delantero der.",
+        "No publicada",
+        "17 puntos"
+      ],
+      [
+        "3",
+        "N01713111",
+        "Minifusible",
+        "No publicada",
+        "10 A"
+      ],
+      [
+        "3",
+        "N01713112",
+        "Minifusible",
+        "No publicada",
+        "15 A"
+      ],
+      [
+        "3",
+        "N01713113",
+        "Minifusible",
+        "No publicada",
+        "20 A"
+      ],
+      [
+        "3",
+        "N01713114",
+        "Minifusible",
+        "No publicada",
+        "25 A"
+      ],
+      [
+        "3",
+        "N01713116",
+        "Minifusible",
+        "No publicada",
+        "5 A"
+      ],
+      [
+        "3",
+        "N01713117",
+        "Minifusible",
+        "No publicada",
+        "3 A"
+      ],
+      [
+        "3",
+        "N01713118",
+        "Minifusible",
+        "No publicada",
+        "7,5 A"
+      ],
+      [
+        "3",
+        "N01713119",
+        "Minifusible",
+        "No publicada",
+        "1 A"
+      ],
+      [
+        "3",
+        "N01713120",
+        "Minifusible",
+        "No publicada",
+        "40 A"
+      ],
+      [
+        "3",
+        "N01713122",
+        "Minifusible",
+        "No publicada",
+        "35 A"
+      ],
+      [
+        "3",
+        "N01713138",
+        "Minifusible",
+        "No publicada",
+        "30 A"
+      ],
+      [
+        "4",
+        "4H0951253",
+        "Relé",
+        "No publicada",
+        "644"
+      ],
+      [
+        "4",
+        "4H0951253A",
+        "Relé",
+        "No publicada",
+        "645"
+      ],
+      [
+        "4",
+        "4H0951253C",
+        "Relé",
+        "No publicada",
+        "646"
+      ],
+      [
+        "4",
+        "4G0937503",
+        "Placa delantera izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "N10251901",
+        "Maxifusible",
+        "No publicada",
+        "40 A"
+      ],
+      [
+        "5",
+        "N10251902",
+        "Maxifusible",
+        "No publicada",
+        "60 A"
+      ],
+      [
+        "5",
+        "N10251903",
+        "Maxifusible",
+        "No publicada",
+        "30 A"
+      ],
+      [
+        "5",
+        "N10251904",
+        "Maxifusible",
+        "No publicada",
+        "50 A"
+      ],
+      [
+        "5",
+        "N10251905",
+        "Maxifusible",
+        "No publicada",
+        "80 A"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · antena y transmisor de acceso",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/keyless-entry-components",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; comprobar sistema de acceso y frecuencia. Sólo catálogo.",
+    "rows": [
+      [
+        "—",
+        "8K0907247",
+        "Antena de acceso",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "8K0959754BTKE",
+        "Transmisor",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · sensores de asistencia",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/electrical/lane-departure-warning",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; equipamiento opcional sin confirmar. ACC desde 07-11-2011.",
+    "rows": [
+      [
+        "1",
+        "4G0907566M",
+        "Radar lateral derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0907541A",
+        "Sensor ACC izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G0907561A",
+        "Sensor ACC derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "4G0907568M",
+        "Radar lateral",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "4G1949146",
+        "Indicador derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "—",
+        "4G1927451A",
+        "Interruptor de asistencia lateral",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · circuito posterior de refrigeración",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/RDW/A6/717/1/121/121042",
+    "publisher": "LLLParts · A6 4G, RDW",
+    "checked": "2026-12-30",
+    "scope": "V6 gasolina 3.0; alternativas G1D/G1G sin asignar. Cantidades de lámina.",
+    "rows": [
+      [
+        "1",
+        "4G0121445P",
+        "Manguera superior posterior",
+        "1",
+        ""
+      ],
+      [
+        "2",
+        "4G0122293A",
+        "Acople rápido",
+        "1",
+        "Negro"
+      ],
+      [
+        "3",
+        "4G0121485T",
+        "Tubo posterior derecho",
+        "1",
+        "G1D"
+      ],
+      [
+        "3",
+        "4G0121485Q",
+        "Tubo posterior derecho",
+        "1",
+        "G1G"
+      ],
+      [
+        "4",
+        "N91096701",
+        "Tornillo",
+        "No publicada",
+        "M6×16; cantidad variable"
+      ],
+      [
+        "5",
+        "4G0121449P",
+        "Manguera inferior derecha",
+        "1",
+        "G1D"
+      ],
+      [
+        "5",
+        "4G0121449E",
+        "Manguera inferior derecha",
+        "1",
+        "G1G"
+      ],
+      [
+        "6",
+        "4G0121448AH",
+        "Manguera inferior izquierda",
+        "1",
+        "G1D"
+      ],
+      [
+        "6",
+        "4G0121448AQ",
+        "Manguera inferior izquierda",
+        "1",
+        "G1G"
+      ]
+    ]
+  },
+  {
+    "group": "Motor · guías de aire y carenado del radiador",
+    "source": "https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/121/121091",
+    "publisher": "LLLParts · A6 quattro 4G",
+    "checked": "2026-12-30",
+    "scope": "3.0 gasolina; verificar revisión. Cantidades de ilustración.",
+    "rows": [
+      [
+        "1",
+        "4H0121207B",
+        "Carenado doble",
+        "1",
+        ""
+      ],
+      [
+        "2",
+        "4H0121223",
+        "Persiana",
+        "6",
+        "Sólo 4H0121207B"
+      ],
+      [
+        "10",
+        "4G0121283AB",
+        "Guía izquierda",
+        "1",
+        ""
+      ],
+      [
+        "11",
+        "4G0121284AB",
+        "Guía derecha",
+        "1",
+        ""
+      ],
+      [
+        "12",
+        "4G0121292E",
+        "Tapa superior central",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "N10721401",
+        "Tornillo",
+        "3",
+        "6×16-Q; posición 12"
+      ],
+      [
+        "13",
+        "8K0121331A",
+        "Banda selladora inferior",
+        "1",
+        "770×27×19"
+      ]
+    ]
+  },
+  {
+    "group": "Motor · circuito auxiliar V6 TC6",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/engine/cooling_system_page_9.html",
+    "publisher": "OEMwolf · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; PR TC6, confirmar montaje. Sin posiciones publicadas.",
+    "rows": [
+      [
+        "—",
+        "4G0145925C",
+        "Manguera izquierda",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G0121109S",
+        "Manguera izquierda",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G0121109T",
+        "Manguera izquierda",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G0122293G",
+        "Acople rápido izquierdo",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "8K0965569",
+        "Bomba auxiliar",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4F0133567",
+        "Tope",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "4G0145879A",
+        "Soporte de bomba",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G0145896A",
+        "Soporte de bomba",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "N91069601",
+        "Tornillo",
+        "No publicada",
+        "M6×22; desde 28-02-2011"
+      ],
+      [
+        "—",
+        "4G0145922C",
+        "Manguera izquierda",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G0145921C",
+        "Manguera izquierda",
+        "1",
+        ""
+      ],
+      [
+        "—",
+        "4G0121071N",
+        "Tubo izquierdo",
+        "1",
+        "Desde 28-02-2011"
+      ]
+    ]
+  },
+  {
+    "group": "Motor · conexiones y guías del mazo",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/electrics/central_wiring_sets_page_7.html",
+    "publisher": "OEMwolf · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; revisar conectores y mazo V6. Sin posiciones publicadas; no es un esquema eléctrico.",
+    "rows": [
+      [
+        "—",
+        "06A971921B",
+        "Protector del presostato",
+        "1",
+        "Un contacto"
+      ],
+      [
+        "—",
+        "4H0973702A",
+        "Conector de válvula de admisión",
+        "2",
+        ""
+      ],
+      [
+        "—",
+        "8K0973702",
+        "Conector de temperatura",
+        "1",
+        "Dos contactos; negro"
+      ],
+      [
+        "—",
+        "4F0973703",
+        "Conector de bomba de intercooler",
+        "1",
+        "TC6; revisión sustituida 01/2013"
+      ],
+      [
+        "—",
+        "4H0973703",
+        "Conector de bomba de intercooler",
+        "1",
+        "Tres contactos"
+      ],
+      [
+        "—",
+        "06E971822D",
+        "Guía de bobinas derecha",
+        "1",
+        "Roja"
+      ],
+      [
+        "—",
+        "06E971821F",
+        "Guía de bobinas izquierda",
+        "1",
+        "Roja"
+      ],
+      [
+        "—",
+        "4F0971871A",
+        "Pasamuros de caja de relés",
+        "1",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · cableado de arranque y puesta a masa",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/electrics/central_wiring_sets_page_14.html",
+    "publisher": "OEMwolf · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; TC6, conducción izquierda. Confirmar revisión. Sin posiciones publicadas.",
+    "rows": [
+      [
+        "—",
+        "4G1971228AM",
+        "Mazo de arranque y alternador",
+        "1",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · conexión de masa TC6",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/electrics/central_wiring_sets_page_15.html",
+    "publisher": "OEMwolf · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; PR TC6, confirmar revisión. Sin posición publicada.",
+    "rows": [
+      [
+        "—",
+        "4G0971237A",
+        "Cable de masa",
+        "1",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · molduras exteriores traseras",
+    "source": "https://www.audipartsstore.com/v/2013/audi/a6/body--exterior-trim-rear-door",
+    "publisher": "AudiPartsStore · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; molduras cromadas, revisión pendiente.",
+    "rows": [
+      [
+        "1",
+        "4G08537632ZZ",
+        "Moldura izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "1",
+        "4G08537642ZZ",
+        "Moldura derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0839901B5FQ",
+        "Aplique izquierdo",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0839902B5FQ",
+        "Aplique derecho",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · tablero y tapas laterales",
+    "source": "https://audi.oempartsonline.com/v/2013/audi/a6-quattro/body--instrument-panel-components",
+    "publisher": "OEM Parts Online · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; colores y HUD alternativos sin asignar. Comprobar fecha.",
+    "rows": [
+      [
+        "1",
+        "4G1857001D24A",
+        "Tablero",
+        "No publicada",
+        "Sin HUD; negro"
+      ],
+      [
+        "1",
+        "4G1857001DEF1",
+        "Tablero",
+        "No publicada",
+        "Sin HUD; gris"
+      ],
+      [
+        "1",
+        "4G1857001DEJ3",
+        "Tablero",
+        "No publicada",
+        "Sin HUD; marrón"
+      ],
+      [
+        "1",
+        "4G1857001E24A",
+        "Tablero",
+        "No publicada",
+        "HUD; negro"
+      ],
+      [
+        "2",
+        "4G1857025B",
+        "Travesaño",
+        "No publicada",
+        "Revisar fecha de fabricación"
+      ],
+      [
+        "5",
+        "4G1880354",
+        "Soporte exterior derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G1858658",
+        "Refuerzo derecho",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G0857051A6PS",
+        "Panel superior",
+        "No publicada",
+        "Sin HUD; negro"
+      ],
+      [
+        "7",
+        "4G0857051AAZ3",
+        "Panel superior",
+        "No publicada",
+        "Sin HUD; gris"
+      ],
+      [
+        "7",
+        "4G0857051ABD6",
+        "Panel superior",
+        "No publicada",
+        "Sin HUD; marrón"
+      ],
+      [
+        "7",
+        "4G1857051A6PS",
+        "Panel superior",
+        "No publicada",
+        "HUD; negro"
+      ],
+      [
+        "7",
+        "4G1857051ABD6",
+        "Panel superior",
+        "No publicada",
+        "HUD; marrón"
+      ],
+      [
+        "10",
+        "4G0857297A3Q7",
+        "Tapa",
+        "No publicada",
+        "HUD; aluminio"
+      ],
+      [
+        "10",
+        "4G08570854PK",
+        "Tapa lateral izq.",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "10",
+        "4G0857085DS5",
+        "Tapa lateral izq.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "10",
+        "4G0857085DT4",
+        "Tapa lateral izq.",
+        "No publicada",
+        "Gris"
+      ],
+      [
+        "10",
+        "4G08570864PK",
+        "Tapa lateral der.",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "10",
+        "4G0857086DS5",
+        "Tapa lateral der.",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "10",
+        "4G0857086DT4",
+        "Tapa lateral der.",
+        "No publicada",
+        "Gris"
+      ],
+      [
+        "11",
+        "4G18571616PS",
+        "Tapa superior",
+        "No publicada",
+        "HUD; negra"
+      ],
+      [
+        "12",
+        "4G0857227A6PS",
+        "Tapa de altavoz",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · respaldos y apoyabrazos traseros",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6-quattro/body--rear-seat-components",
+    "publisher": "AudiUSAParts · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; alternativas de tapizado y equipamiento sin asignar.",
+    "rows": [
+      [
+        "3",
+        "8K5885681B4PK",
+        "Cierre de respaldo izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "8K5885682B4PK",
+        "Cierre de respaldo der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "4G0885701A38M",
+        "Lateral izquierdo",
+        "No publicada",
+        "N1F; airbag; negro"
+      ],
+      [
+        "4",
+        "4G0885701AJT5",
+        "Lateral izquierdo",
+        "No publicada",
+        "N1F; airbag; marrón"
+      ],
+      [
+        "12",
+        "4G8863289EP5",
+        "Marco portavasos",
+        "No publicada",
+        "Sin bandeja; plata"
+      ],
+      [
+        "13",
+        "4G58859614PK",
+        "Soporte de apoyabrazos",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "13",
+        "4G5885961DT4",
+        "Soporte de apoyabrazos",
+        "No publicada",
+        "Gris"
+      ],
+      [
+        "13",
+        "4G5885961EP5",
+        "Soporte de apoyabrazos",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "14",
+        "8P08852196PS",
+        "Bastidor central",
+        "No publicada",
+        "Respaldo abatible; negro"
+      ],
+      [
+        "15",
+        "4G8885873C38M",
+        "Remate inferior",
+        "No publicada",
+        "N1F; negro"
+      ],
+      [
+        "15",
+        "4G8885873CHA8",
+        "Remate inferior",
+        "No publicada",
+        "N1F; beige"
+      ],
+      [
+        "15",
+        "4G8885873CHB9",
+        "Remate inferior",
+        "No publicada",
+        "N1F; gris"
+      ],
+      [
+        "16",
+        "4G0885973BABJ6",
+        "Apoyacabezas exterior",
+        "No publicada",
+        "N5W; marrón"
+      ],
+      [
+        "16",
+        "4G0885973BABK4",
+        "Apoyacabezas exterior",
+        "No publicada",
+        "N5W; beige"
+      ],
+      [
+        "17",
+        "4G0885975AAGIH",
+        "Apoyacabezas central",
+        "No publicada",
+        "N0K/N5D; plata/gris"
+      ],
+      [
+        "17",
+        "4G0885975AAYUX",
+        "Apoyacabezas central",
+        "No publicada",
+        "N0K/N5D; negro/plata"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · regulación eléctrica de asientos",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/power-seats",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; ventilación y Contour opcionales sin asignar.",
+    "rows": [
+      [
+        "2",
+        "4H0959762",
+        "Motor de respaldo der.",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "8KD959761A",
+        "Motor de respaldo izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "8E0959777B4PK",
+        "Mando lumbar",
+        "No publicada",
+        "Sin Contour; negro"
+      ],
+      [
+        "7",
+        "8E0959777BDS5",
+        "Mando lumbar",
+        "No publicada",
+        "Sin Contour; beige"
+      ],
+      [
+        "7",
+        "8E0959777BDT4",
+        "Mando lumbar",
+        "No publicada",
+        "Sin Contour; gris"
+      ],
+      [
+        "7",
+        "8E0959777BEP5",
+        "Mando lumbar",
+        "No publicada",
+        "Sin Contour; plata"
+      ],
+      [
+        "11",
+        "4G8959760",
+        "Módulo",
+        "No publicada",
+        "Sin ventilación; ambos lados"
+      ],
+      [
+        "11",
+        "4G8959760A",
+        "Módulo izquierdo",
+        "No publicada",
+        "Con ventilación"
+      ],
+      [
+        "11",
+        "8K0959772E",
+        "Módulo derecho",
+        "No publicada",
+        "Con ventilación"
+      ],
+      [
+        "12",
+        "4G8963557AP",
+        "Calefactor de respaldo",
+        "No publicada",
+        "Sin ventilación"
+      ],
+      [
+        "12",
+        "4G8963557B",
+        "Calefactor de respaldo",
+        "No publicada",
+        "Con ventilación"
+      ],
+      [
+        "6",
+        "8K0959818DT4",
+        "Pomo de respaldo der.",
+        "No publicada",
+        "Gris"
+      ],
+      [
+        "6",
+        "8K0959818EP5",
+        "Pomo de respaldo der.",
+        "No publicada",
+        "Plata"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · conexiones y compresor de climatización",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/a-c-heating/a-c-condenser",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "3.0 gasolina USA; confirmar revisión. Tubería trasera hasta 20-07-2015.",
+    "rows": [
+      [
+        "3",
+        "8A0820855AA",
+        "Válvula",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "7H0820896",
+        "Junta de válvula",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "5Q0959126B",
+        "Sensor de presión",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0260701CJ",
+        "Tubería inferior",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4E0260749B",
+        "Junta del condensador",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "4G1260712F",
+        "Tubería trasera",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "WHT004858",
+        "Junta superior trasera",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "3D0260749C",
+        "Junta inferior trasera",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G0260805A",
+        "Compresor",
+        "No publicada",
+        ""
+      ],
+      [
+        "21",
+        "N10636501",
+        "Tornillo de compresor",
+        "No publicada",
+        ""
+      ],
+      [
+        "22",
+        "03L260817",
+        "Casquillo de compresor",
+        "No publicada",
+        ""
+      ],
+      [
+        "23",
+        "8K0260810A",
+        "Embrague y polea",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · bocinas y soportes",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6-quattro/body--horns",
+    "publisher": "AudiUSAParts · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; verificar revisión y fecha.",
+    "rows": [
+      [
+        "1",
+        "4H0951223",
+        "Bocina aguda",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0951229",
+        "Soporte de bocina aguda",
+        "No publicada",
+        ""
+      ],
+      [
+        "2",
+        "4G0951230",
+        "Soporte de bocina grave",
+        "No publicada",
+        ""
+      ],
+      [
+        "3",
+        "N01111816",
+        "Tuerca",
+        "No publicada",
+        "Desde 24-11-2012"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · cubiertas de caja de aguas",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6-quattro/body--cowl",
+    "publisher": "AudiUSAParts · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; comprobar revisión y fecha de fabricación.",
+    "rows": [
+      [
+        "4",
+        "4G1805323",
+        "Soporte de limpiaparabrisas izq.",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G1806241",
+        "Soporte central de tapa",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "4G1863947G",
+        "Absorbente acústico de mamparo",
+        "No publicada",
+        ""
+      ],
+      [
+        "8",
+        "4G8819447H9B9",
+        "Rejilla de caja de aguas",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "4G1819403B9B9",
+        "Deflector superior",
+        "No publicada",
+        ""
+      ],
+      [
+        "10",
+        "4G0819967",
+        "Soporte de deflector",
+        "No publicada",
+        ""
+      ],
+      [
+        "11",
+        "4G0819523H",
+        "Deflector inferior",
+        "No publicada",
+        "3.0 gasolina"
+      ]
+    ]
+  },
+  {
+    "group": "Faros · tapas y lámparas",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/bulbs",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; H=halógeno, X=xenón. Verificar variante.",
+    "rows": [
+      [
+        "8",
+        "1K6941608A",
+        "Tapa de luz baja",
+        "No publicada",
+        "H"
+      ],
+      [
+        "8",
+        "8P0941621",
+        "Aro de retención",
+        "No publicada",
+        "X"
+      ],
+      [
+        "9",
+        "4G0941158",
+        "Tapa",
+        "No publicada",
+        "X"
+      ],
+      [
+        "9",
+        "N10733301",
+        "Lámpara alta",
+        "No publicada",
+        "H"
+      ],
+      [
+        "10",
+        "N10708601",
+        "Tornillo de tapa",
+        "No publicada",
+        "X"
+      ],
+      [
+        "11",
+        "6R0941295",
+        "Motor regulador",
+        "No publicada",
+        "H"
+      ],
+      [
+        "11",
+        "N10320102",
+        "Lámpara alta",
+        "No publicada",
+        "X"
+      ],
+      [
+        "12",
+        "5M0941160A",
+        "Retén de lámpara alta",
+        "No publicada",
+        "X"
+      ],
+      [
+        "13",
+        "4E0941041",
+        "Tapa reguladora",
+        "No publicada",
+        "H/X"
+      ],
+      [
+        "13",
+        "4G0941607A",
+        "Tapa de lámparas",
+        "No publicada",
+        "X"
+      ],
+      [
+        "14",
+        "4G0941293",
+        "Motor regulador",
+        "No publicada",
+        "X"
+      ],
+      [
+        "14",
+        "N10256407",
+        "Lámpara de giro",
+        "No publicada",
+        "H"
+      ],
+      [
+        "15",
+        "N10733101",
+        "Lámpara de giro",
+        "No publicada",
+        "X"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · iluminación interior y consola de techo",
+    "source": "https://audi.oempartsonline.ca/v-2013-audi-a6-quattro--premium-plus--2-0l-l4-gas/electrical--lighting-interior?assembly=2",
+    "publisher": "OEM Parts Online · catálogo Canadá 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 quattro, Canadá; opciones sin asignar. Lectores y marcos: paquete de iluminación interior; plafón: QQ2.",
+    "rows": [
+      [
+        "11",
+        "4H0947105C",
+        "Luz de parasol",
+        "No publicada",
+        "Desde 03-12-2011"
+      ],
+      [
+        "12",
+        "N0177252",
+        "Lámpara de parasol",
+        "No publicada",
+        ""
+      ],
+      [
+        "13",
+        "4G0947135G6PS",
+        "Lector",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "13",
+        "4G0947135GBF1",
+        "Lector",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "13",
+        "4G0947135GET1",
+        "Lector",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "14",
+        "4G0947139G6PS",
+        "Marco de lector",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "14",
+        "4G0947139GET1",
+        "Marco de lector",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "15",
+        "4G09471336PS",
+        "Tapa de consola",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "15",
+        "4G0947133ET1",
+        "Tapa de consola",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "16",
+        "4F0947117",
+        "Resorte de soporte",
+        "No publicada",
+        ""
+      ],
+      [
+        "17",
+        "N90841101",
+        "Lámpara de lectura",
+        "No publicada",
+        ""
+      ],
+      [
+        "18",
+        "N91008001",
+        "Lámpara de plafón",
+        "No publicada",
+        ""
+      ],
+      [
+        "19",
+        "4G0947299",
+        "Absorbente acústico",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G09596136PS",
+        "Regulador de iluminación",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "21",
+        "4G09597196PS",
+        "Mando de garaje",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "21",
+        "4G0959719BF1",
+        "Mando de garaje",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "21",
+        "4G0959719ET1",
+        "Mando de garaje",
+        "No publicada",
+        "Plata"
+      ],
+      [
+        "23",
+        "4G0947111A6PS",
+        "Plafón",
+        "No publicada",
+        "Negro"
+      ],
+      [
+        "23",
+        "4G0947111ABF1",
+        "Plafón",
+        "No publicada",
+        "Beige"
+      ],
+      [
+        "23",
+        "4G0947111AET1",
+        "Plafón",
+        "No publicada",
+        "Plata"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · luces de cortesía",
+    "source": "https://www.audipartsstore.com/v/2013/audi/a6/electrical--lighting-interior",
+    "publisher": "AudiPartsStore · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; iluminación ambiental opcional sin confirmar.",
+    "rows": [
+      [
+        "20",
+        "4G0947355B",
+        "Luz ambiental izquierda",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4E0947415A",
+        "Luz de cortesía",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G0919178A",
+        "Luz trasera derecha",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G0919390B",
+        "Unidad LED interior",
+        "No publicada",
+        ""
+      ],
+      [
+        "20",
+        "4G0947355C",
+        "Luz ambiental derecha",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · luz de patente",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/license-lamps",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; ambos lados, cantidad de montaje no publicada.",
+    "rows": [
+      [
+        "1",
+        "4G0943021A",
+        "Luz de patente",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · soporte y ventilación de batería",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6-quattro/electrical--battery-and-related-components",
+    "publisher": "AudiUSAParts · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; no selecciona capacidad ni química de batería.",
+    "rows": [
+      [
+        "3",
+        "8K0803123A",
+        "Brida de sujeción",
+        "No publicada",
+        ""
+      ],
+      [
+        "4",
+        "N10737101",
+        "Tornillo de brida",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4G0915531",
+        "Tubo de ventilación",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4H0915143",
+        "Pasamuros",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · sensores y soportes de estacionamiento",
+    "source": "https://audi.oempartsonline.com/v/2013/audi/a6-quattro/electrical--parking-aid",
+    "publisher": "OEM Parts Online · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; sin S-line. Equipamiento y acabado pendientes de confirmar.",
+    "rows": [
+      [
+        "33",
+        "1T0919133C9B9",
+        "Sello de sensor",
+        "No publicada",
+        ""
+      ],
+      [
+        "34",
+        "4G0919267AT94",
+        "Soporte interior izq.",
+        "No publicada",
+        "Negro brillante"
+      ],
+      [
+        "34",
+        "4G0919267A3FZ",
+        "Soporte interior izq.",
+        "No publicada",
+        "Negro mate"
+      ],
+      [
+        "34",
+        "4G0919268A3FZ",
+        "Soporte interior der.",
+        "No publicada",
+        "Negro mate"
+      ],
+      [
+        "34",
+        "4G0919268AT94",
+        "Soporte interior der.",
+        "No publicada",
+        "Negro brillante"
+      ],
+      [
+        "35",
+        "4G5971095H",
+        "Mazo delantero",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · módulos de asistencia de estacionamiento",
+    "source": "https://audi.oempartsonline.com/v-2013-audi-a6-quattro--prestige--3-0l-v6-gas/body--sensors?assembly=2",
+    "publisher": "OEM Parts Online · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; opciones de estacionamiento sin confirmar. Sensor lateral sin S-line.",
+    "rows": [
+      [
+        "1",
+        "1T0919297AGRU",
+        "Sensor lateral delantero",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4H0919475AA",
+        "Módulo de asistencia",
+        "No publicada",
+        ""
+      ],
+      [
+        "5",
+        "4H0907428B",
+        "Módulo de estacionamiento",
+        "No publicada",
+        ""
+      ],
+      [
+        "6",
+        "4G0907392",
+        "Soporte de módulo",
+        "No publicada",
+        ""
+      ],
+      [
+        "7",
+        "8E0919279",
+        "Avisador acústico",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Motor · fijaciones de refrigeración auxiliar TC6",
+    "source": "https://oemwolf.com/audi/usa/audi_a6_s6_quattro/2013/engine/cooling_system_page_11.html",
+    "publisher": "OEMwolf · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; TC6, confirmar revisión. Cantidades de catálogo; sin posiciones publicadas.",
+    "rows": [
+      [
+        "—",
+        "N90731503",
+        "Tornillo",
+        "1",
+        "6×25"
+      ],
+      [
+        "—",
+        "8K0867646",
+        "Clip",
+        "9",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · cubierta y retén inferior izquierdo",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/interior-trim-pillars",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; cubierta negra, revisión pendiente.",
+    "rows": [
+      [
+        "8",
+        "4G0868203A4PK",
+        "Cubierta izq.",
+        "No publicada",
+        "Negra"
+      ],
+      [
+        "7",
+        "4A0867276",
+        "Retén inferior",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · persiana y retenciones de bandeja",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/interior-exterior-trim/interior-trim-rear-body",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "Sedán USA; persiana opcional sin confirmar.",
+    "rows": [
+      [
+        "7",
+        "4G5863373E",
+        "Inserto",
+        "No publicada",
+        "Desde 17-09-2011"
+      ],
+      [
+        "8",
+        "4G5861325DQBC",
+        "Persiana negra",
+        "No publicada",
+        "Hasta 18-10-2013"
+      ],
+      [
+        "8",
+        "3D08642294PK",
+        "Tapa de inserto",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "N90897401",
+        "Tornillo de persiana",
+        "No publicada",
+        ""
+      ],
+      [
+        "9",
+        "3D0864227B41",
+        "Retén de inserto",
+        "No publicada",
+        ""
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · variantes de columna y volante",
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6/steering/steering-wheel",
+    "publisher": "AudiPartsGiant · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "A6 USA; colores, ajuste y calefacción sin asignar.",
+    "rows": [
+      [
+        "4",
+        "4G0953512CBD6",
+        "Cubierta inferior",
+        "No publicada",
+        "Manual; marrón"
+      ],
+      [
+        "4",
+        "4G0953512E6PS",
+        "Cubierta inferior",
+        "No publicada",
+        "Eléctrica; negra"
+      ],
+      [
+        "4",
+        "4G0953512EAZ3",
+        "Cubierta inferior",
+        "No publicada",
+        "Eléctrica; gris acero"
+      ],
+      [
+        "4",
+        "4G0953512EBD6",
+        "Cubierta inferior",
+        "No publicada",
+        "Eléctrica; marrón"
+      ],
+      [
+        "—",
+        "4G0419091BA1KT",
+        "Volante estándar",
+        "No publicada",
+        "Sin levas/calefacción; negro"
+      ],
+      [
+        "—",
+        "4G0419091BB1KT",
+        "Volante estándar",
+        "No publicada",
+        "Sin levas; calefactado; negro"
+      ]
+    ]
+  },
+  {
+    "group": "Carrocería · tapón de batería",
+    "source": "https://www.audiusaparts.com/v/2013/audi/a6-quattro/electrical--hardware-fasteners-and-fittings?assembly=8",
+    "publisher": "AudiUSAParts · catálogo USA 2013",
+    "checked": "2026-12-30",
+    "scope": "USA; incluido en batería según catálogo.",
+    "rows": [
+      [
+        "2",
+        "000915506",
+        "Tapón de batería",
+        "No publicada",
+        ""
+      ]
+    ]
   }
 ];
