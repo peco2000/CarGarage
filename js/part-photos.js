@@ -52,7 +52,7 @@ function gallery(container, items, name, base) {
 }
 export function partPhotos({key,name,photos=[],base}) {
   const section=element('section');section.className='atlas-photos';section.setAttribute('aria-label','Fotos de '+name);
-  section.append(element('h3','Fotos reales'));
+  section.append(element('h3','Fotos e imágenes de referencia'));
   const host=element('div'),status=element('p');status.className='atlas-small';
   const upload=element('label','Agregar foto de mi pieza'),input=element('input');upload.className='atlas-photo-upload';input.type='file';input.accept='image/jpeg,image/png,image/webp';input.setAttribute('aria-label','Agregar foto de '+name);upload.append(input);
   const remove=element('button','Quitar mi foto local');remove.type='button';remove.hidden=true;
@@ -64,7 +64,7 @@ export function partPhotos({key,name,photos=[],base}) {
     const items=[...photos];
     if(own?.blob&&section.isConnected){cleanup.observe(document.body,{childList:true,subtree:true});url=URL.createObjectURL(own.blob);items.unshift({url,caption:'Foto aportada para esta pieza. Guardada sólo en este navegador; la asociación no verifica la referencia OE.',credit:'Tu foto local',kind:'own'});}
     gallery(host,items,name,base);remove.hidden=!own;
-    status.textContent=items.length?(photos.some(p=>!p.local)?'Las fotos comerciales requieren conexión y se muestran desde el proveedor. Las alternativas de otras marcas se identifican en su pie.':''):'Todavía no hay una fotografía identificada de esta pieza. Podés agregar la tuya.';
+    status.textContent=items.length?(photos.some(p=>!p.local)?'Las imágenes de proveedores requieren conexión. El pie distingue piezas usadas de otras unidades y productos comerciales alternativos.':''):'Todavía no hay una fotografía identificada de esta pieza. Podés agregar la tuya.';
   }
   input.addEventListener('change',async()=>{
     const file=input.files?.[0];if(!file)return;

@@ -1,5 +1,6 @@
 // Which car is on show, and all of its data. Everything else gets the data from here, never from a car's folder.
 import cars from '../cars/index.js';
+import { localize } from './language.js';
 
 const KEY = 'shown-car';
 const chosen = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
@@ -33,10 +34,10 @@ export const files = Object.fromEntries(Object.entries(data.areas.files).map(([k
 export const pathsFile = shown.at + 'model/paths.json';
 // Optional self-contained technical content for a car. Existing cars need no new data files.
 export const handbook = await import(`../${shown.at}data/handbook.js`).then(m => m.default).catch(() => null);
-export const catalog = await import(`../${shown.at}data/catalog.js`).then(m => m.default).catch(() => []);
+export const catalog = localize(await import(`../${shown.at}data/catalog.js`).then(m => m.default).catch(() => []));
 for (const record of catalog) if (parts[record.modelPart]) {
   parts[record.modelPart].number = record.number;
   parts[record.modelPart].specs = [...(parts[record.modelPart].specs || []), ['Compatibilidad con esta unidad', record.fitment, 'check']];
 }
 
-export const photoLibrary = await import(`../${shown.at}data/photos.js`).then(m => m.default).catch(() => ({products:{}, assemblies:{}}));
+export const photoLibrary = localize(await import(`../${shown.at}data/photos.js`).then(m => m.default).catch(() => ({products:{}, assemblies:{}})));

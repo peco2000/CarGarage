@@ -69,3 +69,11 @@ export function startLanguage(translations) {
   });
   observer.observe(document.body, {subtree:true, childList:true, characterData:true, attributes:true, attributeFilter:['aria-label','placeholder','alt','title']});
 }
+
+// Translate authored data without changing identifiers, source URLs or the original records.
+export function localize(value) {
+  if (Array.isArray(value)) return value.map(localize);
+  if (!value || typeof value !== 'object') return value;
+  const translated = {...value, ...(value.translations?.[language] || {})};
+  return Object.fromEntries(Object.entries(translated).map(([key, item]) => [key, key === 'translations' ? item : localize(item)]));
+}

@@ -20,8 +20,8 @@ Abre el atlas en el navegador y sirve los archivos sólo en la computadora local
 
 - Atlas con rotación, zoom, capas, selección, búsqueda, aislamiento y separación visual de conjuntos.
 - Cuatro archivos 3D con 197 objetos gráficos seleccionables.
-- 1643 referencias OE documentadas, con posiciones, cantidades y condiciones de aplicación cuando la fuente las publica.
-- Fotografías comerciales para 13 referencias, con fuente y fabricante anunciado; ampliación dentro de la app. Requieren conexión.
+- 2493 referencias OE documentadas, con posiciones, cantidades y condiciones de aplicación cuando la fuente las publica.
+- Imágenes de proveedores para 1313 referencias, incluidas fotos de piezas usadas de otras unidades y productos comerciales identificados. Se amplían dentro de la app y requieren conexión.
 - Fotos propias por pieza guardadas sólo en el navegador, sin publicación.
 - Panel de cobertura por conjunto, con referencias cargadas y sistemas pendientes; sin porcentaje estimado.
 - Trece capítulos locales y una guía de cubiertas decorativas del motor.
@@ -42,3 +42,5 @@ Estas comprobaciones revisan datos y estructura; no certifican exactitud mecáni
 ## Créditos y licencias
 
 Se conservan las licencias y atribuciones del proyecto original: código MIT; modelos y biblioteca bajo CC BY-SA 4.0, según los archivos de licencia incluidos. Esta adaptación agrega el perfil Audi, modelos paramétricos, atlas y contenido local. No está afiliada a Audi. Se incluye una foto exterior de dominio público, con atribución. Las fotos comerciales se muestran desde el proveedor. No se incluyen manuales de terceros ni identificadores privados del vehículo.
+
+El atlas y la ficha ofrecen un selector English / Español. El idioma inicial es inglés; la preferencia se conserva en el navegador y `?lang=en` / `?lang=es` permite elegirlo por enlace. La interfaz está traducida; las entradas técnicas sin traducción conservan su español original, indicado en pantalla.

@@ -65,19 +65,36 @@ const researched = groups.flatMap(([path, group, application, rows]) => rows.map
  source: 'https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/' + path,
  checked: '2026-12-29',
 })));
-const extraRecords = extra.flatMap(({source, group, scope, rows, checked}) => rows.map(([position, number, name, quantity, note]) => ({
+const extraRecords = extra.flatMap(({source, group, scope, rows, checked, translations}) => rows.map(([position, number, name, quantity, note]) => ({
  number, name, group, position, quantity, side: note || 'Sin indicación adicional',
+ ...(translations?.en ? {translations:{en:{name:translations.en.name, group:translations.en.group,
+  position:position==='No publicada'?'Not published':position, quantity:quantity==='No publicada'?'Not published':quantity,
+  side:translations.en.note, fitment:translations.en.scope+' Fitment on this car requires factory identification, PR codes and the installed revision.',
+  geometry:'No individually verified mesh'}}} : {}),
  fitment: scope.replace(/[.\s]+$/, '') + '. Aplicación a la unidad pendiente de identificación de fábrica, PR y revisión montada.',
  geometry: 'Sin malla individual verificada', source, checked: checked || '2026-12-29',
 })));
 const unique = new Map();
 for (const row of [...initial, ...researched, ...extraRecords]) {
  const key = row.number.replace(/[^a-z0-9]/gi, '').toUpperCase();
- const application = { group:row.group || 'Carrocería', position:row.position, quantity:row.quantity, note:row.side, fitment:row.fitment, source:row.source };
- if (unique.has(key)) unique.get(key).applications.push(application);
+ const application = { group:row.group || 'Carrocería', position:row.position, quantity:row.quantity, note:row.side, fitment:row.fitment, source:row.source, ...(row.translations ? {translations:{en:{group:row.translations.en.group,position:row.translations.en.position,quantity:row.translations.en.quantity,note:row.translations.en.side,fitment:row.translations.en.fitment}}} : {}) };
+ if (unique.has(key)) {
+  const record=unique.get(key); record.applications.push(application);
+ }
  else unique.set(key, {...row, applications:[application], photos:photos.products[key] || []});
 }
 // A link to the existing schematic envelope is not a VIN fitment confirmation.
 const links = { '4G0831051':'front_door_left', '4G0831052':'front_door_right', '4G5833051':'rear_door_left', '4G5833052':'rear_door_right', '4G0823029A':'hood', '4G0821101':'fender_left', '4G0821102':'fender_right', '4G5827023C':'trunk_lid', '4G0133836R':'airbox', '06E103011BS':'engine_block', '4G0133843':'air_filter', '06E121111AL':'thermostat', '03C906051F':'charge_pressure_sensor_rear', '06E103213':'breather_line' };
-for (const [code, part] of Object.entries(links)) if (unique.has(code)) {unique.get(code).modelPart = part;unique.get(code).geometry='Malla ilustrativa; forma y posición aproximadas, sin validar sobre la unidad.';}
+Object.assign(links, {
+ '06E103065Q':'cylinder_head_left', '06E103066P':'cylinder_head_right',
+ '06E103471P':'valve_cover_left', '06E103472N':'valve_cover_right',
+ '06E103600C':'oil_pan', '06E145601L':'supercharger', '4G0121403G':'coolant_tank',
+});
+for (const [code, part] of Object.entries(links)) if (unique.has(code)) {unique.get(code).modelPart = part;unique.get(code).geometry='Malla ilustrativa; forma y posición aproximadas, sin validar sobre la unidad.';if(unique.get(code).translations?.en)unique.get(code).translations.en.geometry='Illustrative mesh; approximate shape and position, unverified on this car.';}
+const coil = unique.get('06E905115G');
+if (coil) {
+ coil.modelParts = ['left','right'].flatMap(side => [0,1,2].map(index => 'ignition_coil_'+side+'_'+index));
+ coil.modelPart = coil.modelParts[0];
+ coil.geometry = 'Seis bobinas ilustrativas de la misma función; referencia y fabricante montados pendientes de confirmar.';
+}
 export default [...unique.values()];

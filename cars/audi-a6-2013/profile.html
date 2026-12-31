@@ -35,7 +35,9 @@ startLanguage(translations);
 </script><script src="../../js/boot.js"></script><script type="module">
 import car from './data/car.js';
 import references, { checked } from './data/references.js';
-import catalog from './data/catalog.js';
+import sourceCatalog from './data/catalog.js';
+import { localize } from '../../js/language.js';
+const catalog = localize(sourceCatalog);
 for (const [label, value, status] of car.profile) {
   const row = document.createElement('div'), term = document.createElement('dt'), description = document.createElement('dd'), note = document.createElement('small');
   term.textContent = label; description.textContent = value; note.textContent = status;
@@ -52,7 +54,7 @@ for (const item of catalog) {
   const heading = document.createElement('h3'); heading.textContent = `${item.number} · ${item.name}`;
   const facts = document.createElement('p'); facts.textContent = `${item.side}. Referencia previa publicada: ${(item.previous||[]).join(', ') || 'No documentada'}.`;
   const status = document.createElement('p'); status.textContent = `${item.fitment}. ${item.geometry}.`;
-  const source = document.createElement('a'); source.href = item.source; source.textContent = 'Ficha LLLParts'; source.target = '_blank'; source.rel = 'noopener noreferrer';
+  const source = document.createElement('a'); source.href = item.source; source.textContent = 'Ficha del proveedor'; source.target = '_blank'; source.rel = 'noopener noreferrer';
   const crosscheck = document.createElement('a'); crosscheck.href = item.crosscheck || item.source; crosscheck.textContent = 'Contraste de catálogo'; crosscheck.target = '_blank'; crosscheck.rel = 'noopener noreferrer';
   const links = document.createElement('p'); links.append(source); if(item.crosscheck)links.append(' · ', crosscheck);
   card.append(heading, facts, status, links); document.getElementById('catalog').append(card);

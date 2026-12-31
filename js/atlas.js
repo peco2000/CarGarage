@@ -32,7 +32,7 @@ function resetGuide() {
 }
 function welcome() {
   const r = $('atlas-reader'); r.replaceChildren(el('div','TU BIBLIOTECA DE TALLER','atlas-eyebrow'),el('h2','Explorá el auto por conjuntos'),el('p','Seleccioná una pieza del modelo o de la lista. Abrí Manual para leer el contenido técnico sin salir de esta pantalla. Las Guías ofrecen operaciones paso a paso incorporadas.'),badge('Alcance parcial, visible y documentado'),el('p',content.limitation));
-  r.append(el('h3','Qué contiene esta versión'),facts([['Referencias OE',String(catalog.length)],['Referencias con foto comercial',String(catalog.filter(c=>c.photos?.length).length)],['Objetos visuales',String(Object.keys(parts).length)],['Conjuntos',String(Object.keys(files).length)],['Capítulos locales',String(content.chapters.length)],['Guías locales',String(content.guides.length)]]));
+  r.append(el('h3','Qué contiene esta versión'),facts([['Referencias OE',String(catalog.length)],['Referencias con imagen de proveedor',String(catalog.filter(c=>c.photos?.length).length)],['Objetos visuales',String(Object.keys(parts).length)],['Conjuntos',String(Object.keys(files).length)],['Capítulos locales',String(content.chapters.length)],['Guías locales',String(content.guides.length)]]));
   const coverage = content.chapters.find(chapter => chapter.id === content.coverageChapter);
   if (coverage) r.append(button('Ver cobertura del catálogo',()=>openChapter(coverage),'atlas-related'));
   const photos = el('details'); photos.append(el('summary','Cómo se construyó el modelo'));
@@ -43,9 +43,10 @@ function welcome() {
 function selectPart(id) {
   if (!id || !parts[id]) return;
   selected = id; viewer?.select(id);
-  const p = parts[id], r = $('atlas-reader'), record=catalog.find(c=>c.modelPart===id);
+  const p = parts[id], r = $('atlas-reader'), record=catalog.find(c=>c.modelPart===id || c.modelParts?.includes(id));
   r.replaceChildren(el('div',labels[p.file] || p.file,'atlas-eyebrow'),el('h2',p.name),badge('Geometría aproximada'));
-  r.append(partPhotos({key:record?'oe:'+codeKey(record.number):'part:'+id,name:p.name,photos:record?.photos?.length?record.photos:(photoLibrary.assemblies[p.file]||[]),base:new URL('../'+shown.at,import.meta.url)}));
+  const photoKey = record ? 'oe:'+codeKey(record.number)+(record.modelParts?.length?':part:'+id:'') : 'part:'+id;
+  r.append(partPhotos({key:photoKey,name:p.name,photos:record?.photos?.length?record.photos:(photoLibrary.assemblies[p.file]||[]),base:new URL('../'+shown.at,import.meta.url)}));
   r.append(el('p',p.does),facts(p.specs?.map(([a,b])=>[a,b])));
   r.append(el('h3','Número de pieza Audi / OE'));
   if(record)r.append(button(record.number,()=>openCatalog(record),'atlas-oe-number'),el('p','Referencia documentada en catálogo; no confirma que sea la pieza montada en tu auto.'));
@@ -110,10 +111,10 @@ function drawList() {
     list.append(el('p',`${catalog.length} referencias documentadas. Catálogo parcial; las variantes no equivalen a piezas instaladas.`,'atlas-small'));
     const filters=el('div',null,'atlas-catalog-filters'),groupSelect=el('select');groupSelect.setAttribute('aria-label','Filtrar catálogo por conjunto');
     for(const name of ['',...new Set(catalog.flatMap(c=>(c.applications||[{group:c.group}]).map(a=>a.group)).filter(Boolean))]){const option=el('option',name||'Todos los conjuntos');option.value=name;groupSelect.append(option);}groupSelect.value=catalogGroup;groupSelect.addEventListener('change',()=>{catalogGroup=groupSelect.value;drawList();});
-    const photoFilter=el('label'),check=el('input');check.type='checkbox';check.checked=photoOnly;check.addEventListener('change',()=>{photoOnly=check.checked;drawList();});photoFilter.append(check,document.createTextNode('Con foto comercial'));filters.append(groupSelect,photoFilter);list.append(filters);
+    const photoFilter=el('label'),check=el('input');check.type='checkbox';check.checked=photoOnly;check.addEventListener('change',()=>{photoOnly=check.checked;drawList();});photoFilter.append(check,document.createTextNode('Con imagen de proveedor'));filters.append(groupSelect,photoFilter);list.append(filters);
     const matches=catalog.filter(c=>(!catalogGroup||c.applications?.some(a=>a.group===catalogGroup))&&(!photoOnly||c.photos?.length)).filter(c=>normalize([c.name,c.group||'',c.side||'',c.fitment,...(c.applications||[]).map(a=>a.group+' '+a.note+' '+a.fitment)].join(' ')).includes(q)||codeKey(c.number).includes(codeKey(q))||(c.previous||[]).some(n=>codeKey(n).includes(codeKey(q))));
     for(const record of matches){const b=button('',()=>openCatalog(record),'atlas-list-row');
-      if(record.photos?.length){const image=el('img');image.src=record.photos[0].url;image.alt='Foto comercial de '+record.name;image.loading='lazy';image.referrerPolicy='no-referrer';image.className='atlas-catalog-thumb';image.addEventListener('error',()=>image.hidden=true);b.append(image);}
+      if(record.photos?.length){const image=el('img');image.src=record.photos[0].url;image.alt='Imagen de proveedor de '+record.name;image.loading='lazy';image.referrerPolicy='no-referrer';image.className='atlas-catalog-thumb';image.addEventListener('error',()=>image.hidden=true);b.append(image);}
       b.append(el('strong',record.number),el('small',record.name+(record.group ? ' · '+record.group : '')+(record.photos?.length?' · Foto':'')));list.append(b);}
     if(!matches.length)list.append(el('p','No hay una referencia documentada para esa búsqueda.'));
   }else{

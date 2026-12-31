@@ -123,7 +123,7 @@ export default {
   "Número de motor y código": "Engine number and code",
   "Consulta del VIN": "VIN research",
   "Caja": "Transmission",
-  "Ficha LLLParts": "Supplier listing",
+  "Ficha del proveedor": "Supplier listing",
   "Contraste de catálogo": "Catalogue cross-check",
   "No hay referencias para esa búsqueda.": "No references match this search.",
   "No publicada": "Not published",
