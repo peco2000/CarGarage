@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A6 Garage · Tu vehículo</title>
@@ -16,7 +16,7 @@
 <div class="notice"><strong>Atlas parcial · exterior por referencia fotográfica.</strong><br>Se revisaron fotos de otro A6 C7 2013 para construir el exterior. Los internos son esquemáticos; no hay fotogrametría de esta unidad ni un desarme mecánico completo validado.</div>
 <h2>Configuración registrada</h2><dl id="profile"></dl>
 <h2>Estado de las funciones para el Audi</h2><div class="grid">
-<section class="card"><h3>Disponible</h3><p>Atlas en español con 197 objetos visuales, cuatro conjuntos, selección, ocultación, aislamiento y vista explotada. Once capítulos locales y una guía de siete pasos. Funciona con los archivos locales del paquete, sin descargar contenido técnico de otros sitios.</p></section>
+<section class="card"><h3>Disponible</h3><p>Atlas con selector inglés/español, 197 objetos visuales, cuatro conjuntos, selección, ocultación, aislamiento y vista explotada. Trece capítulos locales y una guía de siete pasos. Funciona con los archivos locales del paquete, sin descargar contenido técnico de otros sitios.</p></section>
 <section class="card"><h3>Pendiente</h3><p>Desarme completo: internos de motor y caja, fijaciones y conexiones, mazos, procedimientos dependientes de variante, pares y ángulos, herramientas especiales y comprobaciones de montaje. La vista explotada no indica el orden de extracción.</p></section>
 </div>
 <h2>Resultado de la búsqueda técnica</h2><dl id="findings"></dl>
@@ -28,7 +28,11 @@
 <h2>Qué falta confirmar</h2><p>Cuarta letra del código de motor, código específico de caja, mercado de origen y códigos PR. Los decodificadores públicos consultados no resolvieron esa identificación. La fuente de fábrica o una identificación de taller sigue siendo necesaria antes de activar procedimientos dependientes de variante. El desarrollo del resto de la biblioteca puede continuar con las fuentes localizadas.</p>
 <p>La calibración Stage 1 queda documentada como modificación declarada. No se asignan cifras de rendimiento ni se cambian especificaciones de servicio sin una fuente.</p>
 <footer>Adaptación de <a href="https://github.com/iprotsiuk/garage">Garage, por iprotsiuk y colaboradores</a>. Código MIT; biblioteca y modelo derivado CC BY-SA 4.0. Modificado para Audi A6 2013. Proyecto independiente, sin afiliación con Audi. No se almacena el VIN.</footer>
-</main><script src="../../js/boot.js"></script><script type="module">
+</main><script type="module">
+import translations from './data/languages.js';
+import { startLanguage } from '../../js/language.js';
+startLanguage(translations);
+</script><script src="../../js/boot.js"></script><script type="module">
 import car from './data/car.js';
 import references, { checked } from './data/references.js';
 import catalog from './data/catalog.js';
