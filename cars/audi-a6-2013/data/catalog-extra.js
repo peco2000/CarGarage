@@ -33685,5 +33685,749 @@ export default [
         "Lado no publicado. Denominación del proveedor: Exterior Door Handle Release / Bowden Cable. El contenido del lote usado no define la cantidad de montaje."
       ]
     ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-c7-11-17-rs6-rear-bose-speaker-grille-trim-left-4g0035435a-4pk",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · altavoces de puertas",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. BOSE; acabado 4PK negro soul. A6 C7 2011–2017. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Rear left BOSE speaker grille",
+        "group": "Body · door speakers",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. BOSE; 4PK soul black finish. A6 C7 2011–2017. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "BOSE; 4PK soul black finish. A6 C7 2011–2017."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0035435A4PK",
+        "Rejilla del altavoz trasero izquierdo BOSE",
+        "No publicada",
+        "BOSE; acabado 4PK negro soul. A6 C7 2011–2017."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-s6-rs6-c7-front-door-speaker-grille-cover-right-4g0035420a-4pk",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · altavoces de puertas",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. BOSE; acabado 4PK. A6 C7 2011–2018. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Front right BOSE speaker grille",
+        "group": "Body · door speakers",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. BOSE; 4PK finish. A6 C7 2011–2018. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "BOSE; 4PK finish. A6 C7 2011–2018."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0035420A4PK",
+        "Rejilla del altavoz delantero derecho BOSE",
+        "No publicada",
+        "BOSE; acabado 4PK. A6 C7 2011–2018."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-s6-allroad-a7-2011-2018-rear-underbody-brace-4g0803183a",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · piso y protecciones",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Conecta la chapa del piso por debajo del auto; posición trasera. A6 2011–2018. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Rear floor reinforcing brace",
+        "group": "Body · floor and shields",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Connects the floor plate under the car; rear position. A6 2011–2018. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Connects the floor plate under the car; rear position. A6 2011–2018."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0803183A",
+        "Tirante trasero de refuerzo del piso",
+        "No publicada",
+        "Conecta la chapa del piso por debajo del auto; posición trasera. A6 2011–2018."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/audi-a6-s6-rs7-c7-a7-s7-rs7-volume-control-adjustment-knob-4g0919070",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · mandos y multimedia",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Perilla de consola en cromo satinado. A6 C7 2011–2018; revisión del equipo pendiente. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Console volume adjustment knob",
+        "group": "Body · controls and multimedia",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Satin chrome console knob. A6 C7 2011–2018; equipment revision unconfirmed. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Satin chrome console knob. A6 C7 2011–2018; equipment revision unconfirmed."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0919070",
+        "Perilla de volumen de la consola",
+        "No publicada",
+        "Perilla de consola en cromo satinado. A6 C7 2011–2018; revisión del equipo pendiente."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-rs6-2013-2018-a7-rs7-diagnosis-interface-control-unit-4g8907468k",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · módulos eléctricos",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. A6 2013–2018; depende de variante y configuración electrónica. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Diagnostic interface control unit",
+        "group": "Body · electrical modules",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. A6 2013–2018; variant and electronic configuration must be confirmed. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "A6 2013–2018; variant and electronic configuration must be confirmed."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G8907468K",
+        "Unidad de interfaz de diagnóstico",
+        "No publicada",
+        "A6 2013–2018; depende de variante y configuración electrónica."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-rs6-c7-11-18-a7-rs7-11-18-heater-controls-rotary-knob-4g0819129",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · calefacción y climatización",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Para climatizador de cuatro zonas. A6 C7 2011–2018. La cantidad comercial no define la de montaje. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Climate control rotary knob",
+        "group": "Body · heating and climate control",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. For four-zone climate control. A6 C7 2011–2018. Retail quantity does not define installation quantity. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "For four-zone climate control. A6 C7 2011–2018. Retail quantity does not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0819129",
+        "Perilla giratoria de climatización",
+        "No publicada",
+        "Para climatizador de cuatro zonas. A6 C7 2011–2018. La cantidad comercial no define la de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-rs6-c7-2013-18-headlight-washer-lift-cylinder-right-4g0955102a",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · limpiaparabrisas y lavados",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Lado derecho. Requiere sistema lavafaros. A6 C7 2013–2018. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Right headlight washer lift cylinder",
+        "group": "Body · wipers and washers",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Right side. Requires headlight washers. A6 C7 2013–2018. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Right side. Requires headlight washers. A6 C7 2013–2018."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0955102A",
+        "Cilindro elevador derecho del lavafaros",
+        "No publicada",
+        "Lado derecho. Requiere sistema lavafaros. A6 C7 2013–2018."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/audi-a6-s6-a7-2011-2018-sticky-pads-for-rear-bumper-4g0807295",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · fijaciones y paragolpes",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Para paragolpes trasero. A6 2011–2018; contenido comercial no equivale a cantidad por auto. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Rear bumper adhesive pads",
+        "group": "Body · fasteners and bumpers",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. For the rear bumper. A6 2011–2018; retail contents are not a per-car quantity. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "For the rear bumper. A6 2011–2018; retail contents are not a per-car quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0807295",
+        "Almohadillas adhesivas del paragolpes trasero",
+        "No publicada",
+        "Para paragolpes trasero. A6 2011–2018; contenido comercial no equivale a cantidad por auto."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/audi-a6-a7-rs6-rs7-2013-2018-headlight-washer-pump-hose-4g0955667c",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · limpiaparabrisas y lavados",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Conexión a la bomba; requiere lavafaros. A6 2013–2018. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Headlight washer pump hose",
+        "group": "Body · wipers and washers",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Pump connection; requires headlight washers. A6 2013–2018. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Pump connection; requires headlight washers. A6 2013–2018."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0955667C",
+        "Manguera de la bomba de lavafaros",
+        "No publicada",
+        "Conexión a la bomba; requiere lavafaros. A6 2013–2018."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-saloon-2011-2014-rear-inner-led-tail-light-left-4g5945093a",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · iluminación del sedán",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. En tapa de baúl, lado izquierdo. Exclusiva del sedán 2011–2014; verificar tipo de luz y mercado. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Sedan left inner LED tail light",
+        "group": "Body · sedan lighting",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Left side of trunk lid. Sedan 2011–2014 only; verify lighting type and market. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Left side of trunk lid. Sedan 2011–2014 only; verify lighting type and market."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G5945093A",
+        "Luz LED trasera interior izquierda del sedán",
+        "No publicada",
+        "En tapa de baúl, lado izquierdo. Exclusiva del sedán 2011–2014; verificar tipo de luz y mercado."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-s6-rs6-c7-2011-18-wing-mirror-glass-right-4g0857536b",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · espejos exteriores",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Cristal calefaccionado derecho. A6 C7 2011–2018; verificar curvatura, conectores y homologación. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Heated right mirror glass",
+        "group": "Body · exterior mirrors",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Heated right mirror glass. A6 C7 2011–2018; verify curvature, connectors and approval. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Heated right mirror glass. A6 C7 2011–2018; verify curvature, connectors and approval."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0857536B",
+        "Cristal calefaccionado del espejo derecho",
+        "No publicada",
+        "Cristal calefaccionado derecho. A6 C7 2011–2018; verificar curvatura, conectores y homologación."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-rs6-2011-2018-a7-rs7-11-18-a8-coolant-reservoir-tank-4g0121403ag",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Motor · refrigeración y depósito",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. A6 2011–2018. El proveedor publica como referencias anteriores 4G0121403D, 4G0121403G y 4G0121403AC; la sustitución de esta unidad requiere confirmación. No incluye tapa. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Coolant reservoir without cap",
+        "group": "Engine · cooling and reservoir",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. A6 2011–2018. The supplier lists 4G0121403D, 4G0121403G and 4G0121403AC as previous references; confirm supersession for this car. Cap not included. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "A6 2011–2018. The supplier lists 4G0121403D, 4G0121403G and 4G0121403AC as previous references; confirm supersession for this car. Cap not included."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0121403AG",
+        "Depósito de refrigerante sin tapa",
+        "No publicada",
+        "A6 2011–2018. El proveedor publica como referencias anteriores 4G0121403D, 4G0121403G y 4G0121403AC; la sustitución de esta unidad requiere confirmación. No incluye tapa."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/audi-a6-s6-2011-2014-coolant-tank-breather-line-rear-4g0121081dm",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Motor · refrigeración y depósito",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. En la parte trasera del depósito. A6 2011–2014; confirmar conexiones y variante de motor. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Rear coolant reservoir breather line",
+        "group": "Engine · cooling and reservoir",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. At the rear of the reservoir. A6 2011–2014; confirm connections and engine variant. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "At the rear of the reservoir. A6 2011–2014; confirm connections and engine variant."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0121081DM",
+        "Conducto trasero de ventilación del depósito de refrigerante",
+        "No publicada",
+        "En la parte trasera del depósito. A6 2011–2014; confirmar conexiones y variante de motor."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/audi-a6-s6-rs6-c7-11-18-windscreen-side-seal-trim-right-4g0854328b-01c",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · cristales y sellos",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Lado derecho; referencia completa con acabado 01C negro satinado. A6 C7 2011–2018. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Right windshield water deflector",
+        "group": "Body · glass and seals",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Right side; complete reference with 01C satin black finish. A6 C7 2011–2018. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Right side; complete reference with 01C satin black finish. A6 C7 2011–2018."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0854328B01C",
+        "Deflector de agua derecho del parabrisas",
+        "No publicada",
+        "Lado derecho; referencia completa con acabado 01C negro satinado. A6 C7 2011–2018."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/genuine-audi-a6-s6-rs6-2011-2018-wing-mirror-lower-trim-right-4g0858524-01c",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · espejos exteriores",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Lado derecho; acabado 01C negro satinado. A6 2011–2018; confirmar carcasa y equipamiento. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Right lower mirror trim",
+        "group": "Body · exterior mirrors",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Right side; 01C satin black finish. A6 2011–2018; confirm housing and equipment. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Right side; 01C satin black finish. A6 2011–2018; confirm housing and equipment."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G085852401C",
+        "Moldura inferior del espejo derecho",
+        "No publicada",
+        "Lado derecho; acabado 01C negro satinado. A6 2011–2018; confirmar carcasa y equipamiento."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/audi-a6-c7-2011-2014-centre-lower-front-bumper-grille-4g0807683",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · fijaciones y paragolpes",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. A6 C7 2011–2014. Confirmar paragolpes, fijaciones y acabado antes de seleccionar. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Lower centre front bumper grille",
+        "group": "Body · fasteners and bumpers",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. A6 C7 2011–2014. Confirm bumper, fasteners and finish before selecting. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "A6 C7 2011–2014. Confirm bumper, fasteners and finish before selecting."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0807683",
+        "Rejilla central inferior del paragolpes delantero",
+        "No publicada",
+        "A6 C7 2011–2014. Confirmar paragolpes, fijaciones y acabado antes de seleccionar."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.partshaus.co.uk/products/audi-a6-c7-2011-2014-fog-light-trim-grille-front-right-4g0807246",
+    "publisher": "Partshaus · ficha comercial de repuesto anunciado Genuine",
+    "checked": "2027-01-01",
+    "group": "Carrocería · fijaciones y paragolpes",
+    "scope": "Ficha comercial de Partshaus; A6 en el intervalo publicado que incluye 2013. Delantera derecha. A6 C7 2011–2014; confirmar paragolpes y equipamiento. La referencia es candidata; confirmar PR, mercado y revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Front right fog light trim",
+        "group": "Body · fasteners and bumpers",
+        "scope": "Partshaus commercial listing; A6 within the published date range including 2013. Front right. A6 C7 2011–2014; confirm bumper and equipment. Candidate reference; confirm PR codes, market and installed revision.",
+        "note": "Front right. A6 C7 2011–2014; confirm bumper and equipment."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G0807246",
+        "Moldura del antiniebla delantero derecho",
+        "No publicada",
+        "Delantera derecha. A6 C7 2011–2014; confirmar paragolpes y equipamiento."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/coolant-reservoir-tank-bottle-cap-3b0121321-ps1063/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Refrigeración del V6 y calefacción",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Coolant Reservoir / Tank / Bottle Cap",
+        "group": "V6 cooling and heating",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Coolant Reservoir / Tank / Bottle Cap. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "3B0121321",
+        "Depósito de refrigerante o su conducto",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Coolant Reservoir / Tank / Bottle Cap. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/headlight-washer-pump-3b0955681a-ps7660/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Limpiaparabrisas y lavados",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada. Condiciones publicadas: Con lavafaros; Sin lavafaros.",
+    "translations": {
+      "en": {
+        "name": "Headlight Washer Pump",
+        "group": "Wipers and washers",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision. Published conditions: With headlight washers; Without headlight washers.",
+        "note": "Side not published. Supplier designation: Headlight Washer Pump. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "3B0955681A",
+        "Bomba de lavafaros",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Headlight Washer Pump. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/tail-light-wiring-harness-connector-pigtail-3b0972724-ps67677/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Iluminación y módulos de ópticas",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Tail Light Wiring Harness Connector / Pigtail",
+        "group": "Lighting and lamp modules",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Left, Right. Supplier designation: Tail Light Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "3B0972724",
+        "Conector de cableado",
+        "No publicada",
+        "Izquierdo, Derecho. Denominación del proveedor: Tail Light Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/2-pin-secondary-air-pump-wiring-harness-connector-pigtail-3b0973752a-ps67068/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "2-PIN Secondary Air Pump Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 2-PIN Secondary Air Pump Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "3B0973752A",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 2-PIN Secondary Air Pump Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/door-plug-cap-4b0837491b-ps53698/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Fijaciones y herramientas",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Door Plug / Cap",
+        "group": "Fasteners and service tools",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Front, Left, Rear, Right. Supplier designation: Door Plug / Cap. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4B0837491B",
+        "Tapón de puerta",
+        "No publicada",
+        "Delantero, Izquierdo, Trasero, Derecho. Denominación del proveedor: Door Plug / Cap. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/tail-light-lamp-wiring-harness-connector-4b0973712-ps7141/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Iluminación y módulos de ópticas",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Tail Light / Lamp Wiring Harness Connector",
+        "group": "Lighting and lamp modules",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Left, Right. Supplier designation: Tail Light / Lamp Wiring Harness Connector. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4B0973712",
+        "Conector de cableado",
+        "No publicada",
+        "Izquierdo, Derecho. Denominación del proveedor: Tail Light / Lamp Wiring Harness Connector. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/tail-light-wiring-connector-pigtail-4b0973712a-ps2447/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Tail Light Wiring Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Left, Right. Supplier designation: Tail Light Wiring Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4B0973712A",
+        "Conector de cableado",
+        "No publicada",
+        "Izquierdo, Derecho. Denominación del proveedor: Tail Light Wiring Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/engine-ignition-coil-wiring-harness-connector-set-4b0973724-ps52810/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Encendido del V6",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Engine / Ignition Coil Wiring Harness Connector Set",
+        "group": "V6 ignition",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Engine / Ignition Coil Wiring Harness Connector Set. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4B0973724",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Engine / Ignition Coil Wiring Harness Connector Set. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/amplifier-amp-wiring-connector-pigtail-4e0971636-ps20315/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Amplifier / Amp Wiring Connector Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Amplifier / Amp Wiring Connector Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4E0971636",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Amplifier / Amp Wiring Connector Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/54-pin-wire-connector-plug-4e0972144-ps1132/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "54 Pin Wire Connector / Plug",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 54 Pin Wire Connector / Plug. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4E0972144",
+        "Conector de cableado de 54 vías",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 54 Pin Wire Connector / Plug. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/26-pin-wiring-connector-pigtail-4e0972726-ps46962/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "26-PIN Wiring Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 26-PIN Wiring Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4E0972726",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 26-PIN Wiring Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/fuse-panel-holder-4l0941824-ps21737/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Fusibles, relés y soportes eléctricos",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Fuse Panel / Holder",
+        "group": "Fuses, relays and electrical supports",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Fuse Panel / Holder. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4L0941824",
+        "Portafusibles",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Fuse Panel / Holder. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/hood-lock-microswitch-sensor-8d0973822-ps39214/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Capó y accionamiento del cierre",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Hood Lock Microswitch / Sensor",
+        "group": "Hood and release mechanism",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Hood Lock Microswitch / Sensor. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "8D0973822",
+        "Cierre de capó",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Hood Lock Microswitch / Sensor. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/2-pin-wiring-harness-connector-pigtail-8p0973722-ps68586/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "2-PIN Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 2-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "8P0973722",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 2-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
   }
 ];
