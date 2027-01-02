@@ -16119,30 +16119,6 @@ export default [
     }
   },
   {
-    "source": "https://wolfautoparts.com/parts/trunk-tie-down-hook-set-4-1j0864203d-ps14147/",
-    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
-    "checked": "2026-12-31",
-    "group": "Carrocería y accesorios de servicio",
-    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
-    "rows": [
-      [
-        "No publicada",
-        "1J0864203D",
-        "Gancho de carga del baúl",
-        "No publicada",
-        "Lado no publicado. Denominación del proveedor: Trunk Tie Down Hook Set (4). El contenido del lote usado no define la cantidad de montaje."
-      ]
-    ],
-    "translations": {
-      "en": {
-        "name": "Trunk Tie Down Hook Set (4)",
-        "group": "Body and service accessories",
-        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
-        "note": "Side not published. Supplier designation: Trunk Tie Down Hook Set (4). Used lot contents do not define installation quantity."
-      }
-    }
-  },
-  {
     "source": "https://wolfautoparts.com/parts/ecu-engine-module-wiring-connector-pigtail-28-pin-1j0906379b-ps80380/",
     "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
     "checked": "2026-12-31",
@@ -16239,30 +16215,6 @@ export default [
     }
   },
   {
-    "source": "https://wolfautoparts.com/parts/tail-light-wiring-harness-plug-pigtail-1j0973713-ps20537/",
-    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
-    "checked": "2026-12-31",
-    "group": "Mazos y conectores de motor y carrocería",
-    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
-    "rows": [
-      [
-        "No publicada",
-        "1J0973713",
-        "Conector de cableado",
-        "No publicada",
-        "Izquierdo, Trasero. Denominación del proveedor: Tail Light Wiring Harness / Plug / Pigtail. El contenido del lote usado no define la cantidad de montaje."
-      ]
-    ],
-    "translations": {
-      "en": {
-        "name": "Tail Light Wiring Harness / Plug / Pigtail",
-        "group": "Engine and body wiring",
-        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
-        "note": "Left, Rear. Supplier designation: Tail Light Wiring Harness / Plug / Pigtail. Used lot contents do not define installation quantity."
-      }
-    }
-  },
-  {
     "source": "https://wolfautoparts.com/parts/10-pin-wiring-harness-connector-pigtail-1j0973715-ps64239/",
     "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
     "checked": "2026-12-31",
@@ -16283,30 +16235,6 @@ export default [
         "group": "Engine and body wiring",
         "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
         "note": "Side not published. Supplier designation: 10-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
-      }
-    }
-  },
-  {
-    "source": "https://wolfautoparts.com/parts/headlight-headlamp-wiring-harness-connector-1j0973735-ps39145/",
-    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
-    "checked": "2026-12-31",
-    "group": "Mazos y conectores de motor y carrocería",
-    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
-    "rows": [
-      [
-        "No publicada",
-        "1J0973735",
-        "Conector de cableado",
-        "No publicada",
-        "Izquierdo, Derecho. Denominación del proveedor: Headlight / Headlamp Wiring Harness Connector. El contenido del lote usado no define la cantidad de montaje."
-      ]
-    ],
-    "translations": {
-      "en": {
-        "name": "Headlight / Headlamp Wiring Harness Connector",
-        "group": "Engine and body wiring",
-        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
-        "note": "Left, Right. Supplier designation: Headlight / Headlamp Wiring Harness Connector. Used lot contents do not define installation quantity."
       }
     }
   },
@@ -34427,6 +34355,2810 @@ export default [
         "Conector de cableado",
         "No publicada",
         "Lado no publicado. Denominación del proveedor: 2-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/trunk-tie-down-hook-1j0864203d-ps25700/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Baúl, cierres y soportes",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada. Condiciones publicadas: Condición PR publicada: PR-3NZ OR sedán AND PR-0K1; combinación pendiente de confirmar.",
+    "translations": {
+      "en": {
+        "name": "Trunk Tie Down Hook",
+        "group": "Trunk, locks and supports",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision. Published conditions: Published PR condition: PR-3NZ OR sedan AND PR-0K1; combination unconfirmed.",
+        "note": "Side not published. Supplier designation: Trunk Tie Down Hook. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0864203D",
+        "Gancho de carga del baúl",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Trunk Tie Down Hook. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/windshield-wiper-arm-cap-1j0955205-ps5154/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Fijaciones y herramientas",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Windshield Wiper Arm Cap",
+        "group": "Fasteners and service tools",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Windshield Wiper Arm Cap. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0955205",
+        "Tapón de brazo de limpiaparabrisas",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Windshield Wiper Arm Cap. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/4-pin-wiring-harness-connector-pigtail-1j0972704-ps44157/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Iluminación y módulos de ópticas",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "4-PIN Wiring Harness Connector / Pigtail",
+        "group": "Lighting and lamp modules",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 4-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0972704",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 4-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/tail-light-wiring-harness-connector-pigtail-1j0972724-ps83409/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Iluminación y módulos de ópticas",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Tail Light Wiring Harness Connector / Pigtail",
+        "group": "Lighting and lamp modules",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Left, Right. Supplier designation: Tail Light Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0972724",
+        "Conector de cableado",
+        "No publicada",
+        "Izquierdo, Derecho. Denominación del proveedor: Tail Light Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/3-pin-wiring-connector-pigtail-1j0972753-ps55078/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "3-PIN Wiring Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 3-PIN Wiring Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0972753",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 3-PIN Wiring Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/2-pin-wiring-connector-pigtail-1j0972923-ps77258/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "2-PIN Wiring Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 2-PIN Wiring Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0972923",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 2-PIN Wiring Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/32-pin-wiring-connector-pigtail-1j0972977-ps76114/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "32-PIN Wiring Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 32-PIN Wiring Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0972977",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 32-PIN Wiring Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/instrument-cluster-wiring-connector-pigtail-32-pin-1j0972977d-ps28317/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Instrument Cluster Wiring Connector / Pigtail (32-PIN)",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Instrument Cluster Wiring Connector / Pigtail (32-PIN). Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0972977D",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Instrument Cluster Wiring Connector / Pigtail (32-PIN). El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/oil-pressure-switch-sensor-connector-pigtail-1j0973081-ps68919/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Oil Pressure Switch / Sensor Connector Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Oil Pressure Switch / Sensor Connector Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973081",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Oil Pressure Switch / Sensor Connector Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/2-pin-wiring-harness-connector-pigtail-1j0973202-ps67869/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "2-PIN Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 2-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973202",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 2-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/2-pin-wire-wiring-connector-pigtail-1j0973702-ps1475/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "2-PIN Wire / Wiring Connector Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 2-PIN Wire / Wiring Connector Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973702",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 2-PIN Wire / Wiring Connector Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/4-pin-wire-connector-pigtail-1j0973704-ps29334/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "4 Pin Wire Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 4 Pin Wire Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973704",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 4 Pin Wire Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/6-pin-wiring-connector-pigtail-1j0973713-ps51379/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "6-PIN Wiring Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 6-PIN Wiring Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973713",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 6-PIN Wiring Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/8-pin-wiring-harness-connector-pigtail-1j0973714-ps84520/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "8-PIN Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 8-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973714",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 8-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/2-pin-wiring-harness-connector-pigtail-1j0973722a-ps42486/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "2-PIN Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 2-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973722A",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 2-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/6-pin-wiring-harness-connector-pigtail-1j0973726-ps63776/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "6-PIN Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 6-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973726",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 6-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/6-pin-wire-plug-connector-1j0973733-ps24482/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "6 Pin Wire Plug / Connector",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 6 Pin Wire Plug / Connector. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973733",
+        "Conector de cableado de seis vías",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 6 Pin Wire Plug / Connector. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/10-pin-wiring-harness-connector-pigtail-1j0973735-ps71143/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "10-PIN Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 10-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973735",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 10-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/engine-fuel-injector-wiring-harness-connector-set-1j0973833-ps61949/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Engine / Fuel Injector Wiring Harness / Connector Set",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Engine / Fuel Injector Wiring Harness / Connector Set. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1J0973833",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Engine / Fuel Injector Wiring Harness / Connector Set. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/3-pin-wiring-harness-connector-pigtail-3c0973203-ps65852/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Mazos y conectores de motor y carrocería",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "3-PIN Wiring Harness Connector / Pigtail",
+        "group": "Engine and body wiring",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: 3-PIN Wiring Harness Connector / Pigtail. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "3C0973203",
+        "Conector de cableado",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: 3-PIN Wiring Harness Connector / Pigtail. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://wolfautoparts.com/parts/auxiliary-coolant-water-pump-7l0965561-ps10808/",
+    "publisher": "Wolf Auto Parts · ficha pública de repuesto usado",
+    "checked": "2027-01-01",
+    "group": "Refrigeración del V6 y calefacción",
+    "scope": "El vendedor incluye A6 quattro sedán 2013, V6 3.0 sobrealimentado, en su tabla de aplicaciones. Ficha de repuesto usado; no acredita motor CGW, equipamiento, sustituciones ni revisión instalada.",
+    "translations": {
+      "en": {
+        "name": "Auxiliary Coolant / Water Pump",
+        "group": "V6 cooling and heating",
+        "scope": "The supplier lists a 2013 Audi A6 quattro sedan with a supercharged 3.0L V6. A used-part listing does not verify the CGW engine variant, equipment, supersession or installed revision.",
+        "note": "Side not published. Supplier designation: Auxiliary Coolant / Water Pump. Used lot contents do not define installation quantity."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "7L0965561",
+        "Bomba de refrigerante",
+        "No publicada",
+        "Lado no publicado. Denominación del proveedor: Auxiliary Coolant / Water Pump. El contenido del lote usado no define la cantidad de montaje."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/interior-exterior-trim/interior-trim-rear-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lock-switch~4g09621075pr",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado conductor según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left door lock switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Driver Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Driver Side"
+      }
+    },
+    "rows": [
+      [
+        "30",
+        "4G09621075PR",
+        "Interruptor de cierre izquierdo",
+        "No publicada",
+        "Lado conductor según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/interior-exterior-trim/interior-trim-rear-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lock-switch~4g09621085pr",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right door lock switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "30",
+        "4G09621085PR",
+        "Interruptor de cierre derecho",
+        "No publicada",
+        "Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/emission-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~a-i-r-pump~079959231l",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Gasolina, 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Secondary air injection pump",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Gas, 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Gas, 2012-15"
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "079959231L",
+        "Bomba de aire secundario",
+        "No publicada",
+        "Gasolina, 2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/air-fuel-delivery/fuel-injection",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~fuel-rail~06e130089af",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; 3.0L; Izquierdo No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left fuel rail",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; 3.0L; Left Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; 3.0L; Left"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "06E130089AF",
+        "Rampa izquierda de combustible",
+        "No publicada",
+        "A6; 3.0L; Izquierdo"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/air-fuel-delivery/fuel-injection",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~fuel-rail~06e130090aj",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; 3.0L; Derecho No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right fuel rail",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; 3.0L; Right Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; 3.0L; Right"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "06E130090AJ",
+        "Rampa derecha de combustible",
+        "No publicada",
+        "A6; 3.0L; Derecho"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/parking-aid",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~parking-sensor~1s0919275cgru",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6, S6; Delantero; Interior; Negro brillante;A6, S6; Delantero; Interior; Negro mate;A6, S6; Delantero; Interior; Imprimado;A6, S6; Trasero; Lateral GRU es la referencia imprimada; otros acabados de la tabla no identifican esta unidad. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Primed parking sensor",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6, S6; Front; Inner; Black-Glossy;A6, S6; Front; Inner; Matt Black;A6, S6; Front; Inner; Primed;A6, S6; Rear; Side GRU identifies the primed reference; the table also describes other finishes, which do not identify this car. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6, S6; Front; Inner; Black-Glossy;A6, S6; Front; Inner; Matt Black;A6, S6; Front; Inner; Primed;A6, S6; Rear; Side GRU identifies the primed reference; the table also describes other finishes, which do not identify this car."
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "1S0919275CGRU",
+        "Sensor de estacionamiento imprimado",
+        "No publicada",
+        "A6, S6; Delantero; Interior; Negro brillante;A6, S6; Delantero; Interior; Negro mate;A6, S6; Delantero; Interior; Imprimado;A6, S6; Trasero; Lateral GRU es la referencia imprimada; otros acabados de la tabla no identifican esta unidad."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/belts-cooling/cooling-fan",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~radiator~8k0121251h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Coolant radiator",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "8K0121251H",
+        "Radiador de refrigerante",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/belts-cooling/cooling-fan",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~water-pump-assembly~06e121018k",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Coolant pump",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "5",
+        "06E121018K",
+        "Bomba de refrigerante",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/mirrors",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~signal-lamp~4g5949101b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Desde 05-11-2011; Lado conductor según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left turn signal lamp",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. From 11/05/2011; Driver Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "From 11/05/2011; Driver Side"
+      }
+    },
+    "rows": [
+      [
+        "10",
+        "4G5949101B",
+        "Intermitente izquierdo",
+        "No publicada",
+        "Desde 05-11-2011; Lado conductor según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/mirrors",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~signal-lamp~4g5949102b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Desde 05-11-2011; Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right turn signal lamp",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. From 11/05/2011; Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "From 11/05/2011; Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "10",
+        "4G5949102B",
+        "Intermitente derecho",
+        "No publicada",
+        "Desde 05-11-2011; Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~valve-springs~06e109623h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Admisión No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Intake valve spring",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Intake Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Intake"
+      }
+    },
+    "rows": [
+      [
+        "9",
+        "06E109623H",
+        "Resorte de válvula de admisión",
+        "No publicada",
+        "A6; Admisión"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~rocker-arms~06e109417p",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Admisión No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Intake rocker arm",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Intake Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Intake"
+      }
+    },
+    "rows": [
+      [
+        "13",
+        "06E109417P",
+        "Balancín de admisión",
+        "No publicada",
+        "A6; Admisión"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~actuator~06e109083p",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Admisión No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Intake camshaft adjuster",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Intake Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Intake"
+      }
+    },
+    "rows": [
+      [
+        "15",
+        "06E109083P",
+        "Variador de árbol de levas de admisión",
+        "No publicada",
+        "A6; Admisión"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~actuator~06e109084n",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Escape No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Exhaust camshaft adjuster",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Exhaust Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Exhaust"
+      }
+    },
+    "rows": [
+      [
+        "15",
+        "06E109084N",
+        "Variador de árbol de levas de escape",
+        "No publicada",
+        "A6; Escape"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~chain-tensioner~06e109507h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Inferior No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Lower timing chain tensioner",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Lower Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Lower"
+      }
+    },
+    "rows": [
+      [
+        "20",
+        "06E109507H",
+        "Tensor inferior de cadena",
+        "No publicada",
+        "A6; Inferior"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~balance-shaft-assembly~06e103303k",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Balance shaft",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "26",
+        "06E103303K",
+        "Eje de equilibrado",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lower-oil-pan~06e103600h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Inferior No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Lower oil sump",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Lower Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Lower"
+      }
+    },
+    "rows": [
+      [
+        "35",
+        "06E103600H",
+        "Cárter inferior de aceite",
+        "No publicada",
+        "A6; Inferior"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~chain-tensioner~06e109507g",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Timing chain tensioner",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "37",
+        "06E109507G",
+        "Tensor de cadena",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~oil-pump-gear~06e109570h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Engine drive sprocket",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "38",
+        "06E109570H",
+        "Piñón de accionamiento del motor",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~drive-shaft~06e109339aa",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Desde 23-04-2012 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Oil pump drive shaft",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; From 4/23/12 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; From 4/23/12"
+      }
+    },
+    "rows": [
+      [
+        "40",
+        "06E109339AA",
+        "Eje de accionamiento de bomba de aceite",
+        "No publicada",
+        "A6; Desde 23-04-2012"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/cylinder-head-valves",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~oil-cooler~06e117021m",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Oil cooler",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "42",
+        "06E117021M",
+        "Intercambiador de aceite",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/belts-cooling/intercooler-belts",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~auxiliary-radiator~8k0145804h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Auxiliary radiator",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15"
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "8K0145804H",
+        "Radiador auxiliar",
+        "No publicada",
+        "2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/wipers",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~washer-reservoir~4g8955453f",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Windshield washer reservoir",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "8",
+        "4G8955453F",
+        "Depósito de lavaparabrisas",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/wipers",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~heated-nozzle~4g8955988a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Heated windshield washer nozzle",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "25",
+        "4G8955988A",
+        "Surtidor calefaccionado de lavaparabrisas",
+        "No publicada",
+        "Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/wipers",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~wiper-blade~4g1955425b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Izquierdo No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left front wiper blade",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Left Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Left"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G1955425B",
+        "Escobilla delantera izquierda",
+        "No publicada",
+        "A6; Izquierdo"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/wipers",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~wiper-blade~8f1955426b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Derecho No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right front wiper blade",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Right Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Right"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "8F1955426B",
+        "Escobilla delantera derecha",
+        "No publicada",
+        "A6; Derecho"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/trunk-lid-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~support-cylinder~4g5827919",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Trunk lid support damper",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "18",
+        "4G5827919",
+        "Elemento de apoyo de tapa de baúl",
+        "No publicada",
+        "Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/headlamps",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~composite-headlamp~4g0941773e",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, Con faros LED; Lado conductor según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left LED headlamp",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, With LED Headlamps; Driver Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, With LED Headlamps; Driver Side"
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "4G0941773E",
+        "Óptica LED izquierda",
+        "No publicada",
+        "2012-15, Con faros LED; Lado conductor según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/headlamps",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~support-bracket-lower-bolt~n90684705",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, Con faros LED, M6X20;2012-15, Con faros de xenón, Con orientación direccional, M6X20;2012-15, Con faros de xenón, Sin orientación direccional, M6X20; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Headlamp mounting bolt",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, With LED Headlamps, M6X20;2012-15, With Xenon Headlamps, With Directional Beam, M6X20;2012-15, With Xenon Headlamps, Without Directional Beam, M6X20; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, With LED Headlamps, M6X20;2012-15, With Xenon Headlamps, With Directional Beam, M6X20;2012-15, With Xenon Headlamps, Without Directional Beam, M6X20; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "5",
+        "N90684705",
+        "Tornillo de óptica",
+        "No publicada",
+        "2012-15, Con faros LED, M6X20;2012-15, Con faros de xenón, Con orientación direccional, M6X20;2012-15, Con faros de xenón, Sin orientación direccional, M6X20; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/headlamps",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~headlamp-bulb~n10721806",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, Con faros de xenón, Con orientación direccional;2012-15, Con faros de xenón, Sin orientación direccional; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Xenon bulb",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, With Xenon Headlamps, With Directional Beam;2012-15, With Xenon Headlamps, Without Directional Beam; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, With Xenon Headlamps, With Directional Beam;2012-15, With Xenon Headlamps, Without Directional Beam; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "7",
+        "N10721806",
+        "Lámpara de xenón",
+        "No publicada",
+        "2012-15, Con faros de xenón, Con orientación direccional;2012-15, Con faros de xenón, Sin orientación direccional; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/headlamps",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~signal-bulb-socket~1k6953123d",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, Con faros halógenos; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Turn signal bulb socket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, With Halogen Lamps; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, With Halogen Lamps; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "15",
+        "1K6953123D",
+        "Portalámparas de intermitente",
+        "No publicada",
+        "2012-15, Con faros halógenos; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/headlamps",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~rear-sensor~8r0941309e",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sensor de nivelación de faros; A6; Trasero No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Rear headlamp level sensor",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Headlamp Leveling Sensor; A6; Rear Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Headlamp Leveling Sensor; A6; Rear"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "8R0941309E",
+        "Sensor trasero de nivelación de faros",
+        "No publicada",
+        "Sensor de nivelación de faros; A6; Trasero"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/engine-appearance-cover",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~emblem~4h0103940a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Engine cover emblem",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15"
+      }
+    },
+    "rows": [
+      [
+        "4",
+        "4H0103940A",
+        "Emblema de cubierta del motor",
+        "No publicada",
+        "2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/charging-starting/battery",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~control-module~8s0915181b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Hasta 30-05-2016 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Battery monitoring module",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. To 05/30/2016 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "To 05/30/2016"
+      }
+    },
+    "rows": [
+      [
+        "10",
+        "8S0915181B",
+        "Módulo supervisor de batería",
+        "No publicada",
+        "Hasta 30-05-2016"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/charging-starting/battery",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~positive-cable~4g0971225k",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Positive battery cable",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "11",
+        "4G0971225K",
+        "Cable positivo de batería",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/interior-exterior-trim/interior-trim-trunk",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lift-gate-switch~4g0959831a5pr",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Trunk release switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "13",
+        "4G0959831A5PR",
+        "Interruptor de apertura de baúl",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/switches",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~hazard-switch~4g09415095pr",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Hazard warning switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "13",
+        "4G09415095PR",
+        "Interruptor de balizas",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/switches",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~ignition-switch~4h0909131",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sustituido por: 4H0-909-131-A No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Starting system reader coil",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Replaced by: 4H0-909-131-A Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Replaced by: 4H0-909-131-A"
+      }
+    },
+    "rows": [
+      [
+        "19",
+        "4H0909131",
+        "Módulo lector del sistema de arranque",
+        "No publicada",
+        "Sustituido por: 4H0-909-131-A"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/switches",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~ignition-switch-holder~4g0857289",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Starting module bracket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "20",
+        "4G0857289",
+        "Soporte del módulo de arranque",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/switches",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~stoplamp-switch~4f0945459b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6, S6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Brake light switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6, S6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6, S6"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4F0945459B",
+        "Interruptor de luz de freno",
+        "No publicada",
+        "A6, S6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/maintenance-lubrication/belts-pulleys-maintenance",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~serpentine-tensioner~06e903133ab",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, Hasta 01-09-2014 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Belt tensioner",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, To 09/01/2014 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, To 09/01/2014"
+      }
+    },
+    "rows": [
+      [
+        "7",
+        "06E903133AB",
+        "Tensor de correa",
+        "No publicada",
+        "2012-15, Hasta 01-09-2014"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/grille-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~center-grille-retainer-screw~n90974701",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Centre grille screw",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15"
+      }
+    },
+    "rows": [
+      [
+        "2",
+        "N90974701",
+        "Tornillo de parrilla central",
+        "No publicada",
+        "2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/grille-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~retainer~4g0853037",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Grille emblem bracket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15"
+      }
+    },
+    "rows": [
+      [
+        "4",
+        "4G0853037",
+        "Soporte de emblema de parrilla",
+        "No publicada",
+        "2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/grille-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~cover-panel~4g0807081",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Bumper cover panel",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15"
+      }
+    },
+    "rows": [
+      [
+        "7",
+        "4G0807081",
+        "Tapa del conjunto de paragolpes",
+        "No publicada",
+        "2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/exhaust-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~catalytic-converter-gasket~8k0253115a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Exhaust gasket",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Gas; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Gas; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "2",
+        "8K0253115A",
+        "Junta de escape",
+        "No publicada",
+        "Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/exhaust-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~converter-pipe-bushing~4a0253149b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Exhaust bracket rubber bushing",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Gas; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Gas; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "12",
+        "4A0253149B",
+        "Apoyo elástico de soporte de escape",
+        "No publicada",
+        "Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/exhaust-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~resonator-pipe-clamp~1k0253141f",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, Con tracción integral; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Muffler clamp",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, With AWD; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, With AWD; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "14",
+        "1K0253141F",
+        "Abrazadera de silenciador",
+        "No publicada",
+        "2012-15, Con tracción integral; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/exhaust-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~catalytic-converter-gasket~8k0253115k",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Exhaust pipe gasket",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Gas; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Gas; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "16",
+        "8K0253115K",
+        "Junta de tubo de escape",
+        "No publicada",
+        "Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/exhaust-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~resonator-assembly-clamp~1k0253141h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Muffler clamp",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Gas; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Gas; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "24",
+        "1K0253141H",
+        "Abrazadera de silenciador",
+        "No publicada",
+        "Gasolina; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/interior-exterior-trim/exterior-trim-pillars",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~rocker-molding-mount-kit~4g0898909",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Side molding mounting kit",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "2",
+        "4G0898909",
+        "Juego de fijación de molduras laterales",
+        "No publicada",
+        "Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/crankshaft-bearings",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~timing-cover-seal~059103051k",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Crankshaft seal",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "059103051K",
+        "Retén de cigüeñal",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/lane-departure-warning",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~control-module-mount-bracket~8k0907731",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Asistencia de cambio de carril No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Driver assistance module bracket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Lane Change Assist Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Lane Change Assist"
+      }
+    },
+    "rows": [
+      [
+        "4",
+        "8K0907731",
+        "Soporte de módulo de asistencia de conducción",
+        "No publicada",
+        "Asistencia de cambio de carril"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/lane-departure-warning",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~instrument-cluster-screw~n10671702",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Control de crucero adaptativo; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Driver assistance module bracket bolt",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Adaptive Cruise; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Adaptive Cruise; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "4",
+        "N10671702",
+        "Tornillo de soporte de módulo de asistencia",
+        "No publicada",
+        "Control de crucero adaptativo; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/instrument-panel-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~cluster-trim~4g1858357",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Instrument panel cover",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15"
+      }
+    },
+    "rows": [
+      [
+        "21",
+        "4G1858357",
+        "Cubierta de panel de instrumentos",
+        "No publicada",
+        "2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/a-i-r-system",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~combination-valve~06e131102p",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; 3.0L; Derecho No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right combination valve",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; 3.0L; Right Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; 3.0L; Right"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "06E131102P",
+        "Válvula combinada derecha",
+        "No publicada",
+        "A6; 3.0L; Derecho"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/maintenance-lubrication/filters",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~filler-cap-gasket~036115111b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Oil filler cap gasket",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15"
+      }
+    },
+    "rows": [
+      [
+        "16",
+        "036115111B",
+        "Junta de tapón de llenado de aceite",
+        "No publicada",
+        "2012-15"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/rear-spoiler",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~spoiler~4g5827933gru",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Primed trunk lid spoiler",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "4G5827933GRU",
+        "Spoiler imprimado de tapa de baúl",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/electrical-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~control-module-mount-bracket~8k1971845",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Módulos de control No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Electrical module bracket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Control Modules Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Control Modules"
+      }
+    },
+    "rows": [
+      [
+        "2",
+        "8K1971845",
+        "Soporte de módulo eléctrico",
+        "No publicada",
+        "Módulos de control"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/electrical/electrical-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~mount-bracket~4g0907179",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Módulos de control No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Control module bracket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Control Modules Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Control Modules"
+      }
+    },
+    "rows": [
+      [
+        "9",
+        "4G0907179",
+        "Soporte de módulo de control",
+        "No publicada",
+        "Módulos de control"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/splash-shields",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~radiator-support-retainer-nut~8k0805922a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Underbody shield speed nut",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "5",
+        "8K0805922A",
+        "Tuerca rápida de protección inferior",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/splash-shields",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~rear-deflector~4g0863822j",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Rear underbody shield",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "6",
+        "4G0863822J",
+        "Protección inferior trasera",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/splash-shields",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~outer-cover~4g0863189",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Lado conductor según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left underbody side cover",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Driver Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Driver Side"
+      }
+    },
+    "rows": [
+      [
+        "15",
+        "4G0863189",
+        "Protector inferior lateral izquierdo",
+        "No publicada",
+        "A6; Lado conductor según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/splash-shields",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~outer-cover~4g0863190",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right underbody side cover",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "15",
+        "4G0863190",
+        "Protector inferior lateral derecho",
+        "No publicada",
+        "A6; Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/front-door-lock-hardware",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lock-cylinder~107837167bn",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado conductor según catálogo de EE. UU. Requiere correspondencia con la llave de fábrica. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left door lock cylinder",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Driver Side Requires matching the factory key. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Driver Side Requires matching the factory key."
+      }
+    },
+    "rows": [
+      [
+        "10",
+        "107837167BN",
+        "Bombín de cerradura izquierda",
+        "No publicada",
+        "Lado conductor según catálogo de EE. UU. Requiere correspondencia con la llave de fábrica."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/console",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~front-bracket~4g0863531",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Cubiertas y componentes No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Front console bracket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Covers & Components Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Covers & Components"
+      }
+    },
+    "rows": [
+      [
+        "2",
+        "4G0863531",
+        "Soporte delantero de consola",
+        "No publicada",
+        "Cubiertas y componentes"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/console",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~rear-bracket~4g0864283a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Cubiertas y componentes No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Rear console bracket",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Covers & Components Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Covers & Components"
+      }
+    },
+    "rows": [
+      [
+        "3",
+        "4G0864283A",
+        "Soporte trasero de consola",
+        "No publicada",
+        "Cubiertas y componentes"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/console",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~parking-brake-switch~4g1927225c",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Interruptores y mandos No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Parking brake switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Switches & Controls Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Switches & Controls"
+      }
+    },
+    "rows": [
+      [
+        "6",
+        "4G1927225C",
+        "Interruptor del freno de estacionamiento",
+        "No publicada",
+        "Interruptores y mandos"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/console",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~trunk-lid-switch~3d0959831d20h",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Interruptores y mandos No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Trunk release switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Switches & Controls Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Switches & Controls"
+      }
+    },
+    "rows": [
+      [
+        "7",
+        "3D0959831D20H",
+        "Interruptor de apertura de baúl",
+        "No publicada",
+        "Interruptores y mandos"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/air-fuel-delivery/fuel-supply",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~fuel-cap~4g0201550m",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Motores de gasolina No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Fuel filler cap",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. GAS Engines Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "GAS Engines"
+      }
+    },
+    "rows": [
+      [
+        "15",
+        "4G0201550M",
+        "Tapón de combustible",
+        "No publicada",
+        "Motores de gasolina"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/jack-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~jack~4g0011031l",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. Accesorio del juego de herramientas; presencia y contenido pendientes de comprobar. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Emergency jack",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Toolkit accessory; presence and contents unconfirmed. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published. Toolkit accessory; presence and contents unconfirmed."
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "4G0011031L",
+        "Gato de emergencia",
+        "No publicada",
+        "Sin condición adicional publicada. Accesorio del juego de herramientas; presencia y contenido pendientes de comprobar."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/jack-components",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~wheel-cap-tool~8d0012244a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Tapón de tornillo de rueda Accesorio del juego de herramientas; presencia y contenido pendientes de comprobar. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Wheel bolt cap removal tool",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Wheel Bolt Cap Toolkit accessory; presence and contents unconfirmed. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Wheel Bolt Cap Toolkit accessory; presence and contents unconfirmed."
+      }
+    },
+    "rows": [
+      [
+        "5",
+        "8D0012244A",
+        "Extractor de tapones de tornillos de rueda",
+        "No publicada",
+        "Tapón de tornillo de rueda Accesorio del juego de herramientas; presencia y contenido pendientes de comprobar."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/high-mount-lamps",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~high-mount-lamp~4g5945097",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "High mounted brake light",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "4G5945097",
+        "Tercera luz de freno",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/bumper-components-rear",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~sidemember-assembly-bolt~n0195308",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, A6, Con paquete S-line, S6;2012-15, A6, Sin paquete S-line; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Bumper impact bar bolt",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, A6, With S-Line Package, S6;2012-15, A6, Without S-Line Package; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, A6, With S-Line Package, S6;2012-15, A6, Without S-Line Package; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "26",
+        "N0195308",
+        "Tornillo de travesaño de paragolpes",
+        "No publicada",
+        "2012-15, A6, Con paquete S-line, S6;2012-15, A6, Sin paquete S-line; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/engine/oil-pan",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~oil-pan-baffle~06e103623p",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Oil sump windage tray",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "06E103623P",
+        "Deflector de aceite de cárter",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/emission-control-exhaust/emission-system",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~oil-air-separator~06e103547ah",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Oil separator and PCV valve",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "06E103547AH",
+        "Separador de aceite y válvula PCV",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/front-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~drive-assembly~4f0837059a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Accionamiento de cierre asistido; A6, S6; Izquierdo No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left power door closing motor",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Power Latching Drive Assembly; A6, S6; Left Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Power Latching Drive Assembly; A6, S6; Left"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4F0837059A",
+        "Motor izquierdo de cierre asistido de puerta",
+        "No publicada",
+        "Accionamiento de cierre asistido; A6, S6; Izquierdo"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/front-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~drive-assembly~4f0837060a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Accionamiento de cierre asistido; A6, S6; Derecho No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right power door closing motor",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Power Latching Drive Assembly; A6, S6; Right Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Power Latching Drive Assembly; A6, S6; Right"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4F0837060A",
+        "Motor derecho de cierre asistido de puerta",
+        "No publicada",
+        "Accionamiento de cierre asistido; A6, S6; Derecho"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/front-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lock-actuator~4g1837016f",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6, S6; Con cierre asistido de puerta; Derecho No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right power latching door lock",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6, S6; With Power Latching Door; Right Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6, S6; With Power Latching Door; Right"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "4G1837016F",
+        "Cerradura derecha para cierre asistido",
+        "No publicada",
+        "A6, S6; Con cierre asistido de puerta; Derecho"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/air-fuel-delivery/powertrain-control",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~rear-oxygen-sensor~06e906265am",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; 3.0L; Trasero No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Rear oxygen sensor",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; 3.0L; Rear Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; 3.0L; Rear"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "06E906265AM",
+        "Sonda de oxígeno trasera",
+        "No publicada",
+        "A6; 3.0L; Trasero"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/air-fuel-delivery/powertrain-control",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~front-oxygen-sensor~06e906265ap",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; 3.0L; Delantero No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Front oxygen sensor",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; 3.0L; Front Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; 3.0L; Front"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "06E906265AP",
+        "Sonda de oxígeno delantera",
+        "No publicada",
+        "A6; 3.0L; Delantero"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/rear-door-lock-hardware",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~upper-hinge~4g0831402c",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Right door hinge",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "20",
+        "4G0831402C",
+        "Bisagra derecha de puerta",
+        "No publicada",
+        "Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/trunk",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lift-cylinder~8k5827919a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Trunk lid support damper",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "8K5827919A",
+        "Elemento de apoyo de tapa de baúl",
+        "No publicada",
+        "A6"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/bumper-components-front",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~auxiliary-radiator-lower-bolt~8k0805399b",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Underbody bracket screw",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15; Driver Side;Passenger Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15; Driver Side;Passenger Side"
+      }
+    },
+    "rows": [
+      [
+        "22",
+        "8K0805399B",
+        "Tornillo de soporte inferior",
+        "No publicada",
+        "2012-15; Lado conductor según catálogo de EE. UU.;Lado acompañante según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/charging-starting/starter",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~starter~06e911021f",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 3.0L, Gasolina, Nuevo No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Starter motor",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 3.0L, Gas, New Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "3.0L, Gas, New"
+      }
+    },
+    "rows": [
+      [
+        "1",
+        "06E911021F",
+        "Motor de arranque",
+        "No publicada",
+        "3.0L, Gasolina, Nuevo"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/charging-starting/starter",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~stabilizer-link-lower-bolt~n10314506",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2.0L, M10X50;3.0L, Gasolina, M10X50 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Starter mounting bolt",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2.0L, M10X50;3.0L, Gas, M10X50 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2.0L, M10X50;3.0L, Gas, M10X50"
+      }
+    },
+    "rows": [
+      [
+        "2",
+        "N10314506",
+        "Tornillo de motor de arranque",
+        "No publicada",
+        "2.0L, M10X50;3.0L, Gasolina, M10X50"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/fuel-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~memory-switch~4g09597695pr",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Memory switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "32",
+        "4G09597695PR",
+        "Interruptor de memoria",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/fuel-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lift-gate-switch~4h0959831b5pr",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Trunk release switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "34",
+        "4H0959831B5PR",
+        "Interruptor de apertura de baúl",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/fuel-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~control-switch~4h09621096ps",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Sin condición adicional publicada. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Alarm switch",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. No additional condition published. Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "No additional condition published."
+      }
+    },
+    "rows": [
+      [
+        "36",
+        "4H09621096PS",
+        "Interruptor de alarma",
+        "No publicada",
+        "Sin condición adicional publicada."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/body-hardware/fuel-door",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~belt-weatherstrip~4g0837479a",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. Lado conductor según catálogo de EE. UU. No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Left inner window belt seal",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. Driver Side Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "Driver Side"
+      }
+    },
+    "rows": [
+      [
+        "37",
+        "4G0837479A",
+        "Burlete interior izquierdo de ventanilla",
+        "No publicada",
+        "Lado conductor según catálogo de EE. UU."
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/headlights-lighting/bulbs",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~lower-beam-bulb~n10320106",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Carrocería · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. A6; Halógeno; H7 12V55W Larga duración No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "H7 halogen bulb",
+        "group": "Body · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. A6; Halogen; H7 12V55W Super-Longlife Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "A6; Halogen; H7 12V55W Super-Longlife"
+      }
+    },
+    "rows": [
+      [
+        "No publicada",
+        "N10320106",
+        "Lámpara halógena H7",
+        "No publicada",
+        "A6; Halógeno; H7 12V55W Larga duración"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/belts-cooling/hoses-lines-pipes",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~tube-assembly~06e121044ae",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 2012-15, Alimentación No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Lower coolant pipe",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 2012-15, Supply Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "2012-15, Supply"
+      }
+    },
+    "rows": [
+      [
+        "15",
+        "06E121044AE",
+        "Tubería inferior de refrigerante",
+        "No publicada",
+        "2012-15, Alimentación"
+      ]
+    ]
+  },
+  {
+    "source": "https://www.audipartsgiant.com/parts-list/2013-audi-a6_quattro/charging-starting/alternator",
+    "crosscheck": "https://www.audipartsgiant.com/genuine/audi~pulley~06e903119t",
+    "publisher": "AudiPartsGiant · catálogo comercial de EE. UU.",
+    "checked": "2027-01-01",
+    "group": "Motor · catálogo de piezas",
+    "scope": "Catálogo de EE. UU. AudiPartsGiant: la ficha de este MPN incluye Audi A6 Quattro 2013, V6 3.0 gasolina. 3.0L, Gasolina, 2012-15 No identifica código CGW completo, PR, homologación argentina ni revisión montada; referencia candidata, no inventario confirmado.",
+    "translations": {
+      "en": {
+        "name": "Alternator pulley",
+        "group": "Engine · parts catalogue",
+        "scope": "AudiPartsGiant USA catalogue: this MPN listing includes the 2013 Audi A6 Quattro with a 3.0 L gasoline V6. 3.0L, Gas, 2012-15 Full CGW code, PR codes, Argentine approval and installed revision are unconfirmed; candidate reference, not a verified inventory.",
+        "note": "3.0L, Gas, 2012-15"
+      }
+    },
+    "rows": [
+      [
+        "6",
+        "06E903119T",
+        "Polea de alternador",
+        "No publicada",
+        "3.0L, Gasolina, 2012-15"
       ]
     ]
   }

@@ -65,19 +65,19 @@ const researched = groups.flatMap(([path, group, application, rows]) => rows.map
  source: 'https://www.lllparts.co.uk/catalogs/audi/ALL/A6Q/717/1/' + path,
  checked: '2026-12-29',
 })));
-const extraRecords = extra.flatMap(({source, group, scope, rows, checked, translations}) => rows.map(([position, number, name, quantity, note]) => ({
+const extraRecords = extra.flatMap(({source, crosscheck, group, scope, rows, checked, translations}) => rows.map(([position, number, name, quantity, note]) => ({
  number, name, group, position, quantity, side: note || 'Sin indicación adicional',
  ...(translations?.en ? {translations:{en:{name:translations.en.name, group:translations.en.group,
   position:position==='No publicada'?'Not published':position, quantity:quantity==='No publicada'?'Not published':quantity,
   side:translations.en.note, fitment:translations.en.scope+' Fitment on this car requires factory identification, PR codes and the installed revision.',
   geometry:'No individually verified mesh'}}} : {}),
  fitment: scope.replace(/[.\s]+$/, '') + '. Aplicación a la unidad pendiente de identificación de fábrica, PR y revisión montada.',
- geometry: 'Sin malla individual verificada', source, checked: checked || '2026-12-29',
+ geometry: 'Sin malla individual verificada', source, ...(crosscheck ? {crosscheck} : {}), checked: checked || '2026-12-29',
 })));
 const unique = new Map();
 for (const row of [...initial, ...researched, ...extraRecords]) {
  const key = row.number.replace(/[^a-z0-9]/gi, '').toUpperCase();
- const application = { group:row.group || 'Carrocería', position:row.position, quantity:row.quantity, note:row.side, fitment:row.fitment, source:row.source, ...(row.translations ? {translations:{en:{group:row.translations.en.group,position:row.translations.en.position,quantity:row.translations.en.quantity,note:row.translations.en.side,fitment:row.translations.en.fitment}}} : {}) };
+ const application = { group:row.group || 'Carrocería', position:row.position, quantity:row.quantity, note:row.side, fitment:row.fitment, source:row.source, ...(row.crosscheck ? {crosscheck:row.crosscheck} : {}), ...(row.translations ? {translations:{en:{group:row.translations.en.group,position:row.translations.en.position,quantity:row.translations.en.quantity,note:row.translations.en.side,fitment:row.translations.en.fitment}}} : {}) };
  if (unique.has(key)) {
   const record=unique.get(key); record.applications.push(application);
  }
