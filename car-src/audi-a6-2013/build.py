@@ -44,7 +44,7 @@ def deck(name,label,z0,z1,y0,y1,w=8.7):
         row=[]
         for k in range(41):
             u=k/20-1
-            crown=(.25 if name=='roof' else .32)*(1-u*u)
+            crown=(.42 if name=='roof' else .32)*(1-u*u)
             hood_ridge=.09*math.exp(-((abs(u)-.65)/.07)**2) if name=='hood' else 0
             row.append([half*u,y0+(y1-y0)*t+crown+hood_ridge+(.25*math.sin(t*math.pi) if name=='roof' else .08*math.sin(t*math.pi)),z])
         rows.append(row)
@@ -55,7 +55,7 @@ for suffix,s,side in SIDES:
     tube('sill_'+suffix,'Estribo '+side,[[s*8.7,2.25,-3.8],[s*8.8,2.2,-25.2]],.22)
     for axle,z in [('front',0),('rear',-WB)]:tube('arch_'+axle+'_'+suffix,'Borde del pasarruedas '+axle+' '+side,[[s*(width(z)-.02),3.36+3.68*math.sin(i*math.pi/48),z+3.68*math.cos(i*math.pi/48)] for i in range(49)],.07)
     for position,z in [('front',-16.2),('rear',-25.8)]:tube('handle_'+position+'_'+suffix,'Manija '+position+' '+side,[[s*9.37,7.75,z-.55],[s*9.42,7.78,z+.55]],.12)
-deck('hood','Capó',7.8,-7.65,7.25,8.9)
+deck('hood','Capó',9.0,-7.65,7.25,8.9)
 deck('trunk_lid','Tapa del baúl',-31.2,-39.5,9,8.05)
 deck('roof','Techo',-13.6,-24.4,14.1,14,7.4)
 # Catalogue-linked right liner: illustrative envelope only, not a fitment confirmation.
@@ -160,6 +160,8 @@ box('charge_pressure_sensor_rear','Sensor de presión trasero · envolvente',[-.
 tube('breather_line','Tubería de respiración · esquema',[[2.6,6.2,-3.8],[2.6,6.8,-4.7],[1.7,6.9,-5.1]],.18,4,'base')
 
 apply_engine(owner_materials)
+from realism import refine
+refine()
 
 descriptions={'supercharger':'Comprime el aire de admisión. Esta familia utiliza compresor volumétrico; la malla no reproduce sus internos.',
  'engine_cover_front':'Cubierta decorativa a presión. La guía local permite revisar su retirada y colocación; confirmar que los anclajes coinciden.',
@@ -169,7 +171,7 @@ for id,p in parts.items():
     # Keep the schematic top-end below the photo-referenced closed hood.
     if id in ['supercharger','engine_cover_front','engine_cover_rear','intake'] or id.startswith(('ignition_coil_','valve_cover_')):
         for mesh in objects[p['file']]:
-            if mesh[0]==id:
+            if mesh[0] in p['nodes']:
                 for point in mesh[1]:point[1]-=1.15
     p['area']={'body':'car','cabin':'cabin','running':'car','base':'bay'}[p['file']]
     if id in descriptions:details[id]['does']=descriptions[id]

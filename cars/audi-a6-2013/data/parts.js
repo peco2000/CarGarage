@@ -860,146 +860,6 @@ const parts = {
     ],
     "area": "car"
   },
-  "grille_slat_0": {
-    "name": "Lama de parrilla 1",
-    "nodes": [
-      "grille_slat_0"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "grille_slat_1": {
-    "name": "Lama de parrilla 2",
-    "nodes": [
-      "grille_slat_1"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "grille_slat_2": {
-    "name": "Lama de parrilla 3",
-    "nodes": [
-      "grille_slat_2"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "grille_slat_3": {
-    "name": "Lama de parrilla 4",
-    "nodes": [
-      "grille_slat_3"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "grille_slat_4": {
-    "name": "Lama de parrilla 5",
-    "nodes": [
-      "grille_slat_4"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "grille_slat_5": {
-    "name": "Lama de parrilla 6",
-    "nodes": [
-      "grille_slat_5"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "grille_slat_6": {
-    "name": "Lama de parrilla 7",
-    "nodes": [
-      "grille_slat_6"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "emblem_0": {
     "name": "Aro de emblema 1",
     "nodes": [
@@ -1064,26 +924,6 @@ const parts = {
     "name": "Aro de emblema 4",
     "nodes": [
       "emblem_3"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "headlight_left": {
-    "name": "Óptica delantera izquierda",
-    "nodes": [
-      "headlight_left"
     ],
     "file": "body",
     "specs": [
@@ -1166,26 +1006,6 @@ const parts = {
       "exhaust_tip_left"
     ],
     "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "headlight_right": {
-    "name": "Óptica delantera derecha",
-    "nodes": [
-      "headlight_right"
-    ],
-    "file": "body",
     "specs": [
       [
         "Geometría",
@@ -2134,86 +1954,6 @@ const parts = {
     ],
     "area": "bay"
   },
-  "engine_cover_front": {
-    "name": "Cubierta decorativa delantera del motor",
-    "nodes": [
-      "engine_cover_front"
-    ],
-    "file": "base",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "bay"
-  },
-  "engine_cover_rear": {
-    "name": "Cubierta decorativa posterior del motor",
-    "nodes": [
-      "engine_cover_rear"
-    ],
-    "file": "base",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "bay"
-  },
-  "airbox": {
-    "name": "Admisión ECS de acabado carbono · carcasa",
-    "nodes": [
-      "airbox"
-    ],
-    "file": "base",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "bay"
-  },
-  "coolant_tank": {
-    "name": "Depósito de refrigerante · envolvente",
-    "nodes": [
-      "coolant_tank"
-    ],
-    "file": "base",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "bay"
-  },
   "radiator": {
     "name": "Radiador · envolvente",
     "nodes": [
@@ -2534,26 +2274,6 @@ const parts = {
     ],
     "area": "bay"
   },
-  "intake": {
-    "name": "Admisión ECS de acabado carbono · conducto",
-    "nodes": [
-      "intake"
-    ],
-    "file": "base",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "bay"
-  },
   "propshaft": {
     "name": "Árbol longitudinal · esquema",
     "nodes": [
@@ -2694,230 +2414,10 @@ const parts = {
     ],
     "area": "car"
   },
-  "rim_front_left": {
-    "name": "Llanta front izquierda",
-    "nodes": [
-      "rim_front_left"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "hub_front_left": {
     "name": "Centro de rueda front izquierda",
     "nodes": [
       "hub_front_left"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_0": {
-    "name": "Radio de llanta front_left 1",
-    "nodes": [
-      "spoke_front_left_0"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_1": {
-    "name": "Radio de llanta front_left 2",
-    "nodes": [
-      "spoke_front_left_1"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_2": {
-    "name": "Radio de llanta front_left 3",
-    "nodes": [
-      "spoke_front_left_2"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_3": {
-    "name": "Radio de llanta front_left 4",
-    "nodes": [
-      "spoke_front_left_3"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_4": {
-    "name": "Radio de llanta front_left 5",
-    "nodes": [
-      "spoke_front_left_4"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_5": {
-    "name": "Radio de llanta front_left 6",
-    "nodes": [
-      "spoke_front_left_5"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_6": {
-    "name": "Radio de llanta front_left 7",
-    "nodes": [
-      "spoke_front_left_6"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_7": {
-    "name": "Radio de llanta front_left 8",
-    "nodes": [
-      "spoke_front_left_7"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_8": {
-    "name": "Radio de llanta front_left 9",
-    "nodes": [
-      "spoke_front_left_8"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_left_9": {
-    "name": "Radio de llanta front_left 10",
-    "nodes": [
-      "spoke_front_left_9"
     ],
     "file": "running",
     "specs": [
@@ -3094,230 +2594,10 @@ const parts = {
     ],
     "area": "car"
   },
-  "rim_front_right": {
-    "name": "Llanta front derecha",
-    "nodes": [
-      "rim_front_right"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "hub_front_right": {
     "name": "Centro de rueda front derecha",
     "nodes": [
       "hub_front_right"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_0": {
-    "name": "Radio de llanta front_right 1",
-    "nodes": [
-      "spoke_front_right_0"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_1": {
-    "name": "Radio de llanta front_right 2",
-    "nodes": [
-      "spoke_front_right_1"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_2": {
-    "name": "Radio de llanta front_right 3",
-    "nodes": [
-      "spoke_front_right_2"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_3": {
-    "name": "Radio de llanta front_right 4",
-    "nodes": [
-      "spoke_front_right_3"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_4": {
-    "name": "Radio de llanta front_right 5",
-    "nodes": [
-      "spoke_front_right_4"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_5": {
-    "name": "Radio de llanta front_right 6",
-    "nodes": [
-      "spoke_front_right_5"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_6": {
-    "name": "Radio de llanta front_right 7",
-    "nodes": [
-      "spoke_front_right_6"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_7": {
-    "name": "Radio de llanta front_right 8",
-    "nodes": [
-      "spoke_front_right_7"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_8": {
-    "name": "Radio de llanta front_right 9",
-    "nodes": [
-      "spoke_front_right_8"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_front_right_9": {
-    "name": "Radio de llanta front_right 10",
-    "nodes": [
-      "spoke_front_right_9"
     ],
     "file": "running",
     "specs": [
@@ -3514,230 +2794,10 @@ const parts = {
     ],
     "area": "car"
   },
-  "rim_rear_left": {
-    "name": "Llanta rear izquierda",
-    "nodes": [
-      "rim_rear_left"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "hub_rear_left": {
     "name": "Centro de rueda rear izquierda",
     "nodes": [
       "hub_rear_left"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_0": {
-    "name": "Radio de llanta rear_left 1",
-    "nodes": [
-      "spoke_rear_left_0"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_1": {
-    "name": "Radio de llanta rear_left 2",
-    "nodes": [
-      "spoke_rear_left_1"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_2": {
-    "name": "Radio de llanta rear_left 3",
-    "nodes": [
-      "spoke_rear_left_2"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_3": {
-    "name": "Radio de llanta rear_left 4",
-    "nodes": [
-      "spoke_rear_left_3"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_4": {
-    "name": "Radio de llanta rear_left 5",
-    "nodes": [
-      "spoke_rear_left_4"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_5": {
-    "name": "Radio de llanta rear_left 6",
-    "nodes": [
-      "spoke_rear_left_5"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_6": {
-    "name": "Radio de llanta rear_left 7",
-    "nodes": [
-      "spoke_rear_left_6"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_7": {
-    "name": "Radio de llanta rear_left 8",
-    "nodes": [
-      "spoke_rear_left_7"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_8": {
-    "name": "Radio de llanta rear_left 9",
-    "nodes": [
-      "spoke_rear_left_8"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_left_9": {
-    "name": "Radio de llanta rear_left 10",
-    "nodes": [
-      "spoke_rear_left_9"
     ],
     "file": "running",
     "specs": [
@@ -3914,230 +2974,10 @@ const parts = {
     ],
     "area": "car"
   },
-  "rim_rear_right": {
-    "name": "Llanta rear derecha",
-    "nodes": [
-      "rim_rear_right"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "hub_rear_right": {
     "name": "Centro de rueda rear derecha",
     "nodes": [
       "hub_rear_right"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_0": {
-    "name": "Radio de llanta rear_right 1",
-    "nodes": [
-      "spoke_rear_right_0"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_1": {
-    "name": "Radio de llanta rear_right 2",
-    "nodes": [
-      "spoke_rear_right_1"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_2": {
-    "name": "Radio de llanta rear_right 3",
-    "nodes": [
-      "spoke_rear_right_2"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_3": {
-    "name": "Radio de llanta rear_right 4",
-    "nodes": [
-      "spoke_rear_right_3"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_4": {
-    "name": "Radio de llanta rear_right 5",
-    "nodes": [
-      "spoke_rear_right_4"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_5": {
-    "name": "Radio de llanta rear_right 6",
-    "nodes": [
-      "spoke_rear_right_5"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_6": {
-    "name": "Radio de llanta rear_right 7",
-    "nodes": [
-      "spoke_rear_right_6"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_7": {
-    "name": "Radio de llanta rear_right 8",
-    "nodes": [
-      "spoke_rear_right_7"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_8": {
-    "name": "Radio de llanta rear_right 9",
-    "nodes": [
-      "spoke_rear_right_8"
-    ],
-    "file": "running",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "spoke_rear_right_9": {
-    "name": "Radio de llanta rear_right 10",
-    "nodes": [
-      "spoke_rear_right_9"
     ],
     "file": "running",
     "specs": [
@@ -4360,6 +3200,1304 @@ const parts = {
     "name": "Tubería de respiración · esquema",
     "nodes": [
       "breather_line"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
+  },
+  "grille_slat_0": {
+    "name": "Lama de parrilla 1",
+    "nodes": [
+      "cell_0_0",
+      "cell_0_1",
+      "cell_0_10",
+      "cell_0_11",
+      "cell_0_12",
+      "cell_0_13",
+      "cell_0_14",
+      "cell_0_15",
+      "cell_0_16",
+      "cell_0_2",
+      "cell_0_3",
+      "cell_0_4",
+      "cell_0_5",
+      "cell_0_6",
+      "cell_0_7",
+      "cell_0_8",
+      "cell_0_9"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "grille_slat_1": {
+    "name": "Lama de parrilla 2",
+    "nodes": [
+      "cell_1_0",
+      "cell_1_1",
+      "cell_1_10",
+      "cell_1_11",
+      "cell_1_12",
+      "cell_1_13",
+      "cell_1_14",
+      "cell_1_15",
+      "cell_1_2",
+      "cell_1_3",
+      "cell_1_4",
+      "cell_1_5",
+      "cell_1_6",
+      "cell_1_7",
+      "cell_1_8",
+      "cell_1_9"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "grille_slat_2": {
+    "name": "Lama de parrilla 3",
+    "nodes": [
+      "cell_2_0",
+      "cell_2_1",
+      "cell_2_10",
+      "cell_2_11",
+      "cell_2_12",
+      "cell_2_13",
+      "cell_2_14",
+      "cell_2_15",
+      "cell_2_16",
+      "cell_2_2",
+      "cell_2_3",
+      "cell_2_4",
+      "cell_2_5",
+      "cell_2_6",
+      "cell_2_7",
+      "cell_2_8",
+      "cell_2_9"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "grille_slat_3": {
+    "name": "Lama de parrilla 4",
+    "nodes": [
+      "cell_3_0",
+      "cell_3_1",
+      "cell_3_10",
+      "cell_3_11",
+      "cell_3_12",
+      "cell_3_13",
+      "cell_3_14",
+      "cell_3_15",
+      "cell_3_2",
+      "cell_3_3",
+      "cell_3_4",
+      "cell_3_5",
+      "cell_3_6",
+      "cell_3_7",
+      "cell_3_8",
+      "cell_3_9"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "grille_slat_4": {
+    "name": "Lama de parrilla 5",
+    "nodes": [
+      "cell_4_0",
+      "cell_4_1",
+      "cell_4_10",
+      "cell_4_11",
+      "cell_4_12",
+      "cell_4_13",
+      "cell_4_14",
+      "cell_4_15",
+      "cell_4_16",
+      "cell_4_2",
+      "cell_4_3",
+      "cell_4_4",
+      "cell_4_5",
+      "cell_4_6",
+      "cell_4_7",
+      "cell_4_8",
+      "cell_4_9"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "grille_slat_5": {
+    "name": "Lama de parrilla 6",
+    "nodes": [
+      "cell_5_0",
+      "cell_5_1",
+      "cell_5_10",
+      "cell_5_11",
+      "cell_5_12",
+      "cell_5_13",
+      "cell_5_14",
+      "cell_5_15",
+      "cell_5_2",
+      "cell_5_3",
+      "cell_5_4",
+      "cell_5_5",
+      "cell_5_6",
+      "cell_5_7",
+      "cell_5_8",
+      "cell_5_9"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "grille_slat_6": {
+    "name": "Lama de parrilla 7",
+    "nodes": [
+      "cell_6_0",
+      "cell_6_1",
+      "cell_6_10",
+      "cell_6_11",
+      "cell_6_12",
+      "cell_6_13",
+      "cell_6_14",
+      "cell_6_15",
+      "cell_6_16",
+      "cell_6_2",
+      "cell_6_3",
+      "cell_6_4",
+      "cell_6_5",
+      "cell_6_6",
+      "cell_6_7",
+      "cell_6_8",
+      "cell_6_9"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_0": {
+    "name": "Radio de llanta front_left 1",
+    "nodes": [
+      "sculpted_front_left_0"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_1": {
+    "name": "Radio de llanta front_left 2",
+    "nodes": [
+      "sculpted_front_left_1"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_2": {
+    "name": "Radio de llanta front_left 3",
+    "nodes": [
+      "sculpted_front_left_2"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_3": {
+    "name": "Radio de llanta front_left 4",
+    "nodes": [
+      "sculpted_front_left_3"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_4": {
+    "name": "Radio de llanta front_left 5",
+    "nodes": [
+      "sculpted_front_left_4"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_5": {
+    "name": "Radio de llanta front_left 6",
+    "nodes": [
+      "sculpted_front_left_5"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_6": {
+    "name": "Radio de llanta front_left 7",
+    "nodes": [
+      "sculpted_front_left_6"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_7": {
+    "name": "Radio de llanta front_left 8",
+    "nodes": [
+      "sculpted_front_left_7"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_8": {
+    "name": "Radio de llanta front_left 9",
+    "nodes": [
+      "sculpted_front_left_8"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_left_9": {
+    "name": "Radio de llanta front_left 10",
+    "nodes": [
+      "sculpted_front_left_9"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "rim_front_left": {
+    "name": "Llanta front izquierda",
+    "nodes": [
+      "barrel_front_left",
+      "outer_front_left"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_0": {
+    "name": "Radio de llanta front_right 1",
+    "nodes": [
+      "sculpted_front_right_0"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_1": {
+    "name": "Radio de llanta front_right 2",
+    "nodes": [
+      "sculpted_front_right_1"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_2": {
+    "name": "Radio de llanta front_right 3",
+    "nodes": [
+      "sculpted_front_right_2"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_3": {
+    "name": "Radio de llanta front_right 4",
+    "nodes": [
+      "sculpted_front_right_3"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_4": {
+    "name": "Radio de llanta front_right 5",
+    "nodes": [
+      "sculpted_front_right_4"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_5": {
+    "name": "Radio de llanta front_right 6",
+    "nodes": [
+      "sculpted_front_right_5"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_6": {
+    "name": "Radio de llanta front_right 7",
+    "nodes": [
+      "sculpted_front_right_6"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_7": {
+    "name": "Radio de llanta front_right 8",
+    "nodes": [
+      "sculpted_front_right_7"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_8": {
+    "name": "Radio de llanta front_right 9",
+    "nodes": [
+      "sculpted_front_right_8"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_front_right_9": {
+    "name": "Radio de llanta front_right 10",
+    "nodes": [
+      "sculpted_front_right_9"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "rim_front_right": {
+    "name": "Llanta front derecha",
+    "nodes": [
+      "barrel_front_right",
+      "outer_front_right"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_0": {
+    "name": "Radio de llanta rear_left 1",
+    "nodes": [
+      "sculpted_rear_left_0"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_1": {
+    "name": "Radio de llanta rear_left 2",
+    "nodes": [
+      "sculpted_rear_left_1"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_2": {
+    "name": "Radio de llanta rear_left 3",
+    "nodes": [
+      "sculpted_rear_left_2"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_3": {
+    "name": "Radio de llanta rear_left 4",
+    "nodes": [
+      "sculpted_rear_left_3"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_4": {
+    "name": "Radio de llanta rear_left 5",
+    "nodes": [
+      "sculpted_rear_left_4"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_5": {
+    "name": "Radio de llanta rear_left 6",
+    "nodes": [
+      "sculpted_rear_left_5"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_6": {
+    "name": "Radio de llanta rear_left 7",
+    "nodes": [
+      "sculpted_rear_left_6"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_7": {
+    "name": "Radio de llanta rear_left 8",
+    "nodes": [
+      "sculpted_rear_left_7"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_8": {
+    "name": "Radio de llanta rear_left 9",
+    "nodes": [
+      "sculpted_rear_left_8"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_left_9": {
+    "name": "Radio de llanta rear_left 10",
+    "nodes": [
+      "sculpted_rear_left_9"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "rim_rear_left": {
+    "name": "Llanta rear izquierda",
+    "nodes": [
+      "barrel_rear_left",
+      "outer_rear_left"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_0": {
+    "name": "Radio de llanta rear_right 1",
+    "nodes": [
+      "sculpted_rear_right_0"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_1": {
+    "name": "Radio de llanta rear_right 2",
+    "nodes": [
+      "sculpted_rear_right_1"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_2": {
+    "name": "Radio de llanta rear_right 3",
+    "nodes": [
+      "sculpted_rear_right_2"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_3": {
+    "name": "Radio de llanta rear_right 4",
+    "nodes": [
+      "sculpted_rear_right_3"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_4": {
+    "name": "Radio de llanta rear_right 5",
+    "nodes": [
+      "sculpted_rear_right_4"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_5": {
+    "name": "Radio de llanta rear_right 6",
+    "nodes": [
+      "sculpted_rear_right_5"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_6": {
+    "name": "Radio de llanta rear_right 7",
+    "nodes": [
+      "sculpted_rear_right_6"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_7": {
+    "name": "Radio de llanta rear_right 8",
+    "nodes": [
+      "sculpted_rear_right_7"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_8": {
+    "name": "Radio de llanta rear_right 9",
+    "nodes": [
+      "sculpted_rear_right_8"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "spoke_rear_right_9": {
+    "name": "Radio de llanta rear_right 10",
+    "nodes": [
+      "sculpted_rear_right_9"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "rim_rear_right": {
+    "name": "Llanta rear derecha",
+    "nodes": [
+      "barrel_rear_right",
+      "outer_rear_right"
+    ],
+    "file": "running",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "headlight_left": {
+    "name": "Óptica delantera izquierda",
+    "nodes": [
+      "housing_left",
+      "projector_left0",
+      "projector_left1",
+      "reflector_left0",
+      "reflector_left1"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "headlight_right": {
+    "name": "Óptica delantera derecha",
+    "nodes": [
+      "housing_right",
+      "projector_right0",
+      "projector_right1",
+      "reflector_right0",
+      "reflector_right1"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "airbox": {
+    "name": "Admisión ECS de acabado carbono · carcasa",
+    "nodes": [
+      "ecs_shell",
+      "ecs_wall"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
+  },
+  "intake": {
+    "name": "Admisión ECS de acabado carbono · conducto",
+    "nodes": [
+      "ecs_clamp_0",
+      "ecs_clamp_1",
+      "ecs_hose"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
+  },
+  "engine_cover_front": {
+    "name": "Cubierta decorativa delantera del motor",
+    "nodes": [
+      "cover_inlay_left",
+      "cover_inlay_right",
+      "cover_moulding",
+      "cover_rib_left0",
+      "cover_rib_left1",
+      "cover_rib_left2",
+      "cover_rib_right0",
+      "cover_rib_right1",
+      "cover_rib_right2"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
+  },
+  "engine_cover_rear": {
+    "name": "Cubierta decorativa posterior del motor",
+    "nodes": [
+      "engine_ring_0",
+      "engine_ring_1",
+      "engine_ring_2",
+      "engine_ring_3",
+      "rear_cover_shell"
+    ],
+    "file": "base",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "bay"
+  },
+  "coolant_tank": {
+    "name": "Depósito de refrigerante · envolvente",
+    "nodes": [
+      "tank_cap",
+      "tank_seam",
+      "tank_shell"
     ],
     "file": "base",
     "specs": [

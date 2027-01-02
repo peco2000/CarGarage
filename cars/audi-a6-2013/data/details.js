@@ -128,27 +128,6 @@ export default {
   "grille_surround": {
     "does": "Marco cromado de parrilla. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "grille_slat_0": {
-    "does": "Lama de parrilla 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "grille_slat_1": {
-    "does": "Lama de parrilla 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "grille_slat_2": {
-    "does": "Lama de parrilla 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "grille_slat_3": {
-    "does": "Lama de parrilla 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "grille_slat_4": {
-    "does": "Lama de parrilla 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "grille_slat_5": {
-    "does": "Lama de parrilla 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "grille_slat_6": {
-    "does": "Lama de parrilla 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "emblem_0": {
     "does": "Aro de emblema 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
@@ -161,9 +140,6 @@ export default {
   "emblem_3": {
     "does": "Aro de emblema 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "headlight_left": {
-    "does": "Óptica delantera izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "drl_left": {
     "does": "Luz diurna izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
@@ -175,9 +151,6 @@ export default {
   },
   "exhaust_tip_left": {
     "does": "Salida de escape izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "headlight_right": {
-    "does": "Óptica delantera derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "drl_right": {
     "does": "Luz diurna derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -308,18 +281,6 @@ export default {
   "supercharger": {
     "does": "Comprime el aire de admisión. Esta familia utiliza compresor volumétrico; la malla no reproduce sus internos."
   },
-  "engine_cover_front": {
-    "does": "Cubierta decorativa a presión. La guía local permite revisar su retirada y colocación; confirmar que los anclajes coinciden."
-  },
-  "engine_cover_rear": {
-    "does": "Cubierta posterior decorativa a presión; geometría simplificada."
-  },
-  "airbox": {
-    "does": "Admisión ECS con acabado carbono observada en las fotos del propietario. Geometría aproximada; modelo comercial, medidas y referencia exacta no confirmados. No representa la admisión OE."
-  },
-  "coolant_tank": {
-    "does": "Depósito de refrigerante · envolvente. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "radiator": {
     "does": "Radiador · envolvente. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
@@ -368,9 +329,6 @@ export default {
   "ignition_coil_right_2": {
     "does": "Bobina con cuerpo rojo observada en las fotos. El color no identifica fabricante, modelo ni referencia; la malla es ilustrativa."
   },
-  "intake": {
-    "does": "Admisión ECS con acabado carbono observada en las fotos del propietario. Geometría aproximada; modelo comercial, medidas y referencia exacta no confirmados. No representa la admisión OE."
-  },
   "propshaft": {
     "does": "Árbol longitudinal · esquema. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
@@ -392,41 +350,8 @@ export default {
   "tire_front_left": {
     "does": "Neumático front izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "rim_front_left": {
-    "does": "Llanta front izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "hub_front_left": {
     "does": "Centro de rueda front izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_0": {
-    "does": "Radio de llanta front_left 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_1": {
-    "does": "Radio de llanta front_left 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_2": {
-    "does": "Radio de llanta front_left 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_3": {
-    "does": "Radio de llanta front_left 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_4": {
-    "does": "Radio de llanta front_left 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_5": {
-    "does": "Radio de llanta front_left 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_6": {
-    "does": "Radio de llanta front_left 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_7": {
-    "does": "Radio de llanta front_left 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_8": {
-    "does": "Radio de llanta front_left 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_left_9": {
-    "does": "Radio de llanta front_left 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "brake_disc_front_left": {
     "does": "Disco de freno front izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -452,41 +377,8 @@ export default {
   "tire_front_right": {
     "does": "Neumático front derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "rim_front_right": {
-    "does": "Llanta front derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "hub_front_right": {
     "does": "Centro de rueda front derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_0": {
-    "does": "Radio de llanta front_right 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_1": {
-    "does": "Radio de llanta front_right 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_2": {
-    "does": "Radio de llanta front_right 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_3": {
-    "does": "Radio de llanta front_right 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_4": {
-    "does": "Radio de llanta front_right 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_5": {
-    "does": "Radio de llanta front_right 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_6": {
-    "does": "Radio de llanta front_right 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_7": {
-    "does": "Radio de llanta front_right 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_8": {
-    "does": "Radio de llanta front_right 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_front_right_9": {
-    "does": "Radio de llanta front_right 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "brake_disc_front_right": {
     "does": "Disco de freno front derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -515,41 +407,8 @@ export default {
   "tire_rear_left": {
     "does": "Neumático rear izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "rim_rear_left": {
-    "does": "Llanta rear izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "hub_rear_left": {
     "does": "Centro de rueda rear izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_0": {
-    "does": "Radio de llanta rear_left 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_1": {
-    "does": "Radio de llanta rear_left 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_2": {
-    "does": "Radio de llanta rear_left 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_3": {
-    "does": "Radio de llanta rear_left 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_4": {
-    "does": "Radio de llanta rear_left 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_5": {
-    "does": "Radio de llanta rear_left 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_6": {
-    "does": "Radio de llanta rear_left 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_7": {
-    "does": "Radio de llanta rear_left 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_8": {
-    "does": "Radio de llanta rear_left 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_left_9": {
-    "does": "Radio de llanta rear_left 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "brake_disc_rear_left": {
     "does": "Disco de freno rear izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -575,41 +434,8 @@ export default {
   "tire_rear_right": {
     "does": "Neumático rear derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "rim_rear_right": {
-    "does": "Llanta rear derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "hub_rear_right": {
     "does": "Centro de rueda rear derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_0": {
-    "does": "Radio de llanta rear_right 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_1": {
-    "does": "Radio de llanta rear_right 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_2": {
-    "does": "Radio de llanta rear_right 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_3": {
-    "does": "Radio de llanta rear_right 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_4": {
-    "does": "Radio de llanta rear_right 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_5": {
-    "does": "Radio de llanta rear_right 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_6": {
-    "does": "Radio de llanta rear_right 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_7": {
-    "does": "Radio de llanta rear_right 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_8": {
-    "does": "Radio de llanta rear_right 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "spoke_rear_right_9": {
-    "does": "Radio de llanta rear_right 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "brake_disc_rear_right": {
     "does": "Disco de freno rear derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -643,5 +469,179 @@ export default {
   },
   "breather_line": {
     "does": "Tubería de respiración · esquema. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "grille_slat_0": {
+    "does": "Lama de parrilla 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "grille_slat_1": {
+    "does": "Lama de parrilla 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "grille_slat_2": {
+    "does": "Lama de parrilla 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "grille_slat_3": {
+    "does": "Lama de parrilla 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "grille_slat_4": {
+    "does": "Lama de parrilla 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "grille_slat_5": {
+    "does": "Lama de parrilla 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "grille_slat_6": {
+    "does": "Lama de parrilla 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_0": {
+    "does": "Radio de llanta front_left 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_1": {
+    "does": "Radio de llanta front_left 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_2": {
+    "does": "Radio de llanta front_left 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_3": {
+    "does": "Radio de llanta front_left 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_4": {
+    "does": "Radio de llanta front_left 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_5": {
+    "does": "Radio de llanta front_left 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_6": {
+    "does": "Radio de llanta front_left 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_7": {
+    "does": "Radio de llanta front_left 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_8": {
+    "does": "Radio de llanta front_left 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_left_9": {
+    "does": "Radio de llanta front_left 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rim_front_left": {
+    "does": "Llanta front izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_0": {
+    "does": "Radio de llanta front_right 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_1": {
+    "does": "Radio de llanta front_right 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_2": {
+    "does": "Radio de llanta front_right 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_3": {
+    "does": "Radio de llanta front_right 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_4": {
+    "does": "Radio de llanta front_right 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_5": {
+    "does": "Radio de llanta front_right 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_6": {
+    "does": "Radio de llanta front_right 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_7": {
+    "does": "Radio de llanta front_right 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_8": {
+    "does": "Radio de llanta front_right 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_front_right_9": {
+    "does": "Radio de llanta front_right 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rim_front_right": {
+    "does": "Llanta front derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_0": {
+    "does": "Radio de llanta rear_left 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_1": {
+    "does": "Radio de llanta rear_left 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_2": {
+    "does": "Radio de llanta rear_left 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_3": {
+    "does": "Radio de llanta rear_left 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_4": {
+    "does": "Radio de llanta rear_left 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_5": {
+    "does": "Radio de llanta rear_left 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_6": {
+    "does": "Radio de llanta rear_left 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_7": {
+    "does": "Radio de llanta rear_left 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_8": {
+    "does": "Radio de llanta rear_left 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_left_9": {
+    "does": "Radio de llanta rear_left 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rim_rear_left": {
+    "does": "Llanta rear izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_0": {
+    "does": "Radio de llanta rear_right 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_1": {
+    "does": "Radio de llanta rear_right 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_2": {
+    "does": "Radio de llanta rear_right 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_3": {
+    "does": "Radio de llanta rear_right 4. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_4": {
+    "does": "Radio de llanta rear_right 5. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_5": {
+    "does": "Radio de llanta rear_right 6. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_6": {
+    "does": "Radio de llanta rear_right 7. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_7": {
+    "does": "Radio de llanta rear_right 8. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_8": {
+    "does": "Radio de llanta rear_right 9. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "spoke_rear_right_9": {
+    "does": "Radio de llanta rear_right 10. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rim_rear_right": {
+    "does": "Llanta rear derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "headlight_left": {
+    "does": "Óptica delantera izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "headlight_right": {
+    "does": "Óptica delantera derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "airbox": {
+    "does": "Admisión ECS con acabado carbono observada en las fotos del propietario. Geometría aproximada; modelo comercial, medidas y referencia exacta no confirmados. No representa la admisión OE."
+  },
+  "intake": {
+    "does": "Admisión ECS con acabado carbono observada en las fotos del propietario. Geometría aproximada; modelo comercial, medidas y referencia exacta no confirmados. No representa la admisión OE."
+  },
+  "engine_cover_front": {
+    "does": "Cubierta decorativa a presión. La guía local permite revisar su retirada y colocación; confirmar que los anclajes coinciden."
+  },
+  "engine_cover_rear": {
+    "does": "Cubierta posterior decorativa a presión; geometría simplificada."
+  },
+  "coolant_tank": {
+    "does": "Depósito de refrigerante · envolvente. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   }
 };

@@ -5,7 +5,7 @@ import { setup, get, build } from './scene.js';
 // A separate assembly viewer: explosion is a visual spread, never a removal order.
 export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   const scene = setup(renderer); scene.background = new THREE.Color(0x172027);
   scene.userData.aim({at:[0,4,-15],turn:-25,reach:35});
   const camera = new THREE.PerspectiveCamera(38, 1, .1, 600);
@@ -15,7 +15,7 @@ export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(320, 320), new THREE.ShadowMaterial({ opacity: .18 }));
   floor.rotation.x = -Math.PI / 2; floor.position.y = -.05; floor.receiveShadow = true; scene.add(floor);
   const grid = new THREE.GridHelper(180, 36, 0x384953, 0x25333c); grid.position.y = -.03;
-  grid.material.transparent = true; grid.material.opacity = .38; scene.add(grid);
+  grid.material.transparent = true; grid.material.opacity = .10; scene.add(grid);
   scene.add(new THREE.HemisphereLight(0xd7e8f2, 0x404045, 1.25));
   const nodes = new Map(), owners = new Map(), hidden = new Set(), layers = new Map(Object.keys(files).map(k => [k, true]));
   let selected = null, isolated = false, explosion = 0, tick = 0, pointerStart = null;
@@ -39,11 +39,12 @@ export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
       node.traverse(m => { if (m.isMesh) { m.userData.atlasOwner = id; m.material = m.material.clone();
         if(m.material.name==='silver') {
           const old=m.material;
-          m.material=new THREE.MeshPhysicalMaterial({name:'silver',color:old.color,metalness:.82,roughness:.28,clearcoat:1,clearcoatRoughness:.16,side:THREE.DoubleSide});
+          m.material=new THREE.MeshPhysicalMaterial({name:'silver',color:old.color,metalness:.88,roughness:.22,clearcoat:1,clearcoatRoughness:.12,side:THREE.DoubleSide});
           old.dispose();
         }
         if(m.material.name==='headlight'){m.material.color.setHex(0x394d5a);m.material.metalness=.65;m.material.roughness=.14;}
         if(m.material.name==='glass'){m.material.color.setHex(0x233945);m.material.metalness=.15;m.material.roughness=.12;}
+        if(m.material.name==='led'){m.material.emissive.copy(m.material.color);m.material.emissiveIntensity=.24;}
         m.userData.originalColor = m.material.color.clone(); } });
       nodes.set(node.name, node);
     }
@@ -56,7 +57,7 @@ export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
       const { id, file, base, center } = node.userData.atlas;
       node.visible = layers.get(file) && !hidden.has(id) && (!isolated || selected === id);
       node.position.copy(base).addScaledVector(center.clone().sub(carCenter), explosion * .72);
-      node.traverse(m => { if (m.isMesh) { m.material.color.copy(m.userData.originalColor); m.material.emissive.setHex(id === selected ? 0x1c7189 : 0); m.material.emissiveIntensity = id === selected ? .55 : 0; } });
+      node.traverse(m => { if (m.isMesh) { m.material.color.copy(m.userData.originalColor); m.material.emissive.setHex(id === selected ? 0x1c7189 : m.material.name==='led'?0xb8d5ec:0); m.material.emissiveIntensity = id === selected ? .55 : m.material.name==='led'?.24:0; } });
     }
     holder.updateMatrixWorld(true);
     outline.visible = !!selected && objectsFor(selected).some(o => o.visible);
