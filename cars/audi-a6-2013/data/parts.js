@@ -383,27 +383,12 @@ const parts = {
   "trunk_lid": {
     "name": "Tapa del baúl",
     "nodes": [
-      "trunk_lid"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "roof": {
-    "name": "Techo",
-    "nodes": [
-      "roof"
+      "trunk_lid",
+      "rear_emblem_0",
+      "rear_emblem_1",
+      "rear_emblem_2",
+      "rear_emblem_3",
+      "trunk_lip"
     ],
     "file": "body",
     "specs": [
@@ -480,46 +465,6 @@ const parts = {
     ],
     "area": "car"
   },
-  "glass_front_left": {
-    "name": "Cristal delantero izquierda",
-    "nodes": [
-      "glass_front_left"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "glass_rear_left": {
-    "name": "Cristal trasero izquierda",
-    "nodes": [
-      "glass_rear_left"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "a_pillar_left": {
     "name": "Pilar A izquierda",
     "nodes": [
@@ -580,26 +525,6 @@ const parts = {
     ],
     "area": "car"
   },
-  "window_trim_left": {
-    "name": "Marco de ventanillas izquierda",
-    "nodes": [
-      "window_trim_left"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "mirror_left": {
     "name": "Retrovisor izquierda",
     "nodes": [
@@ -624,46 +549,6 @@ const parts = {
     "name": "Intermitente de retrovisor izquierda",
     "nodes": [
       "mirror_indicator_left"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "glass_front_right": {
-    "name": "Cristal delantero derecha",
-    "nodes": [
-      "glass_front_right"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "glass_rear_right": {
-    "name": "Cristal trasero derecha",
-    "nodes": [
-      "glass_rear_right"
     ],
     "file": "body",
     "specs": [
@@ -724,26 +609,6 @@ const parts = {
     "name": "Pilar B derecha",
     "nodes": [
       "b_pillar_right"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "window_trim_right": {
-    "name": "Marco de ventanillas derecha",
-    "nodes": [
-      "window_trim_right"
     ],
     "file": "body",
     "specs": [
@@ -980,26 +845,6 @@ const parts = {
     ],
     "area": "car"
   },
-  "taillight_left": {
-    "name": "Óptica trasera izquierda",
-    "nodes": [
-      "taillight_left"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
   "exhaust_tip_left": {
     "name": "Salida de escape izquierda",
     "nodes": [
@@ -1044,26 +889,6 @@ const parts = {
     "name": "Entrada inferior derecha",
     "nodes": [
       "lower_intake_right"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
-  },
-  "taillight_right": {
-    "name": "Óptica trasera derecha",
-    "nodes": [
-      "taillight_right"
     ],
     "file": "body",
     "specs": [
@@ -1163,27 +988,21 @@ const parts = {
   "dashboard": {
     "name": "Tablero negro",
     "nodes": [
-      "dashboard"
-    ],
-    "file": "cabin",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "cabin"
-  },
-  "dashboard_wood": {
-    "name": "Moldura marrón del tablero",
-    "nodes": [
-      "dashboard_wood"
+      "dashboard",
+      "dash_louver_left0",
+      "dash_louver_left1",
+      "dash_louver_left2",
+      "dash_louver_left3",
+      "dash_louver_left4",
+      "dash_louver_right0",
+      "dash_louver_right1",
+      "dash_louver_right2",
+      "dash_louver_right3",
+      "dash_louver_right4",
+      "dash_vent_left",
+      "dash_vent_right",
+      "hazard_button",
+      "hazard_triangle"
     ],
     "file": "cabin",
     "specs": [
@@ -1204,26 +1023,6 @@ const parts = {
     "name": "Filete metálico del tablero",
     "nodes": [
       "dashboard_bright_trim"
-    ],
-    "file": "cabin",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "cabin"
-  },
-  "rmc_display": {
-    "name": "Pantalla multimedia recogida",
-    "nodes": [
-      "rmc_display"
     ],
     "file": "cabin",
     "specs": [
@@ -1873,26 +1672,6 @@ const parts = {
       ]
     ],
     "area": "cabin"
-  },
-  "headliner": {
-    "name": "Revestimiento claro del techo",
-    "nodes": [
-      "headliner"
-    ],
-    "file": "body",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "car"
   },
   "battery": {
     "name": "Batería · envolvente en baúl",
@@ -3215,6 +2994,262 @@ const parts = {
       ]
     ],
     "area": "bay"
+  },
+  "roof": {
+    "name": "Techo",
+    "nodes": [
+      "roof_antenna_base",
+      "roof_antenna_fin",
+      "roof_panel_0",
+      "roof_panel_1"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "headliner": {
+    "name": "Revestimiento claro del techo",
+    "nodes": [
+      "headliner",
+      "lining_1",
+      "lining_2",
+      "lining_3",
+      "overhead_console"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "glass_front_left": {
+    "name": "Cristal delantero izquierda",
+    "nodes": [
+      "front_curved_glass_left"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "glass_rear_left": {
+    "name": "Cristal trasero izquierda",
+    "nodes": [
+      "quarter_divider_left",
+      "rear_curved_glass_left"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "window_trim_left": {
+    "name": "Marco de ventanillas izquierda",
+    "nodes": [
+      "curved_trim_left"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "taillight_left": {
+    "name": "Óptica trasera izquierda",
+    "nodes": [
+      "tail_guide_left0",
+      "tail_guide_left1",
+      "tail_reverse_left",
+      "tail_shell_left"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "glass_front_right": {
+    "name": "Cristal delantero derecha",
+    "nodes": [
+      "front_curved_glass_right"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "glass_rear_right": {
+    "name": "Cristal trasero derecha",
+    "nodes": [
+      "quarter_divider_right",
+      "rear_curved_glass_right"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "window_trim_right": {
+    "name": "Marco de ventanillas derecha",
+    "nodes": [
+      "curved_trim_right"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "taillight_right": {
+    "name": "Óptica trasera derecha",
+    "nodes": [
+      "tail_guide_right0",
+      "tail_guide_right1",
+      "tail_reverse_right",
+      "tail_shell_right"
+    ],
+    "file": "body",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "car"
+  },
+  "dashboard_wood": {
+    "name": "Moldura marrón del tablero",
+    "nodes": [
+      "wood_fascia"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "rmc_display": {
+    "name": "Pantalla multimedia desplegada",
+    "nodes": [
+      "mmi_border",
+      "mmi_screen"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
   },
   "grille_slat_0": {
     "name": "Lama de parrilla 1",

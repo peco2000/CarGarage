@@ -59,9 +59,6 @@ export default {
   "trunk_lid": {
     "does": "Tapa del baúl. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "roof": {
-    "does": "Techo. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "liner_front_right": {
     "does": "Revestimiento del pasarruedas delantero derecho. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
@@ -70,12 +67,6 @@ export default {
   },
   "rear_glass": {
     "does": "Luneta. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "glass_front_left": {
-    "does": "Cristal delantero izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "glass_rear_left": {
-    "does": "Cristal trasero izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "a_pillar_left": {
     "does": "Pilar A izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -86,20 +77,11 @@ export default {
   "b_pillar_left": {
     "does": "Pilar B izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "window_trim_left": {
-    "does": "Marco de ventanillas izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "mirror_left": {
     "does": "Retrovisor izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "mirror_indicator_left": {
     "does": "Intermitente de retrovisor izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "glass_front_right": {
-    "does": "Cristal delantero derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "glass_rear_right": {
-    "does": "Cristal trasero derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "a_pillar_right": {
     "does": "Pilar A derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -109,9 +91,6 @@ export default {
   },
   "b_pillar_right": {
     "does": "Pilar B derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "window_trim_right": {
-    "does": "Marco de ventanillas derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "mirror_right": {
     "does": "Retrovisor derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -146,9 +125,6 @@ export default {
   "lower_intake_left": {
     "does": "Entrada inferior izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "taillight_left": {
-    "does": "Óptica trasera izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "exhaust_tip_left": {
     "does": "Salida de escape izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
@@ -157,9 +133,6 @@ export default {
   },
   "lower_intake_right": {
     "does": "Entrada inferior derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "taillight_right": {
-    "does": "Óptica trasera derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "exhaust_tip_right": {
     "does": "Salida de escape derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -176,14 +149,8 @@ export default {
   "dashboard": {
     "does": "Tablero negro. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "dashboard_wood": {
-    "does": "Moldura marrón del tablero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
   "dashboard_bright_trim": {
     "does": "Filete metálico del tablero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "rmc_display": {
-    "does": "Pantalla multimedia recogida. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "instrument_cluster": {
     "does": "Detalle visible en las fotos del propietario. Forma simplificada; referencia OE, fijaciones y dimensiones sin verificar."
@@ -268,9 +235,6 @@ export default {
   },
   "rear_climate": {
     "does": "Panel trasero con dos mandos, AUTO/OFF y aireadores observado en las fotos. No se infiere referencia OE ni código PR."
-  },
-  "headliner": {
-    "does": "Revestimiento claro del techo. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "battery": {
     "does": "Batería · envolvente en baúl. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -469,6 +433,42 @@ export default {
   },
   "breather_line": {
     "does": "Tubería de respiración · esquema. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "roof": {
+    "does": "Techo. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "headliner": {
+    "does": "Revestimiento claro del techo. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "glass_front_left": {
+    "does": "Cristal delantero izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "glass_rear_left": {
+    "does": "Cristal trasero izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "window_trim_left": {
+    "does": "Marco de ventanillas izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "taillight_left": {
+    "does": "Óptica trasera izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "glass_front_right": {
+    "does": "Cristal delantero derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "glass_rear_right": {
+    "does": "Cristal trasero derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "window_trim_right": {
+    "does": "Marco de ventanillas derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "taillight_right": {
+    "does": "Óptica trasera derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "dashboard_wood": {
+    "does": "Moldura marrón del tablero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rmc_display": {
+    "does": "Pantalla retráctil representada desplegada según la nueva foto del propietario. La imagen anterior también la muestra recogida; no se reproduce contenido privado de las pantallas."
   },
   "grille_slat_0": {
     "does": "Lama de parrilla 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."

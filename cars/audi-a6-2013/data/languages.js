@@ -1,5 +1,8 @@
 // UI translations. Untranslated technical source text retains its original language.
 export default {
+  "Pantalla multimedia desplegada": "Raised multimedia display",
+  "Pantalla retráctil representada desplegada según la nueva foto del propietario. La imagen anterior también la muestra recogida; no se reproduce contenido privado de las pantallas.": "Retractable display shown raised, as seen in the new owner photo. An earlier photo also shows it retracted; private screen content is not reproduced.",
+
   "Los originales no se distribuyen. La app y el ZIP incluyen 25 copias con censura asistida por IA, vinculadas sólo a piezas visibles. Las fotos agregadas con el botón de carga quedan sólo en ese navegador.": "Originals are not distributed. The app and ZIP include 25 copies with AI-assisted privacy edits, linked only to visible parts. Photos added with the upload button stay only in that browser.",
   "Tus fotos ahora se reflejan en los materiales, asientos, volante, paneles de puertas y mandos del interior, y en los detalles visibles de admisión y bobinas. La galería incluye copias censuradas; los originales y sus identificadores siguen privados.": "Your photos inform the cabin materials, seats, steering wheel, door panels and controls, plus visible intake and coil details. The gallery includes redacted copies; originals and identifiers remain private.",
 
