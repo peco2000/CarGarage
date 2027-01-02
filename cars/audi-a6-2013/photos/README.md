@@ -20,3 +20,7 @@ AudiPartsGiant aporta fotografías reales del producto identificado por MPN comp
 Town Tools supplies an image of the Connect 32470 alternative explicitly cross-referenced to OE N10442003. Its pack contents are not an installation quantity. Exact OE identity and 2013 V6 gasoline applicability are independently crosschecked in AudiPartsGiant; this is not a Genuine product image.
 
 Town Tools aporta la foto de la alternativa Connect 32470 con cruce explícito a OE N10442003. El contenido del paquete no es una cantidad de montaje. AudiPartsGiant confirma de forma independiente la identidad OE y aplicación candidata a 2013 V6 gasolina; la foto no corresponde a un producto Genuine.
+
+Las fotos privadas del propietario se usan como referencia visual para el modelo y la ficha: interior negro y marrón, revestimiento claro, volante con levas, BOSE, climatización trasera, admisión ECS y bobinas rojas. No se incluyen los originales, texturas extraídas de ellos ni identificadores. Las observaciones de acabado no confirman códigos PR ni referencias montadas.
+
+Private owner photos inform the model and profile’s visible details. Original files, extracted photo textures and private identifiers are excluded. Observed finishes do not establish PR codes or installed part numbers.

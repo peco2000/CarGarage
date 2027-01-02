@@ -19,7 +19,7 @@ Abre el atlas en el navegador y sirve los archivos sólo en la computadora local
 ## Estado actual
 
 - Atlas con rotación, zoom, capas, selección, búsqueda, aislamiento y separación visual de conjuntos.
-- Cuatro archivos 3D con 197 objetos gráficos seleccionables.
+- Cuatro archivos 3D con 215 objetos gráficos seleccionables; interior y detalles de admisión/bobinas adaptados a las fotos privadas del propietario.
 - 2634 referencias OE documentadas, con posiciones, cantidades y condiciones de aplicación cuando la fuente las publica.
 - Imágenes de proveedores para 1466 referencias, incluidas fotos de piezas usadas de otras unidades y productos comerciales identificados. Se amplían dentro de la app y requieren conexión.
 - Fotos propias por pieza guardadas sólo en el navegador, sin publicación.

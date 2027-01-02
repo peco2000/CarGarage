@@ -98,6 +98,7 @@ export async function createAtlas(canvas, { parts, files, onPick, onStatus }) {
     hide(id, on = true) { on ? hidden.add(id) : hidden.delete(id); paint(); },
     hidden: id => hidden.has(id),
     pose({ remove = [], fit = [] }) { for (const id of remove) hidden.add(id); for (const id of fit) hidden.delete(id); paint(); },
+    view({from, at}) { controls.target.fromArray(at); camera.position.fromArray(from); controls.update(); },
     reset() { hidden.clear(); isolated = false; selected = null; explosion = 0; for (const key of layers.keys()) layers.set(key, true); paint(); frame(); },
     showAll() { hidden.clear(); paint(); },
     dispose() { cancelAnimationFrame(tick); observer.disconnect(); controls.dispose(); renderer.dispose(); },

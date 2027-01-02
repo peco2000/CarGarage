@@ -46,11 +46,11 @@ def panel(name,label,polygon,material=0,file='body'):
     add(name,label,polygon,[list(range(len(polygon)))],material,file)
 
 
-def ellipsoid(name, label, center, radii, material=0, file='body'):
+def ellipsoid(name, label, center, radii, material=0, file='body', rings=24, sectors=48):
     rows=[]
-    for j in range(25):
-        latitude=math.pi*j/24
-        rows.append([[center[0]+radii[0]*math.sin(latitude)*math.cos(k*math.tau/48),
+    for j in range(rings+1):
+        latitude=math.pi*j/rings
+        rows.append([[center[0]+radii[0]*math.sin(latitude)*math.cos(k*math.tau/sectors),
                       center[1]+radii[1]*math.cos(latitude),
-                      center[2]+radii[2]*math.sin(latitude)*math.sin(k*math.tau/48)] for k in range(49)])
+                      center[2]+radii[2]*math.sin(latitude)*math.sin(k*math.tau/sectors)] for k in range(sectors+1)])
     surface(name,label,rows,material,file)

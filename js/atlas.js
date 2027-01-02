@@ -7,7 +7,7 @@ const el = (tag, text, cls) => { const e = document.createElement(tag); if (text
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const codeKey = s => normalize(s || '').replace(/[^a-z0-9]/g, '');
 const labels = car.assemblyLabels || {};
-let viewer, tab = 'parts', selected = null, activeGuide = null, stepIndex = 0, guideLayers = null, catalogGroup = '', photoOnly = false;
+let viewer, tab = 'parts', selected = null, activeGuide = null, stepIndex = 0, guideLayers = null, catalogGroup = '', photoOnly = false, previewLayers = null, previewView = null;
 const content = handbook || { chapters: [], guides: [], photoReferences: [], limitation: 'Sin contenido técnico cargado.' };
 
 function button(text, action, cls) { const b = el('button', text, cls); b.addEventListener('click', action); return b; }
@@ -22,6 +22,10 @@ function provenance(sources = []) {
   return box;
 }
 function resetGuide() {
+  if (previewLayers) for (const [key,on] of Object.entries(previewLayers)) {
+    viewer?.layer(key,on); const box=$('atlas-layers').querySelector(`[data-layer="${key}"]`); if(box)box.checked=on;
+  }
+  previewLayers = null; previewView = null;
   if (activeGuide) {
     viewer?.showAll();
     for (const [key, on] of Object.entries(guideLayers || {})) {
@@ -35,8 +39,10 @@ function welcome() {
   r.append(el('h3','Qué contiene esta versión'),facts([['Referencias OE',String(catalog.length)],['Referencias con imagen de proveedor',String(catalog.filter(c=>c.photos?.length).length)],['Objetos visuales',String(Object.keys(parts).length)],['Conjuntos',String(Object.keys(files).length)],['Capítulos locales',String(content.chapters.length)],['Guías locales',String(content.guides.length)]]));
   const coverage = content.chapters.find(chapter => chapter.id === content.coverageChapter);
   if (coverage) r.append(button('Ver cobertura del catálogo',()=>openChapter(coverage),'atlas-related'));
+  const observed = content.chapters.find(chapter => chapter.id === content.photoReferenceChapter);
+  if (observed) r.append(button('Detalles observados en tu auto',()=>openChapter(observed),'atlas-related'));
   const photos = el('details'); photos.append(el('summary','Cómo se construyó el modelo'));
-  photos.append(el('p','Exterior paramétrico construido observando fotos reales de otra unidad y dimensiones Audi. Los componentes internos no fotografiados son esquemáticos. No es fotogrametría ni una réplica verificada de tu auto.'));
+  photos.append(el('p',content.modelBasis || 'Exterior paramétrico construido observando fotos reales de otra unidad y dimensiones Audi. Los componentes internos no fotografiados son esquemáticos. No es fotogrametría ni una réplica verificada de tu auto.'));
   for (const p of content.photoReferences) { photos.append(el('h4',p.name),el('p',p.used)); }
   r.append(photos,button('Leer alcance del desarme',()=>openChapter(content.chapters.find(c=>c.id==='disassembly'))));
 }
@@ -73,9 +79,16 @@ function openCatalog(record) {
 }
 function openChapter(c) {
   if (!c) return; resetGuide(); selected = c.part; viewer?.select(c.part);
+  if (c.layers) previewLayers=Object.fromEntries([...$('atlas-layers').querySelectorAll('input')].map(box=>[box.dataset.layer,box.checked]));
+  if (c.layers) for (const [key,on] of Object.entries(c.layers)) {
+    viewer?.layer(key,on); const box=$('atlas-layers').querySelector(`[data-layer="${key}"]`); if(box)box.checked=on;
+  }
+  previewView = c.view || null; if (previewView) viewer?.view(previewView);
   const r=$('atlas-reader');r.replaceChildren(el('div',c.category,'atlas-eyebrow'),el('h2',c.title),badge(c.status),el('p',c.intro));
   for (const s of c.sections)r.append(el('h3',s.title),el('p',s.text));
-  if(c.facts.length)r.append(facts(c.facts));r.append(provenance(c.sources));
+  if(c.facts.length)r.append(facts(c.facts));
+  for (const id of c.related || []) { const chapter=content.chapters.find(item=>item.id===id); if(chapter)r.append(button(chapter.title,()=>openChapter(chapter),'atlas-related')); }
+  r.append(provenance(c.sources));
 }
 function openGuide(g, resume = false) {
   if (!g) return; resetGuide(); activeGuide=g;
@@ -136,6 +149,8 @@ $('atlas-reset').addEventListener('click',()=>{resetGuide();selected=null;viewer
 welcome();drawList();
 try{
   viewer=await createAtlas($('atlas-canvas'),{parts,files,onPick:id=>{resetGuide();selectPart(id);},onStatus:msg=>{$('load').textContent=msg;}});
+  for (const box of $('atlas-layers').querySelectorAll('input')) viewer.layer(box.dataset.layer,box.checked);
+  if (previewView) viewer.view(previewView);
   if(selected)viewer.select(selected);
   $('load').hidden=true;
 }catch(error){$('load').textContent='No se pudo abrir el visor 3D. El manual local sigue disponible.';console.error(error);}

@@ -1341,7 +1341,7 @@ const parts = {
     "area": "cabin"
   },
   "dashboard": {
-    "name": "Tablero",
+    "name": "Tablero negro",
     "nodes": [
       "dashboard"
     ],
@@ -1360,8 +1360,48 @@ const parts = {
     ],
     "area": "cabin"
   },
+  "dashboard_wood": {
+    "name": "Moldura marrón del tablero",
+    "nodes": [
+      "dashboard_wood"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "dashboard_bright_trim": {
+    "name": "Filete metálico del tablero",
+    "nodes": [
+      "dashboard_bright_trim"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
   "rmc_display": {
-    "name": "Pantalla RMC · representación",
+    "name": "Pantalla multimedia recogida",
     "nodes": [
       "rmc_display"
     ],
@@ -1370,6 +1410,28 @@ const parts = {
       [
         "Geometría",
         "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "instrument_cluster": {
+    "name": "Cuadro de instrumentos",
+    "nodes": [
+      "instrument_cluster",
+      "gauge_3.35",
+      "gauge_5.5"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
         "check"
       ],
       [
@@ -1400,10 +1462,10 @@ const parts = {
     ],
     "area": "cabin"
   },
-  "rmc_controls": {
-    "name": "Mando multimedia",
+  "console_wood": {
+    "name": "Moldura marrón de consola",
     "nodes": [
-      "rmc_controls"
+      "console_wood"
     ],
     "file": "cabin",
     "specs": [
@@ -1420,8 +1482,322 @@ const parts = {
     ],
     "area": "cabin"
   },
+  "console_armrest": {
+    "name": "Apoyabrazos central negro",
+    "nodes": [
+      "console_armrest"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "rmc_controls": {
+    "name": "Mando multimedia",
+    "nodes": [
+      "rmc_controls",
+      "multimedia_dial"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "gear_selector": {
+    "name": "Selector de transmisión",
+    "nodes": [
+      "gear_selector",
+      "gear_selector_grip"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "seat_base_left": {
+    "name": "Banqueta delantera izquierda",
+    "nodes": [
+      "seat_base_left",
+      "seat_base_left_bolster_0",
+      "seat_base_left_bolster_1"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "seat_back_left": {
+    "name": "Respaldo delantero izquierda",
+    "nodes": [
+      "seat_back_left",
+      "seat_back_left_bolster_0",
+      "seat_back_left_bolster_1"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "headrest_left": {
+    "name": "Apoyacabezas izquierda",
+    "nodes": [
+      "headrest_left"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "door_card_front_left": {
+    "name": "Panel interior delantero izquierda",
+    "nodes": [
+      "door_front_left_card",
+      "door_front_left_wood",
+      "door_front_left_handle",
+      "door_front_left_armrest",
+      "door_front_left_speaker",
+      "door_front_left_grille_0",
+      "door_front_left_grille_1",
+      "door_front_left_grille_2",
+      "door_front_left_grille_3",
+      "door_front_left_grille_4",
+      "door_front_left_grille_5",
+      "door_front_left_grille_6"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "door_card_rear_left": {
+    "name": "Panel interior trasero izquierda",
+    "nodes": [
+      "door_rear_left_card",
+      "door_rear_left_wood",
+      "door_rear_left_handle",
+      "door_rear_left_armrest",
+      "door_rear_left_speaker",
+      "door_rear_left_grille_0",
+      "door_rear_left_grille_1",
+      "door_rear_left_grille_2",
+      "door_rear_left_grille_3",
+      "door_rear_left_grille_4",
+      "door_rear_left_grille_5",
+      "door_rear_left_grille_6"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "seat_base_right": {
+    "name": "Banqueta delantera derecha",
+    "nodes": [
+      "seat_base_right",
+      "seat_base_right_bolster_0",
+      "seat_base_right_bolster_1"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "seat_back_right": {
+    "name": "Respaldo delantero derecha",
+    "nodes": [
+      "seat_back_right",
+      "seat_back_right_bolster_0",
+      "seat_back_right_bolster_1"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "headrest_right": {
+    "name": "Apoyacabezas derecha",
+    "nodes": [
+      "headrest_right"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "door_card_front_right": {
+    "name": "Panel interior delantero derecha",
+    "nodes": [
+      "door_front_right_card",
+      "door_front_right_wood",
+      "door_front_right_handle",
+      "door_front_right_armrest",
+      "door_front_right_speaker",
+      "door_front_right_grille_0",
+      "door_front_right_grille_1",
+      "door_front_right_grille_2",
+      "door_front_right_grille_3",
+      "door_front_right_grille_4",
+      "door_front_right_grille_5",
+      "door_front_right_grille_6"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "door_card_rear_right": {
+    "name": "Panel interior trasero derecha",
+    "nodes": [
+      "door_rear_right_card",
+      "door_rear_right_wood",
+      "door_rear_right_handle",
+      "door_rear_right_armrest",
+      "door_rear_right_speaker",
+      "door_rear_right_grille_0",
+      "door_rear_right_grille_1",
+      "door_rear_right_grille_2",
+      "door_rear_right_grille_3",
+      "door_rear_right_grille_4",
+      "door_rear_right_grille_5",
+      "door_rear_right_grille_6"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
   "rear_bench": {
-    "name": "Banqueta trasera",
+    "name": "Banqueta trasera de cuero negro",
     "nodes": [
       "rear_bench"
     ],
@@ -1441,9 +1817,69 @@ const parts = {
     "area": "cabin"
   },
   "rear_backrest": {
-    "name": "Respaldo trasero",
+    "name": "Respaldo trasero de cuero negro",
     "nodes": [
       "rear_backrest"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "rear_headrest_0": {
+    "name": "Apoyacabezas trasero",
+    "nodes": [
+      "rear_headrest_0"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "rear_headrest_1": {
+    "name": "Apoyacabezas trasero",
+    "nodes": [
+      "rear_headrest_1"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Aproximada; no usar como referencia de taller",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "rear_headrest_2": {
+    "name": "Apoyacabezas trasero",
+    "nodes": [
+      "rear_headrest_2"
     ],
     "file": "cabin",
     "specs": [
@@ -1501,9 +1937,33 @@ const parts = {
     "area": "cabin"
   },
   "steering_wheel": {
-    "name": "Volante · representación",
+    "name": "Volante de tres radios",
     "nodes": [
-      "steering_wheel"
+      "steering_wheel",
+      "wheel_hub",
+      "wheel_spoke_0",
+      "wheel_spoke_1",
+      "wheel_spoke_2"
+    ],
+    "file": "cabin",
+    "specs": [
+      [
+        "Geometría",
+        "Estimación visual; no medición ni CAD de la unidad",
+        "check"
+      ],
+      [
+        "Representación",
+        "Referenciada visualmente; no CAD de taller",
+        "check"
+      ]
+    ],
+    "area": "cabin"
+  },
+  "shift_paddle_right": {
+    "name": "Leva de cambio",
+    "nodes": [
+      "shift_paddle_right"
     ],
     "file": "cabin",
     "specs": [
@@ -1520,10 +1980,10 @@ const parts = {
     ],
     "area": "cabin"
   },
-  "seat_base_left": {
-    "name": "Banqueta delantera izquierda",
+  "shift_paddle_left": {
+    "name": "Leva de cambio",
     "nodes": [
-      "seat_base_left"
+      "shift_paddle_left"
     ],
     "file": "cabin",
     "specs": [
@@ -1540,16 +2000,28 @@ const parts = {
     ],
     "area": "cabin"
   },
-  "seat_back_left": {
-    "name": "Respaldo delantero izquierda",
+  "rear_vents": {
+    "name": "Aireadores traseros de consola",
     "nodes": [
-      "seat_back_left"
+      "rear_vent_frame",
+      "rear_vent_-1",
+      "rear_vent_-1_slat_0",
+      "rear_vent_-1_slat_1",
+      "rear_vent_-1_slat_2",
+      "rear_vent_-1_slat_3",
+      "rear_vent_-1_slat_4",
+      "rear_vent_1",
+      "rear_vent_1_slat_0",
+      "rear_vent_1_slat_1",
+      "rear_vent_1_slat_2",
+      "rear_vent_1_slat_3",
+      "rear_vent_1_slat_4"
     ],
     "file": "cabin",
     "specs": [
       [
         "Geometría",
-        "Aproximada; no usar como referencia de taller",
+        "Estimación visual; no medición ni CAD de la unidad",
         "check"
       ],
       [
@@ -1560,16 +2032,18 @@ const parts = {
     ],
     "area": "cabin"
   },
-  "headrest_left": {
-    "name": "Apoyacabezas izquierda",
+  "rear_climate": {
+    "name": "Climatización trasera con dos mandos",
     "nodes": [
-      "headrest_left"
+      "rear_climate",
+      "rear_climate_dial_-1",
+      "rear_climate_dial_1"
     ],
     "file": "cabin",
     "specs": [
       [
         "Geometría",
-        "Aproximada; no usar como referencia de taller",
+        "Estimación visual; no medición ni CAD de la unidad",
         "check"
       ],
       [
@@ -1580,12 +2054,12 @@ const parts = {
     ],
     "area": "cabin"
   },
-  "seat_base_right": {
-    "name": "Banqueta delantera derecha",
+  "headliner": {
+    "name": "Revestimiento claro del techo",
     "nodes": [
-      "seat_base_right"
+      "headliner"
     ],
-    "file": "cabin",
+    "file": "body",
     "specs": [
       [
         "Geometría",
@@ -1598,47 +2072,7 @@ const parts = {
         "check"
       ]
     ],
-    "area": "cabin"
-  },
-  "seat_back_right": {
-    "name": "Respaldo delantero derecha",
-    "nodes": [
-      "seat_back_right"
-    ],
-    "file": "cabin",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "cabin"
-  },
-  "headrest_right": {
-    "name": "Apoyacabezas derecha",
-    "nodes": [
-      "headrest_right"
-    ],
-    "file": "cabin",
-    "specs": [
-      [
-        "Geometría",
-        "Aproximada; no usar como referencia de taller",
-        "check"
-      ],
-      [
-        "Representación",
-        "Referenciada visualmente; no CAD de taller",
-        "check"
-      ]
-    ],
-    "area": "cabin"
+    "area": "car"
   },
   "battery": {
     "name": "Batería · envolvente en baúl",
@@ -1741,7 +2175,7 @@ const parts = {
     "area": "bay"
   },
   "airbox": {
-    "name": "Caja del filtro de aire · envolvente",
+    "name": "Admisión ECS de acabado carbono · carcasa",
     "nodes": [
       "airbox"
     ],
@@ -2101,7 +2535,7 @@ const parts = {
     "area": "bay"
   },
   "intake": {
-    "name": "Conducto de admisión · esquema",
+    "name": "Admisión ECS de acabado carbono · conducto",
     "nodes": [
       "intake"
     ],

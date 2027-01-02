@@ -201,22 +201,79 @@ export default {
     "does": "Piso de habitáculo. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "dashboard": {
-    "does": "Tablero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Tablero negro. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "dashboard_wood": {
+    "does": "Moldura marrón del tablero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "dashboard_bright_trim": {
+    "does": "Filete metálico del tablero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "rmc_display": {
-    "does": "Pantalla RMC · representación. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Pantalla multimedia recogida. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "instrument_cluster": {
+    "does": "Detalle visible en las fotos del propietario. Forma simplificada; referencia OE, fijaciones y dimensiones sin verificar."
   },
   "center_console": {
     "does": "Consola central. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
+  "console_wood": {
+    "does": "Moldura marrón de consola. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "console_armrest": {
+    "does": "Apoyabrazos central negro. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
   "rmc_controls": {
-    "does": "Mando multimedia. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Detalle visible en las fotos del propietario. Forma simplificada; referencia OE, fijaciones y dimensiones sin verificar."
+  },
+  "gear_selector": {
+    "does": "Forma visible del selector; no permite identificar la familia ni el código de transmisión."
+  },
+  "seat_base_left": {
+    "does": "Asiento estándar de cuero negro observado en las fotos. Costuras y apoyos son aproximados; no se representa como asiento deportivo S-line."
+  },
+  "seat_back_left": {
+    "does": "Asiento estándar de cuero negro observado en las fotos. Costuras y apoyos son aproximados; no se representa como asiento deportivo S-line."
+  },
+  "headrest_left": {
+    "does": "Apoyacabezas izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "door_card_front_left": {
+    "does": "Panel negro con moldura marrón, manija metálica y rejilla. Inscripción BOSE observada; altavoz y referencia montados no identificados."
+  },
+  "door_card_rear_left": {
+    "does": "Panel negro con moldura marrón, manija metálica y rejilla. Inscripción BOSE observada; altavoz y referencia montados no identificados."
+  },
+  "seat_base_right": {
+    "does": "Asiento estándar de cuero negro observado en las fotos. Costuras y apoyos son aproximados; no se representa como asiento deportivo S-line."
+  },
+  "seat_back_right": {
+    "does": "Asiento estándar de cuero negro observado en las fotos. Costuras y apoyos son aproximados; no se representa como asiento deportivo S-line."
+  },
+  "headrest_right": {
+    "does": "Apoyacabezas derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "door_card_front_right": {
+    "does": "Panel negro con moldura marrón, manija metálica y rejilla. Inscripción BOSE observada; altavoz y referencia montados no identificados."
+  },
+  "door_card_rear_right": {
+    "does": "Panel negro con moldura marrón, manija metálica y rejilla. Inscripción BOSE observada; altavoz y referencia montados no identificados."
   },
   "rear_bench": {
-    "does": "Banqueta trasera. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Banqueta trasera de cuero negro. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "rear_backrest": {
-    "does": "Respaldo trasero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Respaldo trasero de cuero negro. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rear_headrest_0": {
+    "does": "Apoyacabezas trasero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rear_headrest_1": {
+    "does": "Apoyacabezas trasero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  },
+  "rear_headrest_2": {
+    "does": "Apoyacabezas trasero. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "parcel_shelf": {
     "does": "Bandeja posterior. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -225,25 +282,22 @@ export default {
     "does": "Piso de baúl. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "steering_wheel": {
-    "does": "Volante · representación. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Volante multifunción de tres radios visible en las fotos; no se infiere código de volante ni módulo de airbag."
   },
-  "seat_base_left": {
-    "does": "Banqueta delantera izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  "shift_paddle_right": {
+    "does": "Leva de cambio. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "seat_back_left": {
-    "does": "Respaldo delantero izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  "shift_paddle_left": {
+    "does": "Leva de cambio. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
-  "headrest_left": {
-    "does": "Apoyacabezas izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  "rear_vents": {
+    "does": "Detalle visible en las fotos del propietario. Forma simplificada; referencia OE, fijaciones y dimensiones sin verificar."
   },
-  "seat_base_right": {
-    "does": "Banqueta delantera derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  "rear_climate": {
+    "does": "Panel trasero con dos mandos, AUTO/OFF y aireadores observado en las fotos. No se infiere referencia OE ni código PR."
   },
-  "seat_back_right": {
-    "does": "Respaldo delantero derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
-  },
-  "headrest_right": {
-    "does": "Apoyacabezas derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+  "headliner": {
+    "does": "Revestimiento claro del techo. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "battery": {
     "does": "Batería · envolvente en baúl. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -261,7 +315,7 @@ export default {
     "does": "Cubierta posterior decorativa a presión; geometría simplificada."
   },
   "airbox": {
-    "does": "Caja del filtro de aire · envolvente. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Admisión ECS con acabado carbono observada en las fotos del propietario. Geometría aproximada; modelo comercial, medidas y referencia exacta no confirmados. No representa la admisión OE."
   },
   "coolant_tank": {
     "does": "Depósito de refrigerante · envolvente. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -291,13 +345,13 @@ export default {
     "does": "Tapa de culata izquierda. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "ignition_coil_left_0": {
-    "does": "Bobina izquierda 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Bobina con cuerpo rojo observada en las fotos. El color no identifica fabricante, modelo ni referencia; la malla es ilustrativa."
   },
   "ignition_coil_left_1": {
-    "does": "Bobina izquierda 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Bobina con cuerpo rojo observada en las fotos. El color no identifica fabricante, modelo ni referencia; la malla es ilustrativa."
   },
   "ignition_coil_left_2": {
-    "does": "Bobina izquierda 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Bobina con cuerpo rojo observada en las fotos. El color no identifica fabricante, modelo ni referencia; la malla es ilustrativa."
   },
   "cylinder_head_right": {
     "does": "Culata derecha · envolvente. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
@@ -306,16 +360,16 @@ export default {
     "does": "Tapa de culata derecha. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
   },
   "ignition_coil_right_0": {
-    "does": "Bobina derecha 1. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Bobina con cuerpo rojo observada en las fotos. El color no identifica fabricante, modelo ni referencia; la malla es ilustrativa."
   },
   "ignition_coil_right_1": {
-    "does": "Bobina derecha 2. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Bobina con cuerpo rojo observada en las fotos. El color no identifica fabricante, modelo ni referencia; la malla es ilustrativa."
   },
   "ignition_coil_right_2": {
-    "does": "Bobina derecha 3. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Bobina con cuerpo rojo observada en las fotos. El color no identifica fabricante, modelo ni referencia; la malla es ilustrativa."
   },
   "intake": {
-    "does": "Conducto de admisión · esquema. Forma y ubicación aproximadas; no verificadas sobre esta unidad."
+    "does": "Admisión ECS con acabado carbono observada en las fotos del propietario. Geometría aproximada; modelo comercial, medidas y referencia exacta no confirmados. No representa la admisión OE."
   },
   "propshaft": {
     "does": "Árbol longitudinal · esquema. Forma y ubicación aproximadas; no verificadas sobre esta unidad."

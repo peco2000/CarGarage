@@ -4,12 +4,15 @@ const catalogueGroups = [...new Set(catalog.flatMap(record => record.application
 const coverageFacts = catalogueGroups.map(group => [group + ' · parcial', String(catalog.filter(record => record.applications.some(application => application.group === group)).length) + ' referencias únicas']);
 const manual = 'https://workshop-manuals.com/audi/a6_c7/6_cylinder_direct_injection_engine_with/';
 export default {
-  version: '2027-01-01.2',
+  version: '2027-01-02.1',
   coverageChapter: 'catalog-coverage',
+  photoReferenceChapter: 'capture',
+  modelBasis: 'El exterior mantiene una base paramétrica de otro A6 y dimensiones publicadas. El interior y detalles visibles de admisión y bobinas se adaptaron a las fotos del propietario. Las fotos originales siguen privadas; la geometría es aproximada y los componentes ocultos siguen esquemáticos.',
   title: 'A6 Garage',
   subtitle: 'Audi A6 C7 · 3.0 TFSI quattro · 2013',
   limitation: 'Atlas de conjuntos y guía parcial. No contiene un desarme mecánico completo: faltan fijaciones, conexiones, internos y especificaciones por variante. Las posiciones internas son esquemáticas.',
   photoReferences: [
+    {name:'Fotos privadas del propietario',used:'Interior, mandos, acabados y detalles visibles de admisión y bobinas. Sólo referencia visual; los archivos originales no se distribuyen.'},
     { name: 'Audi A6 3.0T 2013 · galería de vehículo real, Fairway Auto Brokers', url: 'https://www.fairwayautobrokers.com/pre-owned-cars/detail/2013-Audi-A6/702084', used: 'Frente, perfil y tres cuartos posterior: silueta, paneles, ventanillas, parrilla y ópticas. El vehículo fotografiado es otra unidad, de mercado norteamericano.' },
     { name: 'Audi A6 2013 · fotografía exterior, Car and Driver', url: 'https://www.caranddriver.com/audi/a6/specs/2013/audi_a6_audi-a6_2013', used: 'Contraste visual del exterior. Su ficha 2.0T no se utilizó para datos mecánicos del 3.0 TFSI.' },
   ],
@@ -30,9 +33,14 @@ export default {
         { title: 'Catálogo de EE. UU. y fotografías identificadas', text: 'Las fichas nuevas de AudiPartsGiant se contrastan con el MPN completo y la aplicación publicada para A6 Quattro 2013 V6 3.0 gasolina. Se conservan las condiciones de fecha, lado y equipamiento. La ficha individual sirve de contraste de la tabla. Las fotografías reales del proveedor se distinguen de las piezas usadas de Wolf y las alternativas con cruce OE explícito. No se incorporan dibujos del catálogo. La aplicación de mercado estadounidense no confirma PR, motor CGW completo, homologación argentina ni revisión montada; las discrepancias de motor se excluyen. Cantidades de montaje no publicadas quedan desconocidas.' },
         { title: 'Fotos y 3D son coberturas distintas', text: 'Una referencia documentada puede no tener foto ni malla individual. Una malla ilustrativa puede no tener código verificado. El catálogo, las fotografías, la geometría y los procedimientos de desmontaje se revisan por separado.' },
       ], facts: [['Referencias OE únicas en toda la app', String(catalog.length)], ...coverageFacts], sources: [] },
-    { id: 'capture', title: 'Fotos de tu auto y números de pieza', category: 'Vehículo', part: 'hood', status: 'Guía de captura; no requiere desmontaje',
-      intro: 'Las fotos de la unidad permiten corregir formas y equipamiento del modelo. No revelan por sí solas todas las fijaciones o componentes ocultos.',
+    { id: 'capture', title: 'Tu auto: detalles observados en las fotos', category: 'Vehículo', part: 'rear_climate', status: 'Referencia visual del propietario; geometría aproximada',
+      view: {from:[14,20,-36],at:[0,7,-19]}, layers: {body:false,base:false,running:false,cabin:true}, related: ['engine'],
+      intro: 'Tus fotos ahora se reflejan en los materiales, asientos, volante, paneles de puertas y mandos del interior, y en los detalles visibles de admisión y bobinas. Se conservaron privadas; no se publicaron los originales ni sus identificadores.',
       sections: [
+        { title: 'Interior que se incorporó', text: 'Cuero negro estándar, molduras marrones en tablero, consola y puertas, revestimiento claro del techo, volante de tres radios con levas y pantalla multimedia recogida. Las formas se estimaron visualmente; no son medidas ni una reconstrucción exacta.' },
+        { title: 'Consola trasera y sonido', text: 'Se incorporaron aireadores y un panel trasero de climatización con dos mandos. Las rejillas de puertas reflejan la observación de inscripciones BOSE; no se infiere una referencia de altavoz ni amplificador.' },
+        { title: 'Motor observado', text: 'La admisión ECS de acabado carbono y las bobinas rojas se distinguen visualmente. No se asocian automáticamente a las referencias OE del filtro, caja de aire o bobinas de catálogo: falta identificar modelo y código montados.' },
+        { title: 'Originales privados', text: 'Las fotos recibidas sirvieron como referencia visual. No están incluidas en GitHub, el sitio público ni el ZIP. Las fotos que se agregan desde la app quedan sólo en el navegador de ese dispositivo.' },
         { title: 'Primera tanda exterior', text: 'Frente y trasera centrados, ambos perfiles completos y cuatro vistas diagonales. Mantener todo el auto dentro del encuadre, usar la cámara normal sin filtros y buscar luz difusa.' },
         { title: 'Detalles útiles', text: 'Parrilla, ópticas, ruedas completas, retrovisores, manijas y parte inferior visible de los paragolpes. Del interior: tablero, consola, mandos y asientos. Del vano motor: vista general y detalles accesibles con el auto detenido.' },
         { title: 'Para mejorar la reconstrucción 3D', text: 'Una vuelta continua de fotos solapadas alrededor del auto, repetida desde otra altura, aporta más información que unas pocas imágenes aisladas. Conservar los archivos originales. Esto no garantiza una reconstrucción exacta: las zonas no vistas y las superficies reflectantes necesitan trabajo adicional.' },
@@ -48,6 +56,7 @@ export default {
       ], facts: [['Año y carrocería','2013 · sedán C7/4G, informado por el propietario'],['Motor declarado','3.0 TFSI EA837 V6'],['Caja declarada','S tronic / DL501, pendiente de confirmar']],
       sources: [{ title: 'Identificación del motor', url: manual+'identification/engine_identification_number_engine_data/' }] },
     { id: 'engine', title: 'Motor 3.0 TFSI: arquitectura', category: 'Motor', part: 'supercharger', status: 'Familia documentada; geometría estimada',
+      view: {from:[0,22.6,13],at:[0,6.5,0]}, layers: {body:false,base:true,cabin:false,running:false}, related: ['capture'],
       intro: 'El conjunto longitudinal combina motor V6 de inyección directa y sobrealimentación por compresor volumétrico.',
       sections: [
         { title: 'Conjuntos representados', text: 'Bloque, dos culatas, cubiertas de culata, seis bobinas, compresor, admisión y cárter. Las envolventes permiten explorar su relación espacial. No muestran pistones, bielas, árboles de levas, cadenas, tensores ni galerías internas.' },
@@ -86,7 +95,7 @@ export default {
         {title:'Elevación',text:'Los soportes y puntos de elevación no están modelados ni verificados. La posición aparente de un subchasis en este atlas no autoriza usarlo como apoyo.'},
       ],facts:[],sources:[{title:'Identificación de frenos',url:'https://workshop-manuals.com/audi/a6_c7/brake_system/identification/identification/'},{title:'Arquitectura del A6',url:'https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_990613_2012_Audi_A6_Introduction.pdf'}]},
     { id:'electrical',title:'Red de 12 V, diagnóstico y RMC',category:'Electricidad',part:'rmc_display',status:'Arquitectura; sin cableado detallado',
-      intro:'La app conserva RMC_EU_P11474 como versión informada. El vehículo de las fotos tiene otro equipamiento; no se adoptó su electrónica como la de esta unidad.',
+      intro:'La app conserva RMC_EU_P11474 como versión informada. Tus fotos muestran BOSE, mandos traseros de climatización y pantalla recogida; no permiten leer referencias electrónicas ni códigos PR.',
       sections:[
         {title:'RMC',text:'Radio Media Center agrupa funciones de infotainment en la unidad J794. Su arquitectura se distingue de MMI Navigation plus. La pantalla y mando del atlas son representativos, sin firmware ni pinout de servicio.'},
         {title:'Batería',text:'La referencia de diagnóstico de la plataforma ubica la gestión de batería como subsistema del gateway en dirección 19, en vez de un módulo 61 independiente. Un reemplazo necesita identificación y procedimiento compatibles.'},

@@ -84,17 +84,12 @@ for (const row of [...initial, ...researched, ...extraRecords]) {
  else unique.set(key, {...row, applications:[application], photos:photos.products[key] || []});
 }
 // A link to the existing schematic envelope is not a VIN fitment confirmation.
-const links = { '4G0831051':'front_door_left', '4G0831052':'front_door_right', '4G5833051':'rear_door_left', '4G5833052':'rear_door_right', '4G0823029A':'hood', '4G0821101':'fender_left', '4G0821102':'fender_right', '4G5827023C':'trunk_lid', '4G0133836R':'airbox', '06E103011BS':'engine_block', '4G0133843':'air_filter', '06E121111AL':'thermostat', '03C906051F':'charge_pressure_sensor_rear', '06E103213':'breather_line' };
+const links = { '4G0831051':'front_door_left', '4G0831052':'front_door_right', '4G5833051':'rear_door_left', '4G5833052':'rear_door_right', '4G0823029A':'hood', '4G0821101':'fender_left', '4G0821102':'fender_right', '4G5827023C':'trunk_lid',  '06E103011BS':'engine_block',  '06E121111AL':'thermostat', '03C906051F':'charge_pressure_sensor_rear', '06E103213':'breather_line' };
 Object.assign(links, {
  '06E103065Q':'cylinder_head_left', '06E103066P':'cylinder_head_right',
  '06E103471P':'valve_cover_left', '06E103472N':'valve_cover_right',
  '06E103600C':'oil_pan', '06E145601L':'supercharger', '4G0121403G':'coolant_tank',
 });
 for (const [code, part] of Object.entries(links)) if (unique.has(code)) {unique.get(code).modelPart = part;unique.get(code).geometry='Malla ilustrativa; forma y posición aproximadas, sin validar sobre la unidad.';if(unique.get(code).translations?.en)unique.get(code).translations.en.geometry='Illustrative mesh; approximate shape and position, unverified on this car.';}
-const coil = unique.get('06E905115G');
-if (coil) {
- coil.modelParts = ['left','right'].flatMap(side => [0,1,2].map(index => 'ignition_coil_'+side+'_'+index));
- coil.modelPart = coil.modelParts[0];
- coil.geometry = 'Seis bobinas ilustrativas de la misma función; referencia y fabricante montados pendientes de confirmar.';
-}
+// Owner-photo intake and red coils are visual observations, not verified OE identities.
 export default [...unique.values()];

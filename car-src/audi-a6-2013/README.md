@@ -17,8 +17,8 @@ El servidor se limita a la computadora local. Envía `Cache-Control: no-store` p
 
 ## Contenido incorporado
 
-- Atlas en español con cuatro conjuntos: carrocería, grupo propulsor, interior y tren rodante.
-- 197 objetos visuales seleccionables; incluye detalles gráficos, no equivale a 197 piezas mecánicas documentadas.
+- Atlas con inglés por defecto y selector inglés/español, con cuatro conjuntos: carrocería, grupo propulsor, interior y tren rodante.
+- 215 objetos visuales seleccionables; incluye detalles gráficos, no equivale a 197 piezas mecánicas documentadas.
 - Rotación, zoom, búsqueda, capas, aislamiento, ocultación y vista explotada. La explosión es una separación ilustrativa, no una dirección u orden de desarme real.
 - Trece capítulos originales locales y una guía de siete pasos para retirar y volver a colocar las cubiertas decorativas de motor. El progreso se conserva localmente, sin VIN ni datos personales.
 - Perfil y 33 registros bibliográficos con alcance, estado de lectura y URL de procedencia.
@@ -30,7 +30,7 @@ El contenido tiene una única fuente de datos: `cars/audi-a6-2013/data/handbook.
 El exterior se construyó observando la galería de un Audi A6 3.0T 2013 real, en vistas frontal, lateral y posterior:
 https://www.fairwayautobrokers.com/pre-owned-cars/detail/2013-Audi-A6/702084
 
-Se contrastó una fotografía exterior en https://www.caranddriver.com/audi/a6/specs/2013/audi_a6_audi-a6_2013 . La ficha 2.0T no se usó para datos mecánicos. Ninguna de las fotos es de la unidad del propietario; su equipamiento no se adoptó como configuración real de este auto. No se distribuyen fotos ni texturas tomadas de ellas.
+Se contrastó una fotografía exterior en https://www.caranddriver.com/audi/a6/specs/2013/audi_a6_audi-a6_2013 . La ficha 2.0T no se usó para datos mecánicos. Esas fuentes externas siguen siendo referencia del exterior. Las fotos privadas del propietario ahora aportan los detalles visibles del interior, admisión y bobinas; no identifican componentes ocultos ni códigos de repuesto. No se distribuyen fotos ni texturas tomadas de ellas.
 
 Dimensiones de escala: largo 4915 mm, ancho sin espejos 1874 mm, alto 1455 mm, distancia entre ejes 2912 mm y voladizo delantero 912 mm. Fuente: folleto Audi A6/S6 2013, Dimensions, https://xr793.com/wp-content/uploads/2022/10/2013-Audi-A6-S6-Saloon-Avant-UK.pdf . Arquitectura: SSP 486 y SSP 990613, registrados en `data/references.js`.
 
@@ -66,3 +66,9 @@ La pestaña Piezas OE muestra referencias documentadas, antecedentes, posición 
 Las fotos se describen en [créditos y alcance](../../cars/audi-a6-2013/photos/README.md). Cada pieza permite agregar o quitar una foto propia en IndexedDB. Las fotos personales no salen del navegador. No hay sincronización entre dispositivos; borrar los datos del sitio elimina esas fotos. Las fotos comerciales requieren conexión y dependen del proveedor.
 
 La carrocería tiene normales suavizadas, curvatura de capó y laterales, paragolpes y retrovisores redondeados, pintura con capa transparente y luces ajustadas a la escala. Sigue siendo una aproximación; los nuevos componentes de servicio tienen posiciones sin verificar. No son un despiece CAD completo.
+
+## Detalles de las fotos del propietario
+
+`observed.py`, llamado por `build.py`, construye formas originales para cuero negro estándar, molduras marrones, revestimiento claro del techo, volante de tres radios con levas, pantalla recogida, paneles de puertas con rejillas y consola trasera con aireadores y dos mandos. La admisión ECS tiene acabado carbono aproximado y las seis bobinas se muestran rojas, sin atribuir fabricante por el color. No se copian fotos ni texturas, marcas de identificación, números privados o datos del entorno. Dimensiones, superficies y ubicaciones siguen siendo estimaciones visuales, sin fotogrametría ni CAD. El emblema BOSE es una observación de la foto; no verifica qué altavoces o amplificador están montados. Se retiraron los enlaces automáticos de admisión y bobinas a referencias OE no identificadas. El capítulo de detalles observados abre una vista interior; Restablecer recupera todas las capas.
+
+Owner photographs inform the visible interior finishes, three-spoke wheel and paddles, retracted display, door cards and rear climate console, plus carbon-finish ECS intake and red coils. Only authored approximate meshes are exported; original photographs, private identifiers and photo textures are excluded. Colours and badges do not establish OE identity. Hidden assemblies remain schematic.

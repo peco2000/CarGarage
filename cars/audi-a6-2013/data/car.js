@@ -1,11 +1,11 @@
 // The car itself. `size` in cm.
 export default {
   id: 'audi-a6-2013',
-  name: '2013 Audi A6 3.0 TFSI quattro — preliminary model',
+  name: '2013 Audi A6 3.0 TFSI quattro — owner-photo reference model',
   size: { length: 491.5, width: 187.4, height: 145.5, wheelbase: 291.2 },
   saveCar: true,
   profilePage: 'profile.html',
-  notice: 'Exterior referenciado con fotos; internos esquemáticos. El desarme mecánico completo aún no está validado.',
+  notice: 'Interior y detalles visibles adaptados a las fotos del propietario; geometría aproximada e internos ocultos esquemáticos.',
   assemblyLabels: { body: 'Carrocería', base: 'Motor y transmisión', cabin: 'Interior', running: 'Tren rodante' },
   atlasPage: 'atlas.html',
   profile: [
@@ -18,6 +18,13 @@ export default {
     ['Potencia y torque originales', 'CGWB: 220 kW / 440 Nm · CGWD: 228 kW / 440 Nm', 'Valores documentados de cada variante; falta asignar la variante de esta unidad. No representan el rendimiento con Stage 1.'],
     ['ECU actual', 'Stage 1 Jackal Motorsports', 'Informado por el propietario; potencia y torque actuales sin verificar'],
     ['Multimedia', 'RMC_EU_P11474', 'Informado por el propietario'],
+    ["Interior observado", "Cuero negro estándar · molduras marrones · revestimiento claro del techo", "Visible en las fotos del propietario; materiales y códigos de acabado sin identificar"],
+    ["Mandos observados", "Volante multifunción de tres radios con levas · pantalla multimedia recogida", "Visible en las fotos; no identifica caja ni referencia electrónica"],
+    ["Audio observado", "Inscripción BOSE en rejilla de puerta", "Visible en las fotos; altavoces y amplificador sin referencia confirmada"],
+    ["Climatización trasera observada", "Aireadores de consola y panel con dos mandos independientes", "Visible en las fotos; código PR y referencia sin confirmar"],
+    ["Admisión observada", "ECS con acabado carbono", "Visible en las fotos; modelo comercial y número de pieza sin confirmar"],
+    ["Bobinas observadas", "Cuerpo rojo", "Visible en las fotos; el color no identifica fabricante ni referencia"],
+
   ],
   research: {
     checked: '2026-12-28',

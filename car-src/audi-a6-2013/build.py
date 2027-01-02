@@ -103,17 +103,9 @@ for j in range(21):
 surface('rear_bumper','Paragolpes trasero',rear_rows)
 panel('rear_panel','Panel posterior',[[-8.4,6.4,-40],[8.4,6.4,-40],[8.2,8,-39.9],[-8.2,8,-39.9]])
 
-# Interior and trunk: visible assemblies only, no hidden restraint hardware.
-for name,label,lo,hi,mat in [
- ('floor','Piso de habitáculo',[-7.8,2.8,-32],[7.8,3.05,-8],7),('dashboard','Tablero',[-8,7,-10.5],[8,8.8,-7.6],7),
- ('rmc_display','Pantalla RMC · representación',[-1.3,8.8,-9.5],[1.3,10.2,-9.25],1),('center_console','Consola central',[-1.3,3.5,-21],[1.3,6.5,-11],7),
- ('rmc_controls','Mando multimedia',[-1,6.5,-17],[1,6.7,-14],8),('rear_bench','Banqueta trasera',[-7.2,4,-29],[7.2,5.6,-23.5],7),
- ('rear_backrest','Respaldo trasero',[-7.2,5.2,-30.3],[7.2,10,-28.9],7),('parcel_shelf','Bandeja posterior',[-7.5,8.2,-33],[7.5,8.5,-30.4],7),
- ('trunk_floor','Piso de baúl',[-7,3.3,-38],[7,3.6,-32.5],7)]:box(name,label,lo,hi,mat,'cabin')
-torus('steering_wheel','Volante · representación',[4.2,8.5,-11.7],1.5,.15,7,'cabin','z')
-for suffix,s,side in SIDES:
-    a,b=sorted([s*2.2,s*6.8]);box('seat_base_'+suffix,'Banqueta delantera '+side,[a,4.1,-19],[b,5.3,-13.5],7,'cabin');box('seat_back_'+suffix,'Respaldo delantero '+side,[a,5,-20],[b,10.5,-18.5],7,'cabin')
-    box('headrest_'+suffix,'Apoyacabezas '+side,[s*4.5-1.2,10.4,-19.7],[s*4.5+1.2,12,-18.8],7,'cabin')
+# Visible cabin cues from private owner photographs; only authored meshes are exported.
+from observed import build_cabin, apply_engine
+owner_materials = build_cabin()
 
 for name,label,lo,hi,mat in [
  ('battery','Batería · envolvente en baúl',[-2.3,3.7,-36.7],[2.3,5.8,-33.8],4),('engine_block','Bloque V6 · envolvente',[-2.6,3.4,-4.5],[2.6,6,3.3],8),
@@ -124,7 +116,7 @@ for name,label,lo,hi,mat in [
  ('oil_pan','Cárter · envolvente',[-2.4,2.5,-4.1],[2.4,3.4,2.7],8),('gearbox','Transmisión por identificar · envolvente',[-2.4,2.8,-12.8],[2.4,6.3,-4.7],8),
  ('undertray','Protector inferior del motor · envolvente',[-7.1,1.95,-7],[7.1,2.1,5],4)]:box(name,label,lo,hi,mat,'base')
 for suffix,s,side in SIDES:
-    a,b=sorted([s*1.2,s*4.1]);box('cylinder_head_'+suffix,'Culata '+side+' · envolvente',[a,5.8,-4],[b,7.3,3],8,'base');box('valve_cover_'+suffix,'Tapa de culata '+side,[a,7.3,-4],[b,7.65,3],4,'base')
+    a,b=sorted([s*1.2,s*4.1]);box('cylinder_head_'+suffix,'Culata '+side+' · envolvente',[a,5.3,-4],[b,6.15,3],8,'base');box('valve_cover_'+suffix,'Tapa de culata '+side,[a,7.3,-4],[b,7.65,3],4,'base')
     for c in range(3):
         z=-2.8+c*2.2;box('ignition_coil_'+suffix+'_'+str(c),'Bobina '+side+' '+str(c+1),[s*3-.3,7.6,z-.35],[s*3+.3,8.1,z+.35],4,'base')
 tube('intake','Conducto de admisión · esquema',[[-5.9,7.2,.8],[-5,8.1,2.8],[-2.6,8.2,3.4],[0,8,2.8]],.55,4,'base')
@@ -150,8 +142,9 @@ for axle,z,x in [('front',0,8.135),('rear',-WB,8.09)]:
         for j,offset in enumerate([-1.4,1.4]):tube('link_'+key+'_'+str(j),'Brazo de suspensión '+key+' '+str(j+1),[[s*3.7,3,z+offset],[s*7.5,3.7,z]],.12,8,'running')
 
 # Catalogue-linked schematic service components. Coordinates are visual estimates.
+filter_material = len(MATERIALS)
 MATERIALS.append(('filter_paper',[.72,.59,.36,1],0,.88))
-cylinder('air_filter','Elemento filtrante de aire · aproximación',-7.25,-4.95,6.1,-1.25,.78,11,'base')
+cylinder('air_filter','Elemento filtrante de aire · aproximación',-7.25,-4.95,6.1,-1.25,.78,filter_material,'base')
 # A single component owns several mesh nodes, preserving selectable assembly semantics.
 def collect_part(id,label,node_ids):
     for child in node_ids:
@@ -165,6 +158,8 @@ tube('thermostat_spring','Resorte ilustrativo de termostato',[[.4*math.cos(t),5.
 collect_part('thermostat','Termostato · aproximación por fotografía',['thermostat_housing','thermostat_neck','thermostat_spring'])
 box('charge_pressure_sensor_rear','Sensor de presión trasero · envolvente',[-.45,6.6,-3.75],[.45,7.05,-3.2],4,'base')
 tube('breather_line','Tubería de respiración · esquema',[[2.6,6.2,-3.8],[2.6,6.8,-4.7],[1.7,6.9,-5.1]],.18,4,'base')
+
+apply_engine(owner_materials)
 
 descriptions={'supercharger':'Comprime el aire de admisión. Esta familia utiliza compresor volumétrico; la malla no reproduce sus internos.',
  'engine_cover_front':'Cubierta decorativa a presión. La guía local permite revisar su retirada y colocación; confirmar que los anclajes coinciden.',
