@@ -1,4 +1,3 @@
-// External product images stay on supplier CDNs; only the public-domain exterior is bundled.
 export default {
   "products": {
     "06E121111AL": [
@@ -29266,5 +29265,624 @@ export default {
         "local": true
       }
     ]
-  }
+  },
+  "owner": [
+    {
+      "id": "cabin-overview",
+      "title": "Habitáculo completo",
+      "parts": [
+        "dashboard",
+        "dashboard_wood",
+        "steering_wheel",
+        "center_console",
+        "console_wood",
+        "seat_base_left",
+        "seat_base_right",
+        "console_armrest"
+      ],
+      "url": "photos/owner/cabin-overview.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Habitáculo completo. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Cabin overview",
+          "caption": "Cabin overview. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "steering-wheel",
+      "title": "Volante y puesto de conducción",
+      "parts": [
+        "steering_wheel",
+        "instrument_cluster",
+        "shift_paddle_left",
+        "shift_paddle_right",
+        "dashboard"
+      ],
+      "url": "photos/owner/steering-wheel.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Volante y puesto de conducción. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Steering wheel and driver controls",
+          "caption": "Steering wheel and driver controls. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "centre-console",
+      "title": "Consola y selector",
+      "parts": [
+        "center_console",
+        "console_wood",
+        "gear_selector",
+        "rmc_controls",
+        "rmc_display",
+        "dashboard"
+      ],
+      "url": "photos/owner/centre-console.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Consola y selector. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Centre console and selector",
+          "caption": "Centre console and selector. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "passenger-dashboard",
+      "title": "Tablero y asiento del acompañante",
+      "parts": [
+        "dashboard",
+        "dashboard_wood",
+        "dashboard_bright_trim",
+        "seat_base_right",
+        "door_card_front_right"
+      ],
+      "url": "photos/owner/passenger-dashboard.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Tablero y asiento del acompañante. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Passenger dashboard and seat",
+          "caption": "Passenger dashboard and seat. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "rear-climate",
+      "title": "Climatización trasera",
+      "parts": [
+        "rear_vents",
+        "rear_climate"
+      ],
+      "url": "photos/owner/rear-climate.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Climatización trasera. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Rear climate controls",
+          "caption": "Rear climate controls. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "rear-left-cabin",
+      "title": "Asientos y puerta trasera izquierda",
+      "parts": [
+        "rear_bench",
+        "rear_backrest",
+        "door_card_rear_left",
+        "headliner"
+      ],
+      "url": "photos/owner/rear-left-cabin.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Asientos y puerta trasera izquierda. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Rear seats and left rear door",
+          "caption": "Rear seats and left rear door. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "passenger-door",
+      "title": "Puerta del acompañante",
+      "parts": [
+        "door_card_front_right",
+        "seat_back_right",
+        "headrest_right",
+        "headliner"
+      ],
+      "url": "photos/owner/passenger-door.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Puerta del acompañante. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Front passenger door",
+          "caption": "Front passenger door. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "passenger-seat",
+      "title": "Asiento del acompañante",
+      "parts": [
+        "seat_base_right",
+        "seat_back_right",
+        "headrest_right",
+        "console_armrest"
+      ],
+      "url": "photos/owner/passenger-seat.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Asiento del acompañante. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Front passenger seat",
+          "caption": "Front passenger seat. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "trunk-inner",
+      "title": "Cara interior de la tapa del baúl",
+      "parts": [
+        "trunk_lid"
+      ],
+      "url": "photos/owner/trunk-inner.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Cara interior de la tapa del baúl. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Inner trunk lid",
+          "caption": "Inner trunk lid. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "driver-cabin",
+      "title": "Asiento y puerta del conductor",
+      "parts": [
+        "seat_base_left",
+        "seat_back_left",
+        "door_card_front_left",
+        "steering_wheel",
+        "center_console"
+      ],
+      "url": "photos/owner/driver-cabin.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Asiento y puerta del conductor. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Driver seat and door",
+          "caption": "Driver seat and door. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "driver-seat",
+      "title": "Asiento del conductor",
+      "parts": [
+        "seat_base_left",
+        "seat_back_left",
+        "headrest_left",
+        "console_armrest"
+      ],
+      "url": "photos/owner/driver-seat.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Asiento del conductor. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Driver seat",
+          "caption": "Driver seat. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "rear-right-cabin",
+      "title": "Asientos y puerta trasera derecha",
+      "parts": [
+        "rear_bench",
+        "rear_backrest",
+        "door_card_rear_right",
+        "rear_vents",
+        "rear_climate"
+      ],
+      "url": "photos/owner/rear-right-cabin.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Asientos y puerta trasera derecha. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Rear seats and right rear door",
+          "caption": "Rear seats and right rear door. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "front-exterior",
+      "title": "Vista frontal",
+      "parts": [
+        "hood",
+        "front_bumper",
+        "grille",
+        "grille_surround",
+        "headlight_left",
+        "headlight_right",
+        "drl_left",
+        "drl_right",
+        "windshield",
+        "mirror_left",
+        "mirror_right"
+      ],
+      "url": "photos/owner/front-exterior.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Vista frontal. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Front exterior",
+          "caption": "Front exterior. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "right-exterior",
+      "title": "Lateral derecho",
+      "parts": [
+        "front_door_right",
+        "rear_door_right",
+        "fender_right",
+        "rear_quarter_right",
+        "sill_right",
+        "mirror_right",
+        "roof",
+        "rim_front_right",
+        "rim_rear_right",
+        "tire_front_right",
+        "tire_rear_right"
+      ],
+      "url": "photos/owner/right-exterior.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Lateral derecho. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Right exterior",
+          "caption": "Right exterior. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "rear-exterior",
+      "title": "Vista trasera",
+      "parts": [
+        "trunk_lid",
+        "rear_glass",
+        "rear_bumper",
+        "taillight_left",
+        "taillight_right",
+        "exhaust_tip_left",
+        "exhaust_tip_right"
+      ],
+      "url": "photos/owner/rear-exterior.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Vista trasera. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Rear exterior",
+          "caption": "Rear exterior. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "left-exterior",
+      "title": "Lateral izquierdo",
+      "parts": [
+        "front_door_left",
+        "rear_door_left",
+        "fender_left",
+        "rear_quarter_left",
+        "sill_left",
+        "mirror_left",
+        "roof",
+        "rim_front_left",
+        "rim_rear_left",
+        "tire_front_left",
+        "tire_rear_left"
+      ],
+      "url": "photos/owner/left-exterior.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Lateral izquierdo. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Left exterior",
+          "caption": "Left exterior. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "left-rear-wheel",
+      "title": "Rueda trasera izquierda",
+      "parts": [
+        "rim_rear_left",
+        "tire_rear_left",
+        "brake_disc_rear_left",
+        "rear_quarter_left"
+      ],
+      "url": "photos/owner/left-rear-wheel.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Rueda trasera izquierda. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Left rear wheel",
+          "caption": "Left rear wheel. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "left-front-wheel",
+      "title": "Rueda delantera izquierda",
+      "parts": [
+        "rim_front_left",
+        "tire_front_left",
+        "brake_disc_front_left",
+        "fender_left"
+      ],
+      "url": "photos/owner/left-front-wheel.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Rueda delantera izquierda. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Left front wheel",
+          "caption": "Left front wheel. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "right-front-wheel",
+      "title": "Rueda delantera derecha",
+      "parts": [
+        "rim_front_right",
+        "tire_front_right",
+        "brake_disc_front_right",
+        "fender_right",
+        "headlight_right"
+      ],
+      "url": "photos/owner/right-front-wheel.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Rueda delantera derecha. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Right front wheel",
+          "caption": "Right front wheel. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "right-rear-wheel",
+      "title": "Rueda trasera derecha",
+      "parts": [
+        "rim_rear_right",
+        "tire_rear_right",
+        "brake_disc_rear_right",
+        "rear_quarter_right"
+      ],
+      "url": "photos/owner/right-rear-wheel.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Rueda trasera derecha. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Right rear wheel",
+          "caption": "Right rear wheel. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "engine-overview",
+      "title": "Vano motor",
+      "parts": [
+        "engine_cover_front",
+        "engine_cover_rear",
+        "airbox",
+        "intake",
+        "coolant_tank",
+        "valve_cover_left",
+        "valve_cover_right"
+      ],
+      "url": "photos/owner/engine-overview.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Vano motor. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Engine bay overview",
+          "caption": "Engine bay overview. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "hood-open",
+      "title": "Capó abierto",
+      "parts": [
+        "hood",
+        "airbox",
+        "engine_cover_front",
+        "engine_cover_rear",
+        "coolant_tank",
+        "front_bumper",
+        "grille",
+        "headlight_left",
+        "headlight_right"
+      ],
+      "url": "photos/owner/hood-open.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Capó abierto. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Open hood",
+          "caption": "Open hood. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "carbon-intake",
+      "title": "Admisión de carbono y bobinas",
+      "parts": [
+        "airbox",
+        "intake",
+        "ignition_coil_right_0",
+        "ignition_coil_right_1",
+        "ignition_coil_right_2",
+        "valve_cover_right",
+        "hood"
+      ],
+      "url": "photos/owner/carbon-intake.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Admisión de carbono y bobinas. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Carbon intake and coils",
+          "caption": "Carbon intake and coils. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "engine-centre",
+      "title": "Cubiertas y componentes del motor",
+      "parts": [
+        "engine_cover_front",
+        "engine_cover_rear",
+        "intake",
+        "airbox",
+        "coolant_tank",
+        "valve_cover_left",
+        "valve_cover_right"
+      ],
+      "url": "photos/owner/engine-centre.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Cubiertas y componentes del motor. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Engine covers and components",
+          "caption": "Engine covers and components. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    },
+    {
+      "id": "coolant-tank",
+      "title": "Depósito de refrigerante",
+      "parts": [
+        "coolant_tank",
+        "valve_cover_left"
+      ],
+      "url": "photos/owner/coolant-tank.png",
+      "local": true,
+      "kind": "owner",
+      "redacted": true,
+      "caption": "Depósito de refrigerante. Foto del propietario con censura asistida por IA. Referencia visual; no usar para leer códigos ni medir.",
+      "credit": "Propietario · copia censurada",
+      "translations": {
+        "en": {
+          "title": "Coolant expansion tank",
+          "caption": "Coolant expansion tank. Owner photo with AI-assisted privacy edits. Visual reference; do not use to read codes or take measurements.",
+          "credit": "Owner · redacted copy"
+        }
+      }
+    }
+  ]
 };

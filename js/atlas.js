@@ -41,6 +41,7 @@ function welcome() {
   if (coverage) r.append(button('Ver cobertura del catálogo',()=>openChapter(coverage),'atlas-related'));
   const observed = content.chapters.find(chapter => chapter.id === content.photoReferenceChapter);
   if (observed) r.append(button('Detalles observados en tu auto',()=>openChapter(observed),'atlas-related'));
+  if (photoLibrary.owner?.length) r.append(button('Fotos de tu auto',()=>{document.querySelector('[data-tab="photos"]')?.click();openOwnerPhoto(photoLibrary.owner[0]);},'atlas-related'));
   const photos = el('details'); photos.append(el('summary','Cómo se construyó el modelo'));
   photos.append(el('p',content.modelBasis || 'Exterior paramétrico construido observando fotos reales de otra unidad y dimensiones Audi. Los componentes internos no fotografiados son esquemáticos. No es fotogrametría ni una réplica verificada de tu auto.'));
   for (const p of content.photoReferences) { photos.append(el('h4',p.name),el('p',p.used)); }
@@ -52,7 +53,8 @@ function selectPart(id) {
   const p = parts[id], r = $('atlas-reader'), record=catalog.find(c=>c.modelPart===id || c.modelParts?.includes(id));
   r.replaceChildren(el('div',labels[p.file] || p.file,'atlas-eyebrow'),el('h2',p.name),badge('Geometría aproximada'));
   const photoKey = record ? 'oe:'+codeKey(record.number)+(record.modelParts?.length?':part:'+id:'') : 'part:'+id;
-  r.append(partPhotos({key:photoKey,name:p.name,photos:record?.photos?.length?record.photos:(photoLibrary.assemblies[p.file]||[]),base:new URL('../'+shown.at,import.meta.url)}));
+  const ownerPhotos=(photoLibrary.owner||[]).filter(photo=>photo.parts?.includes(id));
+  r.append(partPhotos({key:photoKey,name:p.name,photos:[...ownerPhotos,...(record?.photos?.length?record.photos:ownerPhotos.length?[]:(photoLibrary.assemblies[p.file]||[]))],base:new URL('../'+shown.at,import.meta.url)}));
   r.append(el('p',p.does),facts(p.specs?.map(([a,b])=>[a,b])));
   r.append(el('h3','Número de pieza Audi / OE'));
   if(record)r.append(button(record.number,()=>openCatalog(record),'atlas-oe-number'),el('p','Referencia documentada en catálogo; no confirma que sea la pieza montada en tu auto.'));
@@ -112,6 +114,12 @@ function guideStep() {
   r.append(el('h3','Herramientas y montaje'),el('p',g.tools.join(' · ')),el('p',g.torque),provenance(g.sources));
   try{localStorage.setItem('atlas-guide-'+car.id+'-'+g.id,JSON.stringify({step:stepIndex,version:content.version}));}catch{}
 }
+function openOwnerPhoto(photo) {
+  resetGuide();
+  const r=$('atlas-reader');r.replaceChildren(el('div','Fotos de tu auto','atlas-eyebrow'),el('h2',photo.title));
+  r.append(partPhotos({key:'owner:'+photo.id,name:photo.title,photos:[photo],base:new URL('../'+shown.at,import.meta.url)}),el('h3','Piezas visibles en esta foto'));
+  for(const id of photo.parts||[])if(parts[id])r.append(button(parts[id].name,()=>{selectPart(id);viewer?.layer(parts[id].file,true);const box=$('atlas-layers').querySelector(`[data-layer="${parts[id].file}"]`);if(box)box.checked=true;viewer?.isolate(true);viewer?.zoom(id);},'atlas-related'));
+}
 function drawList() {
   const q=normalize($('atlas-query').value.trim()), list=$('atlas-list');list.replaceChildren();
   if(tab==='parts'){
@@ -119,6 +127,10 @@ function drawList() {
       const ids=Object.keys(parts).filter(id=>parts[id].file===key&&(normalize(parts[id].name+' '+id).includes(q)||(parts[id].number&&codeKey(parts[id].number).includes(codeKey(q)))));if(!ids.length)continue;
       list.append(el('h3',(labels[key]||files[key].name)+' · '+ids.length));
       for(const id of ids)list.append(button(parts[id].name,()=>{resetGuide();selectPart(id);},'atlas-list-row'));
+    }
+  }else if(tab==='photos'){
+    for(const photo of (photoLibrary.owner||[]).filter(photo=>normalize(photo.title+' '+(photo.parts||[]).map(id=>parts[id]?.name||id).join(' ')).includes(q))){
+      const b=button('',()=>openOwnerPhoto(photo),'atlas-list-row'),image=el('img');image.src=new URL(photo.url,new URL('../'+shown.at,import.meta.url)).href;image.alt=photo.title;image.loading='lazy';image.className='atlas-catalog-thumb';b.append(image,el('strong',photo.title));list.append(b);
     }
   }else if(tab==='catalog'){
     list.append(el('p',`${catalog.length} referencias documentadas. Catálogo parcial; las variantes no equivalen a piezas instaladas.`,'atlas-small'));

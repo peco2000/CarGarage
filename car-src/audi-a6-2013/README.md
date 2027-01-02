@@ -63,7 +63,7 @@ La pestaña Piezas OE muestra referencias documentadas, antecedentes, posición 
 
 ## Fotografías y revisión visual
 
-Las fotos se describen en [créditos y alcance](../../cars/audi-a6-2013/photos/README.md). Cada pieza permite agregar o quitar una foto propia en IndexedDB. Las fotos personales no salen del navegador. No hay sincronización entre dispositivos; borrar los datos del sitio elimina esas fotos. Las fotos comerciales requieren conexión y dependen del proveedor.
+Las fotos se describen en [créditos y alcance](../../cars/audi-a6-2013/photos/README.md). Cada pieza permite agregar o quitar una foto propia en IndexedDB. Las fotos cargadas con ese botón no salen del navegador; las 25 copias censuradas autorizadas de la galería sí se incluyen en la app y el ZIP. No hay sincronización entre dispositivos; borrar los datos del sitio elimina esas fotos. Las fotos comerciales requieren conexión y dependen del proveedor.
 
 La carrocería tiene normales suavizadas, curvatura de capó y laterales, paragolpes y retrovisores redondeados, pintura con capa transparente y luces ajustadas a la escala. Sigue siendo una aproximación; los nuevos componentes de servicio tienen posiciones sin verificar. No son un despiece CAD completo.
 

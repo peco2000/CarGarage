@@ -31,7 +31,7 @@ function gallery(container, items, name, base) {
   const old=container.querySelector('.atlas-photo-gallery');old?.remove();
   const group=element('div');group.className='atlas-photo-gallery';
   for(const photo of items){
-    const figure=element('figure'),image=element('img');image.alt=(photo.kind==='assembly'?'Foto del conjunto de referencia: ':'Foto de producto: ')+name;
+    const figure=element('figure'),image=element('img');image.alt=(photo.kind==='owner'?'Foto de tu auto: ':photo.kind==='assembly'?'Foto del conjunto de referencia: ':'Foto de producto: ')+name;
     image.loading='lazy';image.decoding='async';image.referrerPolicy='no-referrer';
     image.src=photo.local?new URL(photo.url,base).href:photo.url;
     const caption=element('figcaption',photo.caption);
@@ -72,7 +72,7 @@ export function partPhotos({key,name,photos=[],base}) {
     catch(error){status.textContent=error.message || 'No se pudo guardar la foto; el navegador puede tener el almacenamiento restringido.';}
     finally{input.disabled=false;input.value='';}
   });
-  section.append(host,status,upload,remove,element('p','Tus fotos quedan sólo en este navegador y dispositivo. No se publican en GitHub ni se comparten.','atlas-small'));
+  section.append(host,status,upload,remove,element('p','Las fotos que agregues con este botón quedan sólo en este navegador. Las copias censuradas incluidas forman parte de la app publicada.','atlas-small'));
   render();stored(key).then(value=>{if(value){own=value;render();}}).catch(()=>{status.textContent+=' El almacenamiento de fotos personales no está disponible.';});
   return section;
 }

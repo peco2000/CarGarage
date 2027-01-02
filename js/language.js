@@ -16,7 +16,7 @@ export function startLanguage(translations) {
       [/^También figura en /, 'Also listed in '], [/^GUÍA LOCAL · /, 'LOCAL GUIDE · '],
       [/^Imagen de proveedor de /, 'Supplier image of '], [/^Fotos de /, 'Photos of '],
       [/^Agregar foto de /, 'Add a photo of '], [/^Foto del conjunto de referencia: /, 'Reference assembly photo: '],
-      [/^Foto de producto: /, 'Product photo: '], [/ · fuente$/, ' · source'], [/ · Foto$/, ' · Photo'],
+      [/^Foto de tu auto: /, 'Your car photo: '], [/^Foto de producto: /, 'Product photo: '], [/ · fuente$/, ' · source'], [/ · Foto$/, ' · Photo'],
     ];
     for (const [pattern, replacement] of patterns) if (pattern.test(trimmed)) return value.replace(trimmed, trimmed.replace(pattern, replacement));
     return value;

@@ -1,5 +1,12 @@
 // UI translations. Untranslated technical source text retains its original language.
 export default {
+  "Los originales no se distribuyen. La app y el ZIP incluyen 25 copias con censura asistida por IA, vinculadas sólo a piezas visibles. Las fotos agregadas con el botón de carga quedan sólo en ese navegador.": "Originals are not distributed. The app and ZIP include 25 copies with AI-assisted privacy edits, linked only to visible parts. Photos added with the upload button stay only in that browser.",
+  "Tus fotos ahora se reflejan en los materiales, asientos, volante, paneles de puertas y mandos del interior, y en los detalles visibles de admisión y bobinas. La galería incluye copias censuradas; los originales y sus identificadores siguen privados.": "Your photos inform the cabin materials, seats, steering wheel, door panels and controls, plus visible intake and coil details. The gallery includes redacted copies; originals and identifiers remain private.",
+
+  "Fotos de tu auto": "Your car photos",
+  "Piezas visibles en esta foto": "Parts visible in this photo",
+  "Las fotos que agregues con este botón quedan sólo en este navegador. Las copias censuradas incluidas forman parte de la app publicada.": "Photos added with this button stay only in this browser. Included redacted copies are part of the published app.",
+
   "CONTENIDO LOCAL": "LOCAL CONTENT",
   "Ficha y fuentes": "Vehicle and sources",
   "Secciones": "Sections",

@@ -24,3 +24,9 @@ Town Tools aporta la foto de la alternativa Connect 32470 con cruce explícito a
 Las fotos privadas del propietario se usan como referencia visual para el modelo y la ficha: interior negro y marrón, revestimiento claro, volante con levas, BOSE, climatización trasera, admisión ECS y bobinas rojas. No se incluyen los originales, texturas extraídas de ellos ni identificadores. Las observaciones de acabado no confirman códigos PR ni referencias montadas.
 
 Private owner photos inform the model and profile’s visible details. Original files, extracted photo textures and private identifiers are excluded. Observed finishes do not establish PR codes or installed part numbers.
+
+## Owner photo gallery / Galería del propietario
+
+The owner authorized 25 privacy-edited derivatives in `owner/`. Number plates, vehicle identifiers, private surroundings and identifying reflections are concealed. Originals and their metadata are not distributed. These are generative privacy edits of supplied photographs, labelled in EN/ES; small details may differ. They are visual references, not evidence for part numbers, dimensions or fitment. `data/photos.js` links them directly to visible model parts, independently of supplier/OE images.
+
+El propietario autorizó 25 copias censuradas en `owner/`, asociadas a piezas visibles. Se ocultan matrículas, identificadores y entorno privado. No se distribuyen originales ni sus metadatos. La edición generativa puede alterar detalles pequeños: las copias no sirven para leer códigos, medir ni confirmar compatibilidad.
